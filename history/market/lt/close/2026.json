@@ -2890,6 +2890,30 @@
       "status": "observed",
       "revision_no": 1,
       "is_revision": true
+    },
+    {
+      "period": "2026-12-01",
+      "value": 4132.399902,
+      "released_at": "2026-12-01",
+      "collected_at": "2026-12-02T13:34:49.899730+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/LT.NS",
+      "status": "observed",
+      "revision_no": 0,
+      "is_revision": false
+    },
+    {
+      "period": "2026-12-02",
+      "value": 4110.0,
+      "released_at": "2026-12-02",
+      "collected_at": "2026-12-02T13:34:49.899730+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/LT.NS",
+      "status": "observed",
+      "revision_no": 0,
+      "is_revision": false
     }
   ]
 }
