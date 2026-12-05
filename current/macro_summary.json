@@ -1,8 +1,98 @@
 {
   "schema_version": "5.5",
-  "generated_at": "2026-12-04T03:58:50.703366+00:00",
+  "generated_at": "2026-12-05T03:30:24.083754+00:00",
   "payload_role": "startup-summary",
   "indicators": {
+    "reserves_usd": {
+      "meta": {
+        "label": "Total reserves incl. gold",
+        "unit": "USD",
+        "frequency": "annual / latest World Bank observation"
+      },
+      "countries": {
+        "USA": {
+          "country": "United States",
+          "series_id": "macro.usa.reserves_usd",
+          "latest": {
+            "date": "2025",
+            "value": 1385447111476.7
+          },
+          "history": []
+        },
+        "IND": {
+          "country": "India",
+          "series_id": "macro.ind.reserves_usd",
+          "latest": {
+            "date": "2025",
+            "value": 700073798240.701
+          },
+          "history": []
+        },
+        "CHN": {
+          "country": "China",
+          "series_id": "macro.chn.reserves_usd",
+          "latest": {
+            "date": "2025",
+            "value": 3748744952817.94
+          },
+          "history": []
+        },
+        "JPN": {
+          "country": "Japan",
+          "series_id": "macro.jpn.reserves_usd",
+          "latest": {
+            "date": "2025",
+            "value": 1371402218767.57
+          },
+          "history": []
+        },
+        "DEU": {
+          "country": "Germany",
+          "series_id": "macro.deu.reserves_usd",
+          "latest": {
+            "date": "2025",
+            "value": 572201958133.157
+          },
+          "history": []
+        },
+        "GBR": {
+          "country": "United Kingdom",
+          "series_id": "macro.gbr.reserves_usd",
+          "latest": {
+            "date": "2025",
+            "value": 214355349052.166
+          },
+          "history": []
+        },
+        "FRA": {
+          "country": "France",
+          "series_id": "macro.fra.reserves_usd",
+          "latest": {
+            "date": "2025",
+            "value": 428208373515.726
+          },
+          "history": []
+        },
+        "BRA": {
+          "country": "Brazil",
+          "series_id": "macro.bra.reserves_usd",
+          "latest": {
+            "date": "2025",
+            "value": 358513128727.455
+          },
+          "history": []
+        },
+        "RUS": {
+          "country": "Russia",
+          "series_id": "macro.rus.reserves_usd",
+          "latest": {
+            "date": "2024",
+            "value": 608360767884.902
+          },
+          "history": []
+        }
+      }
+    },
     "imports_usd": {
       "meta": {
         "label": "Imports of goods & services",
@@ -183,91 +273,181 @@
         }
       }
     },
-    "exports_usd": {
+    "unemployment": {
       "meta": {
-        "label": "Exports of goods & services",
-        "unit": "USD",
+        "label": "Unemployment",
+        "unit": "%",
         "frequency": "annual / latest World Bank observation"
       },
       "countries": {
         "USA": {
           "country": "United States",
-          "series_id": "macro.usa.exports_usd",
+          "series_id": "macro.usa.unemployment",
           "latest": {
-            "date": "2024",
-            "value": 3215368000000.0
+            "date": "2025",
+            "value": 4.198
           },
           "history": []
         },
         "IND": {
           "country": "India",
-          "series_id": "macro.ind.exports_usd",
+          "series_id": "macro.ind.unemployment",
           "latest": {
             "date": "2025",
-            "value": 880740846621.545
+            "value": 4.219
           },
           "history": []
         },
         "CHN": {
           "country": "China",
-          "series_id": "macro.chn.exports_usd",
+          "series_id": "macro.chn.unemployment",
           "latest": {
             "date": "2025",
-            "value": 4108470555117.51
+            "value": 4.615
           },
           "history": []
         },
         "JPN": {
           "country": "Japan",
-          "series_id": "macro.jpn.exports_usd",
+          "series_id": "macro.jpn.unemployment",
           "latest": {
-            "date": "2024",
-            "value": 920960002390.344
+            "date": "2025",
+            "value": 2.451
           },
           "history": []
         },
         "DEU": {
           "country": "Germany",
-          "series_id": "macro.deu.exports_usd",
+          "series_id": "macro.deu.unemployment",
           "latest": {
             "date": "2025",
-            "value": 2042329262308.23
+            "value": 3.711
           },
           "history": []
         },
         "GBR": {
           "country": "United Kingdom",
-          "series_id": "macro.gbr.exports_usd",
+          "series_id": "macro.gbr.unemployment",
           "latest": {
             "date": "2025",
-            "value": 1224670037744.72
+            "value": 4.746
           },
           "history": []
         },
         "FRA": {
           "country": "France",
-          "series_id": "macro.fra.exports_usd",
+          "series_id": "macro.fra.unemployment",
           "latest": {
             "date": "2025",
-            "value": 1124107902931.06
+            "value": 7.542
           },
           "history": []
         },
         "BRA": {
           "country": "Brazil",
-          "series_id": "macro.bra.exports_usd",
+          "series_id": "macro.bra.unemployment",
           "latest": {
             "date": "2025",
-            "value": 406298241937.141
+            "value": 5.97
           },
           "history": []
         },
         "RUS": {
           "country": "Russia",
-          "series_id": "macro.rus.exports_usd",
+          "series_id": "macro.rus.unemployment",
           "latest": {
             "date": "2025",
-            "value": 466237273304.333
+            "value": 2.133
+          },
+          "history": []
+        }
+      }
+    },
+    "current_account_gdp": {
+      "meta": {
+        "label": "Current account / GDP",
+        "unit": "%",
+        "frequency": "annual / latest World Bank observation"
+      },
+      "countries": {
+        "USA": {
+          "country": "United States",
+          "series_id": "macro.usa.current_account_gdp",
+          "latest": {
+            "date": "2025",
+            "value": -3.8254126624569
+          },
+          "history": []
+        },
+        "IND": {
+          "country": "India",
+          "series_id": "macro.ind.current_account_gdp",
+          "latest": {
+            "date": "2025",
+            "value": -0.511308076227287
+          },
+          "history": []
+        },
+        "CHN": {
+          "country": "China",
+          "series_id": "macro.chn.current_account_gdp",
+          "latest": {
+            "date": "2025",
+            "value": 3.76972243689338
+          },
+          "history": []
+        },
+        "JPN": {
+          "country": "Japan",
+          "series_id": "macro.jpn.current_account_gdp",
+          "latest": {
+            "date": "2025",
+            "value": 4.86496093471918
+          },
+          "history": []
+        },
+        "DEU": {
+          "country": "Germany",
+          "series_id": "macro.deu.current_account_gdp",
+          "latest": {
+            "date": "2025",
+            "value": 4.44736378284623
+          },
+          "history": []
+        },
+        "GBR": {
+          "country": "United Kingdom",
+          "series_id": "macro.gbr.current_account_gdp",
+          "latest": {
+            "date": "2025",
+            "value": -3.13347768999639
+          },
+          "history": []
+        },
+        "FRA": {
+          "country": "France",
+          "series_id": "macro.fra.current_account_gdp",
+          "latest": {
+            "date": "2025",
+            "value": -0.331289693053725
+          },
+          "history": []
+        },
+        "BRA": {
+          "country": "Brazil",
+          "series_id": "macro.bra.current_account_gdp",
+          "latest": {
+            "date": "2025",
+            "value": -2.92630139201733
+          },
+          "history": []
+        },
+        "RUS": {
+          "country": "Russia",
+          "series_id": "macro.rus.current_account_gdp",
+          "latest": {
+            "date": "2025",
+            "value": 1.51505781940168
           },
           "history": []
         }
@@ -363,91 +543,91 @@
         }
       }
     },
-    "unemployment": {
+    "exports_usd": {
       "meta": {
-        "label": "Unemployment",
-        "unit": "%",
+        "label": "Exports of goods & services",
+        "unit": "USD",
         "frequency": "annual / latest World Bank observation"
       },
       "countries": {
         "USA": {
           "country": "United States",
-          "series_id": "macro.usa.unemployment",
+          "series_id": "macro.usa.exports_usd",
           "latest": {
-            "date": "2025",
-            "value": 4.198
+            "date": "2024",
+            "value": 3215368000000.0
           },
           "history": []
         },
         "IND": {
           "country": "India",
-          "series_id": "macro.ind.unemployment",
+          "series_id": "macro.ind.exports_usd",
           "latest": {
             "date": "2025",
-            "value": 4.219
+            "value": 880740846621.545
           },
           "history": []
         },
         "CHN": {
           "country": "China",
-          "series_id": "macro.chn.unemployment",
+          "series_id": "macro.chn.exports_usd",
           "latest": {
             "date": "2025",
-            "value": 4.615
+            "value": 4108470555117.51
           },
           "history": []
         },
         "JPN": {
           "country": "Japan",
-          "series_id": "macro.jpn.unemployment",
+          "series_id": "macro.jpn.exports_usd",
           "latest": {
-            "date": "2025",
-            "value": 2.451
+            "date": "2024",
+            "value": 920960002390.344
           },
           "history": []
         },
         "DEU": {
           "country": "Germany",
-          "series_id": "macro.deu.unemployment",
+          "series_id": "macro.deu.exports_usd",
           "latest": {
             "date": "2025",
-            "value": 3.711
+            "value": 2042329262308.23
           },
           "history": []
         },
         "GBR": {
           "country": "United Kingdom",
-          "series_id": "macro.gbr.unemployment",
+          "series_id": "macro.gbr.exports_usd",
           "latest": {
             "date": "2025",
-            "value": 4.746
+            "value": 1224670037744.72
           },
           "history": []
         },
         "FRA": {
           "country": "France",
-          "series_id": "macro.fra.unemployment",
+          "series_id": "macro.fra.exports_usd",
           "latest": {
             "date": "2025",
-            "value": 7.542
+            "value": 1124107902931.06
           },
           "history": []
         },
         "BRA": {
           "country": "Brazil",
-          "series_id": "macro.bra.unemployment",
+          "series_id": "macro.bra.exports_usd",
           "latest": {
             "date": "2025",
-            "value": 5.97
+            "value": 406298241937.141
           },
           "history": []
         },
         "RUS": {
           "country": "Russia",
-          "series_id": "macro.rus.unemployment",
+          "series_id": "macro.rus.exports_usd",
           "latest": {
             "date": "2025",
-            "value": 2.133
+            "value": 466237273304.333
           },
           "history": []
         }
@@ -538,186 +718,6 @@
           "latest": {
             "date": "2025",
             "value": 1.00117656925738
-          },
-          "history": []
-        }
-      }
-    },
-    "reserves_usd": {
-      "meta": {
-        "label": "Total reserves incl. gold",
-        "unit": "USD",
-        "frequency": "annual / latest World Bank observation"
-      },
-      "countries": {
-        "USA": {
-          "country": "United States",
-          "series_id": "macro.usa.reserves_usd",
-          "latest": {
-            "date": "2025",
-            "value": 1385447111476.7
-          },
-          "history": []
-        },
-        "IND": {
-          "country": "India",
-          "series_id": "macro.ind.reserves_usd",
-          "latest": {
-            "date": "2025",
-            "value": 700073798240.701
-          },
-          "history": []
-        },
-        "CHN": {
-          "country": "China",
-          "series_id": "macro.chn.reserves_usd",
-          "latest": {
-            "date": "2025",
-            "value": 3748744952817.94
-          },
-          "history": []
-        },
-        "JPN": {
-          "country": "Japan",
-          "series_id": "macro.jpn.reserves_usd",
-          "latest": {
-            "date": "2025",
-            "value": 1371402218767.57
-          },
-          "history": []
-        },
-        "DEU": {
-          "country": "Germany",
-          "series_id": "macro.deu.reserves_usd",
-          "latest": {
-            "date": "2025",
-            "value": 572201958133.157
-          },
-          "history": []
-        },
-        "GBR": {
-          "country": "United Kingdom",
-          "series_id": "macro.gbr.reserves_usd",
-          "latest": {
-            "date": "2025",
-            "value": 214355349052.166
-          },
-          "history": []
-        },
-        "FRA": {
-          "country": "France",
-          "series_id": "macro.fra.reserves_usd",
-          "latest": {
-            "date": "2025",
-            "value": 428208373515.726
-          },
-          "history": []
-        },
-        "BRA": {
-          "country": "Brazil",
-          "series_id": "macro.bra.reserves_usd",
-          "latest": {
-            "date": "2025",
-            "value": 358513128727.455
-          },
-          "history": []
-        },
-        "RUS": {
-          "country": "Russia",
-          "series_id": "macro.rus.reserves_usd",
-          "latest": {
-            "date": "2024",
-            "value": 608360767884.902
-          },
-          "history": []
-        }
-      }
-    },
-    "current_account_gdp": {
-      "meta": {
-        "label": "Current account / GDP",
-        "unit": "%",
-        "frequency": "annual / latest World Bank observation"
-      },
-      "countries": {
-        "USA": {
-          "country": "United States",
-          "series_id": "macro.usa.current_account_gdp",
-          "latest": {
-            "date": "2025",
-            "value": -3.8254126624569
-          },
-          "history": []
-        },
-        "IND": {
-          "country": "India",
-          "series_id": "macro.ind.current_account_gdp",
-          "latest": {
-            "date": "2025",
-            "value": -0.511308076227287
-          },
-          "history": []
-        },
-        "CHN": {
-          "country": "China",
-          "series_id": "macro.chn.current_account_gdp",
-          "latest": {
-            "date": "2025",
-            "value": 3.76972243689338
-          },
-          "history": []
-        },
-        "JPN": {
-          "country": "Japan",
-          "series_id": "macro.jpn.current_account_gdp",
-          "latest": {
-            "date": "2025",
-            "value": 4.86496093471918
-          },
-          "history": []
-        },
-        "DEU": {
-          "country": "Germany",
-          "series_id": "macro.deu.current_account_gdp",
-          "latest": {
-            "date": "2025",
-            "value": 4.44736378284623
-          },
-          "history": []
-        },
-        "GBR": {
-          "country": "United Kingdom",
-          "series_id": "macro.gbr.current_account_gdp",
-          "latest": {
-            "date": "2025",
-            "value": -3.13347768999639
-          },
-          "history": []
-        },
-        "FRA": {
-          "country": "France",
-          "series_id": "macro.fra.current_account_gdp",
-          "latest": {
-            "date": "2025",
-            "value": -0.331289693053725
-          },
-          "history": []
-        },
-        "BRA": {
-          "country": "Brazil",
-          "series_id": "macro.bra.current_account_gdp",
-          "latest": {
-            "date": "2025",
-            "value": -2.92630139201733
-          },
-          "history": []
-        },
-        "RUS": {
-          "country": "Russia",
-          "series_id": "macro.rus.current_account_gdp",
-          "latest": {
-            "date": "2025",
-            "value": 1.51505781940168
           },
           "history": []
         }
