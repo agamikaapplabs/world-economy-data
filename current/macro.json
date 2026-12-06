@@ -1,6 +1,6 @@
 {
   "schema_version": "5.5",
-  "generated_at": "2026-12-05T03:30:24.083754+00:00",
+  "generated_at": "2026-12-06T07:00:34.512158+00:00",
   "refresh_mode": "resume-failed-only",
   "indicators": {
     "inflation": {
@@ -7758,7 +7758,7 @@
         "unit": "%",
         "frequency": "annual / latest World Bank observation",
         "fetch_status": "fresh",
-        "last_successful_fetch_at": "2026-12-05T03:30:24.083754+00:00"
+        "last_successful_fetch_at": "2026-12-06T07:00:34.512158+00:00"
       },
       "countries": {
         "USA": {
@@ -8357,7 +8357,7 @@
         "label": "Central government debt / GDP",
         "unit": "%",
         "frequency": "annual / latest World Bank observation",
-        "fetch_status": "fresh",
+        "fetch_status": "stale-cache",
         "last_successful_fetch_at": "2026-12-05T03:30:24.083754+00:00"
       },
       "countries": {
@@ -8902,12 +8902,16 @@
         "unit": "%",
         "frequency": "annual / latest World Bank observation",
         "fetch_status": "fresh",
-        "last_successful_fetch_at": "2026-12-05T03:30:24.083754+00:00"
+        "last_successful_fetch_at": "2026-12-06T07:00:34.512158+00:00"
       },
       "countries": {
         "USA": {
           "country": "United States",
           "history": [
+            {
+              "date": "2017",
+              "value": -2.94418313753416
+            },
             {
               "date": "2018",
               "value": -4.77899854941656
@@ -8946,6 +8950,10 @@
         "IND": {
           "country": "India",
           "history": [
+            {
+              "date": "2017",
+              "value": -2.55426517252434
+            },
             {
               "date": "2018",
               "value": -2.30328908296065
@@ -9049,6 +9057,10 @@
           "country": "Germany",
           "history": [
             {
+              "date": "2017",
+              "value": 0.636282630936273
+            },
+            {
               "date": "2018",
               "value": 1.11091050456752
             },
@@ -9086,6 +9098,10 @@
         "GBR": {
           "country": "United Kingdom",
           "history": [
+            {
+              "date": "2017",
+              "value": -3.41895135565048
+            },
             {
               "date": "2018",
               "value": -3.85207125387797
@@ -9125,6 +9141,10 @@
           "country": "France",
           "history": [
             {
+              "date": "2017",
+              "value": -3.42402442225258
+            },
+            {
               "date": "2018",
               "value": -2.39420440876454
             },
@@ -9162,6 +9182,10 @@
         "BRA": {
           "country": "Brazil",
           "history": [
+            {
+              "date": "2017",
+              "value": -7.71630155733871
+            },
             {
               "date": "2018",
               "value": -6.78706251270613
@@ -9201,6 +9225,10 @@
           "country": "Switzerland",
           "history": [
             {
+              "date": "2017",
+              "value": 0.872924391416651
+            },
+            {
               "date": "2018",
               "value": 0.844814525837079
             },
@@ -9238,6 +9266,10 @@
         "RUS": {
           "country": "Russia",
           "history": [
+            {
+              "date": "2017",
+              "value": -1.55254498972161
+            },
             {
               "date": "2018",
               "value": 2.99931928709043
@@ -9277,6 +9309,10 @@
           "country": "Saudi Arabia",
           "history": [
             {
+              "date": "2017",
+              "value": -8.57965108882136
+            },
+            {
               "date": "2018",
               "value": -5.21398247858852
             },
@@ -9314,6 +9350,10 @@
         "KOR": {
           "country": "South Korea",
           "history": [
+            {
+              "date": "2017",
+              "value": 1.794788533623
+            },
             {
               "date": "2018",
               "value": 2.28487854818778
@@ -9353,6 +9393,10 @@
           "country": "Turkey",
           "history": [
             {
+              "date": "2017",
+              "value": -2.60245067681052
+            },
+            {
               "date": "2018",
               "value": -2.20511093526739
             },
@@ -9390,6 +9434,10 @@
         "POL": {
           "country": "Poland",
           "history": [
+            {
+              "date": "2017",
+              "value": -1.58580874944162
+            },
             {
               "date": "2018",
               "value": 0.0711030565932835
@@ -16076,10 +16124,15 @@
       "ytd_change_t": -85.0
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "key": "gov_debt_gdp",
+      "code": "GC.DOD.TOTL.GD.ZS",
+      "error": "The read operation timed out"
+    }
+  ],
   "fresh_indicators": [
     "current_account_gdp",
-    "gov_debt_gdp",
     "fiscal_balance_gdp"
   ],
   "skipped_success_indicators": [
@@ -16109,7 +16162,9 @@
     "fuel_imports_pct",
     "container_port_teu"
   ],
-  "stale_indicators": [],
+  "stale_indicators": [
+    "gov_debt_gdp"
+  ],
   "unavailable_indicators": [],
   "notes": [
     "Default mode fetches only indicators that did not succeed previously.",
