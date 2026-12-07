@@ -3334,6 +3334,30 @@
       "status": "observed",
       "revision_no": 2,
       "is_revision": true
+    },
+    {
+      "period": "2026-12-04",
+      "value": 5.578,
+      "released_at": "2026-12-04",
+      "collected_at": "2026-12-07T13:25:57.822552+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/HG=F",
+      "status": "observed",
+      "revision_no": 3,
+      "is_revision": true
+    },
+    {
+      "period": "2026-12-07",
+      "value": 5.6035,
+      "released_at": "2026-12-07",
+      "collected_at": "2026-12-07T13:25:57.822552+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/HG=F",
+      "status": "observed",
+      "revision_no": 0,
+      "is_revision": false
     }
   ]
 }

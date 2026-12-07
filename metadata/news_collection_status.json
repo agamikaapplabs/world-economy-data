@@ -1,6 +1,6 @@
 {
   "schema_version": "5.8.4",
-  "attempted_at": "2026-12-06T07:01:41.703148+00:00",
+  "attempted_at": "2026-12-07T07:55:52.160519+00:00",
   "success": true,
   "fresh_item_count": 40,
   "provider_results": [
@@ -11,7 +11,7 @@
     }
   ],
   "errors": [
-    "google/technology: HTTPError: HTTP Error 429: Too Many Requests"
+    "google/china: HTTPError: HTTP Error 429: Too Many Requests"
   ],
-  "last_good_generated_at": "2026-12-06T07:01:41.703148+00:00"
+  "last_good_generated_at": "2026-12-07T07:55:52.160519+00:00"
 }
