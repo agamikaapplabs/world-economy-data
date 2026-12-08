@@ -1,6 +1,6 @@
 {
   "schema_version": "5.5",
-  "generated_at": "2026-12-07T07:55:29.447370+00:00",
+  "generated_at": "2026-12-08T14:40:36.042813+00:00",
   "history_mode": "incremental",
   "history_overlap_days": 10,
   "instruments": {
@@ -10,12 +10,12 @@
       "symbol": "GC=F",
       "group": "metals",
       "unit": "USD",
-      "latest": 3795.399902,
-      "previous_close": 3783.300049,
-      "change": 12.099853000000167,
-      "change_pct": 0.3198227167628006,
-      "day_change_pct": 0.3198227167628006,
-      "market_time": "2026-12-07T07:44:55+00:00",
+      "latest": 3809.300049,
+      "previous_close": 3784.800049,
+      "change": 24.5,
+      "change_pct": 0.6473261383114086,
+      "day_change_pct": 0.6473261383114086,
+      "market_time": "2026-12-08T14:30:17+00:00",
       "currency": "USD",
       "exchange": "CMX",
       "source": "Yahoo Finance chart",
@@ -1162,19 +1162,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 3795.399902
+          "value": 3784.800049
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3809.300049
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": 3.53537703278044,
-        "1M": -6.859064191069297,
-        "3M": -15.21690973255212,
-        "6M": -13.017372066668752,
-        "1Y": -10.549142069290596,
-        "3Y": -12.937560505546852,
-        "5Y": -12.937560505546852
+        "1W": 5.005929389224728,
+        "1M": -6.517947910073596,
+        "3M": -14.185626289704889,
+        "6M": -11.130549269968704,
+        "1Y": -9.68300559826777,
+        "3Y": -12.618705908297745,
+        "5Y": -12.618705908297745
       },
       "series_id": "market.gold.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -1185,12 +1189,12 @@
       "symbol": "SI=F",
       "group": "metals",
       "unit": "USD",
-      "latest": 46.060001,
-      "previous_close": 45.682999,
-      "change": 0.3770019999999974,
-      "change_pct": 0.8252566780915529,
-      "day_change_pct": 0.8252566780915529,
-      "market_time": "2026-12-07T07:44:55+00:00",
+      "latest": 45.450001,
+      "previous_close": 44.633999,
+      "change": 0.8160019999999975,
+      "change_pct": 1.82820723726771,
+      "day_change_pct": 1.82820723726771,
+      "market_time": "2026-12-08T14:30:17+00:00",
       "currency": "USD",
       "exchange": "CMX",
       "source": "Yahoo Finance chart",
@@ -2337,19 +2341,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 46.060001
+          "value": 44.633999
+        },
+        {
+          "date": "2026-12-08",
+          "value": 45.450001
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": 7.320942432567734,
-        "1M": -11.086230313182055,
-        "3M": -30.261778593809495,
-        "6M": -32.685423484745776,
-        "1Y": -21.15983668549799,
-        "3Y": -9.896512253692613,
-        "5Y": -9.896512253692613
+        "1W": 6.196553577269959,
+        "1M": -12.263768270876819,
+        "3M": -31.444857147903704,
+        "6M": -30.177897189360092,
+        "1Y": -21.338199368943723,
+        "3Y": -11.089806355558729,
+        "5Y": -11.089806355558729
       },
       "series_id": "market.silver.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -2360,12 +2368,12 @@
       "symbol": "^GSPC",
       "group": "indices",
       "unit": "index",
-      "latest": 7297.069824,
-      "previous_close": 7405.97998,
-      "change": -108.91015599999992,
-      "change_pct": -1.4705704889037507,
-      "day_change_pct": -1.4705704889037507,
-      "market_time": "2026-12-04T21:45:25+00:00",
+      "latest": 7251.069824,
+      "previous_close": 7222.540039,
+      "change": 28.52978499999972,
+      "change_pct": 0.3950104097166046,
+      "day_change_pct": 0.3950104097166046,
+      "market_time": "2026-12-08T14:40:18+00:00",
       "currency": "USD",
       "exchange": "SNP",
       "source": "Yahoo Finance chart",
@@ -3509,18 +3517,26 @@
         {
           "date": "2026-12-04",
           "value": 7297.069824
+        },
+        {
+          "date": "2026-12-07",
+          "value": 7222.540039
+        },
+        {
+          "date": "2026-12-08",
+          "value": 7251.069824
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": -0.005761021755690265,
-        "1M": -5.092595121642951,
-        "3M": -5.461227018474812,
-        "6M": -1.1738009092046253,
-        "1Y": 6.415954504126109,
-        "3Y": 9.499686828640218,
-        "5Y": 9.499686828640218
+        "1W": -2.068155465372312,
+        "1M": -1.7051976225131105,
+        "3M": -5.505298675170456,
+        "6M": -1.8354745358012736,
+        "1Y": 5.908997019314266,
+        "3Y": 8.809411729784667,
+        "5Y": 8.809411729784667
       },
       "series_id": "market.sp500.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -3531,12 +3547,12 @@
       "symbol": "^IXIC",
       "group": "indices",
       "unit": "index",
-      "latest": 24186.779297,
-      "previous_close": 24773.019531,
-      "change": -586.2402340000008,
-      "change_pct": -2.366446420737699,
-      "day_change_pct": -2.366446420737699,
-      "market_time": "2026-12-04T22:15:59+00:00",
+      "latest": 23976.335938,
+      "previous_close": 23826.039062,
+      "change": 150.29687600000034,
+      "change_pct": 0.6308093242393272,
+      "day_change_pct": 0.6308093242393272,
+      "market_time": "2026-12-08T14:40:14+00:00",
       "currency": "USD",
       "exchange": "NIM",
       "source": "Yahoo Finance chart",
@@ -4680,18 +4696,26 @@
         {
           "date": "2026-12-04",
           "value": 24186.779297
+        },
+        {
+          "date": "2026-12-07",
+          "value": 23826.039062
+        },
+        {
+          "date": "2026-12-08",
+          "value": 23976.335938
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 0.23738285915579915,
-        "1M": -6.021525385883198,
-        "3M": -8.753204028512862,
-        "6M": -5.92253663141623,
-        "1Y": 2.899955728301462,
-        "3Y": 6.643785451630624,
-        "5Y": 6.643785451630624
+        "1W": -3.3214240175309273,
+        "1M": -2.4536523330906945,
+        "3M": -9.254139743350354,
+        "6M": -6.629916613437303,
+        "1Y": 1.8280700243025194,
+        "3Y": 5.715903481429652,
+        "5Y": 5.715903481429652
       },
       "series_id": "market.nasdaq.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -4702,12 +4726,12 @@
       "symbol": "^NSEI",
       "group": "indices",
       "unit": "index",
-      "latest": 25752.849609,
-      "previous_close": 25698.900391,
-      "change": 53.949218000001565,
-      "change_pct": 0.20992811824312568,
-      "day_change_pct": 0.20992811824312568,
-      "market_time": "2026-12-07T07:55:00+00:00",
+      "latest": 25935.349609,
+      "previous_close": 25921.199219,
+      "change": 14.150390000002517,
+      "change_pct": 0.05459002834109007,
+      "day_change_pct": 0.05459002834109007,
+      "market_time": "2026-12-08T10:12:03+00:00",
       "currency": "INR",
       "exchange": "NSI",
       "source": "Yahoo Finance chart",
@@ -5830,19 +5854,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 25752.849609
+          "value": 25921.199219
+        },
+        {
+          "date": "2026-12-08",
+          "value": 25935.349609
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": -1.5208137500834384,
-        "1M": 2.8864958391960016,
-        "3M": 8.300125048820139,
-        "6M": 11.373306270812611,
-        "1Y": -1.6558167408408764,
-        "3Y": 0.6548636243683514,
-        "5Y": 0.6548636243683514
+        "1W": 0.1625891265098156,
+        "1M": 3.615610705152106,
+        "3M": 9.732347390336727,
+        "6M": 11.58780852551331,
+        "1Y": -0.09707487415269167,
+        "3Y": 1.3681638179526612,
+        "5Y": 1.3681638179526612
       },
       "series_id": "market.nifty50.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -5853,12 +5881,12 @@
       "symbol": "^FTSE",
       "group": "indices",
       "unit": "index",
-      "latest": 10976.299805,
-      "previous_close": 10926.5,
-      "change": 49.79980500000056,
-      "change_pct": 0.45577087814030626,
-      "day_change_pct": 0.45577087814030626,
-      "market_time": "2026-12-04T16:35:29+00:00",
+      "latest": 10961.490234,
+      "previous_close": 10976.900391,
+      "change": -15.410156999998435,
+      "change_pct": -0.14038714437668834,
+      "day_change_pct": -0.14038714437668834,
+      "market_time": "2026-12-08T14:25:19+00:00",
       "currency": "GBP",
       "exchange": "FGI",
       "source": "Yahoo Finance chart",
@@ -7018,18 +7046,26 @@
         {
           "date": "2026-12-04",
           "value": 10976.299805
+        },
+        {
+          "date": "2026-12-07",
+          "value": 10976.900391
+        },
+        {
+          "date": "2026-12-08",
+          "value": 10961.490234
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 2.593748878919233,
-        "1M": 1.3583607962841082,
-        "3M": 1.340585916866166,
-        "6M": 5.866072076237128,
-        "1Y": 13.030711499963132,
-        "3Y": 16.322424092799757,
-        "5Y": 16.322424092799757
+        "1W": 1.6326685761888005,
+        "1M": 2.6943275884651507,
+        "3M": 1.385443883000681,
+        "6M": 7.178731854922882,
+        "1Y": 13.648284396893672,
+        "3Y": 16.16547819763483,
+        "5Y": 16.16547819763483
       },
       "series_id": "market.ftse100.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -7040,12 +7076,12 @@
       "symbol": "^N225",
       "group": "indices",
       "unit": "index",
-      "latest": 59623.359375,
-      "previous_close": 59944.730469,
-      "change": -321.3710940000019,
-      "change_pct": -0.536112334621634,
-      "day_change_pct": -0.536112334621634,
-      "market_time": "2026-12-07T06:45:03+00:00",
+      "latest": 60012.328125,
+      "previous_close": 59623.359375,
+      "change": 388.96875,
+      "change_pct": 0.6523764411756613,
+      "day_change_pct": 0.6523764411756613,
+      "market_time": "2026-12-08T06:45:03+00:00",
       "currency": "JPY",
       "exchange": "OSA",
       "source": "Yahoo Finance chart",
@@ -8157,18 +8193,22 @@
         {
           "date": "2026-12-07",
           "value": 59623.359375
+        },
+        {
+          "date": "2026-12-08",
+          "value": 60012.328125
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": -0.7447728303708545,
-        "1M": 3.810566076736377,
-        "3M": -10.205572772902794,
-        "6M": -6.874298440948423,
-        "1Y": 18.085066136685725,
-        "3Y": 23.500730353114196,
-        "5Y": 23.500730353114196
+        "1W": -0.5691634333866102,
+        "1M": 4.48780175327208,
+        "3M": -8.054319158812396,
+        "6M": -8.261356281085153,
+        "1Y": 18.643781667663273,
+        "3Y": 24.306420022617804,
+        "5Y": 24.306420022617804
       },
       "series_id": "market.nikkei.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -8179,12 +8219,12 @@
       "symbol": "^HSI",
       "group": "indices",
       "unit": "index",
-      "latest": 22382.769531,
-      "previous_close": 22272.519531,
-      "change": 110.25,
-      "change_pct": 0.4950046169969614,
-      "day_change_pct": 0.4950046169969614,
-      "market_time": "2026-12-07T07:40:00+00:00",
+      "latest": 22552.779297,
+      "previous_close": 22351.859375,
+      "change": 200.91992200000095,
+      "change_pct": 0.898895785935039,
+      "day_change_pct": 0.898895785935039,
+      "market_time": "2026-12-08T08:08:34+00:00",
       "currency": "HKD",
       "exchange": "HKG",
       "source": "Yahoo Finance chart",
@@ -9315,19 +9355,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 22382.769531
+          "value": 22351.859375
+        },
+        {
+          "date": "2026-12-08",
+          "value": 22552.779297
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": -2.2690175849433114,
-        "1M": -8.574062173331143,
-        "3M": -11.924351328881212,
-        "6M": -9.223690762590554,
-        "1Y": -14.19321135273226,
-        "3Y": -13.541684193827841,
-        "5Y": -13.541684193827841
+        "1W": -1.0881650724992142,
+        "1M": -7.879630580551034,
+        "3M": -10.919069284444383,
+        "6M": -8.19477837961734,
+        "1Y": -12.468601858963979,
+        "3Y": -12.884984493703433,
+        "5Y": -12.884984493703433
       },
       "series_id": "market.hangseng.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -9338,24 +9382,16 @@
       "symbol": "AAPL",
       "group": "us_tech",
       "unit": "USD",
-      "latest": 345.869995,
-      "previous_close": 346.850006,
-      "change": -0.9800109999999904,
-      "change_pct": -0.28254605248586634,
-      "day_change_pct": -0.28254605248586634,
-      "market_time": "2026-12-04T21:00:01+00:00",
+      "latest": 352.209991,
+      "previous_close": 349.459991,
+      "change": 2.75,
+      "change_pct": 0.7869284240896119,
+      "day_change_pct": 0.7869284240896119,
+      "market_time": "2026-12-08T14:40:20+00:00",
       "currency": "USD",
       "exchange": "NMS",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 198.889999
-        },
-        {
-          "date": "2025-05-06",
-          "value": 198.509995
-        },
         {
           "date": "2025-05-07",
           "value": 196.25
@@ -10947,18 +10983,26 @@
         {
           "date": "2026-12-04",
           "value": 345.869995
+        },
+        {
+          "date": "2026-12-07",
+          "value": 349.459991
+        },
+        {
+          "date": "2026-12-08",
+          "value": 352.209991
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": -3.533779684821725,
-        "1M": -1.041462303182672,
-        "3M": 8.09450695973213,
-        "6M": 12.536604249841933,
-        "1Y": 23.21695055716635,
-        "3Y": 78.81811528092355,
-        "5Y": 113.71107485692224
+        "1W": 0.29043793792284944,
+        "1M": 2.874082467419492,
+        "3M": 11.381313606409105,
+        "6M": 21.221822593914563,
+        "1Y": 26.74438518418878,
+        "3Y": 79.96524367811197,
+        "5Y": 101.17088586736477
       },
       "series_id": "market.apple.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -10969,24 +11013,16 @@
       "symbol": "MSFT",
       "group": "us_tech",
       "unit": "USD",
-      "latest": 450.0,
-      "previous_close": 467.109985,
-      "change": -17.109984999999995,
-      "change_pct": -3.6629456764877326,
-      "day_change_pct": -3.6629456764877326,
-      "market_time": "2026-12-04T21:00:01+00:00",
+      "latest": 469.450012,
+      "previous_close": 458.570007,
+      "change": 10.88000500000004,
+      "change_pct": 2.3725941151663763,
+      "day_change_pct": 2.3725941151663763,
+      "market_time": "2026-12-08T14:40:21+00:00",
       "currency": "USD",
       "exchange": "NMS",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 436.170013
-        },
-        {
-          "date": "2025-05-06",
-          "value": 433.309998
-        },
         {
           "date": "2025-05-07",
           "value": 433.350006
@@ -12578,18 +12614,26 @@
         {
           "date": "2026-12-04",
           "value": 450.0
+        },
+        {
+          "date": "2026-12-07",
+          "value": 458.570007
+        },
+        {
+          "date": "2026-12-08",
+          "value": 469.450012
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": -8.694330014880835,
-        "1M": -19.03562257723547,
-        "3M": -9.945969743142612,
-        "6M": 7.999132637365958,
-        "1Y": -6.413775113665876,
-        "3Y": 20.798886848458476,
-        "5Y": 39.314567991252034
+        "1W": -1.2640346430326632,
+        "1M": -11.526351695021352,
+        "3M": -4.96001607547284,
+        "6M": 16.370443802876046,
+        "1Y": -4.392891833981938,
+        "3Y": 25.44424503677767,
+        "5Y": 40.146881988993385
       },
       "series_id": "market.microsoft.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -12600,24 +12644,16 @@
       "symbol": "NVDA",
       "group": "us_tech",
       "unit": "USD",
-      "latest": 138.809998,
-      "previous_close": 150.570007,
-      "change": -11.760008999999997,
-      "change_pct": -7.810326395216277,
-      "day_change_pct": -7.810326395216277,
-      "market_time": "2026-12-04T21:00:01+00:00",
+      "latest": 131.710007,
+      "previous_close": 130.869995,
+      "change": 0.8400120000000015,
+      "change_pct": 0.6418675266244196,
+      "day_change_pct": 0.6418675266244196,
+      "market_time": "2026-12-08T14:40:20+00:00",
       "currency": "USD",
       "exchange": "NMS",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 113.82
-        },
-        {
-          "date": "2025-05-06",
-          "value": 113.540001
-        },
         {
           "date": "2025-05-07",
           "value": 117.059998
@@ -14209,18 +14245,26 @@
         {
           "date": "2026-12-04",
           "value": 138.809998
+        },
+        {
+          "date": "2026-12-07",
+          "value": 130.869995
+        },
+        {
+          "date": "2026-12-08",
+          "value": 131.710007
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": -7.76131743765972,
-        "1M": -30.64008667765735,
-        "3M": -39.742143862900924,
-        "6M": -32.320822067650255,
-        "1Y": -24.304725588812147,
-        "3Y": 198.09301215079623,
-        "5Y": 352.2529354493554
+        "1W": -15.931570382735316,
+        "1M": -29.43098601281069,
+        "3M": -41.65152645464097,
+        "6M": -36.73567138925337,
+        "1Y": -29.016434992997553,
+        "3Y": 177.24919847494633,
+        "5Y": 313.8440488908439
       },
       "series_id": "market.nvidia.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -14231,24 +14275,16 @@
       "symbol": "GOOGL",
       "group": "us_tech",
       "unit": "USD",
-      "latest": 285.390015,
-      "previous_close": 291.709991,
-      "change": -6.319975999999997,
-      "change_pct": -2.1665270971126924,
-      "day_change_pct": -2.1665270971126924,
-      "market_time": "2026-12-04T21:00:01+00:00",
+      "latest": 288.890015,
+      "previous_close": 287.75,
+      "change": 1.1400150000000053,
+      "change_pct": 0.3961824500434423,
+      "day_change_pct": 0.3961824500434423,
+      "market_time": "2026-12-08T14:40:18+00:00",
       "currency": "USD",
       "exchange": "NMS",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 164.210007
-        },
-        {
-          "date": "2025-05-06",
-          "value": 163.229996
-        },
         {
           "date": "2025-05-07",
           "value": 151.380005
@@ -15840,18 +15876,26 @@
         {
           "date": "2026-12-04",
           "value": 285.390015
+        },
+        {
+          "date": "2026-12-07",
+          "value": 287.75
+        },
+        {
+          "date": "2026-12-08",
+          "value": 288.890015
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 3.7932878751076204,
-        "1M": -1.2252026739224764,
-        "3M": -15.679837325292612,
-        "6M": -22.559895863457236,
-        "1Y": -10.147339747927397,
-        "3Y": 117.87159638630445,
-        "5Y": 100.9767678854367
+        "1W": -3.6969116585571338,
+        "1M": 1.4432249506398875,
+        "3M": -14.62051430224528,
+        "6M": -20.691262540732925,
+        "1Y": -7.914696519461007,
+        "3Y": 114.00844825511341,
+        "5Y": 94.95030157708098
       },
       "series_id": "market.alphabet.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -15862,24 +15906,16 @@
       "symbol": "AMZN",
       "group": "us_tech",
       "unit": "USD",
-      "latest": 254.520004,
-      "previous_close": 258.779999,
-      "change": -4.259994999999975,
-      "change_pct": -1.6461840236733194,
-      "day_change_pct": -1.6461840236733194,
-      "market_time": "2026-12-04T21:00:01+00:00",
+      "latest": 259.619995,
+      "previous_close": 255.259995,
+      "change": 4.360000000000014,
+      "change_pct": 1.7080624012391812,
+      "day_change_pct": 1.7080624012391812,
+      "market_time": "2026-12-08T14:40:21+00:00",
       "currency": "USD",
       "exchange": "NMS",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 186.350006
-        },
-        {
-          "date": "2025-05-06",
-          "value": 185.009995
-        },
         {
           "date": "2025-05-07",
           "value": 188.710007
@@ -17471,18 +17507,26 @@
         {
           "date": "2026-12-04",
           "value": 254.520004
+        },
+        {
+          "date": "2026-12-07",
+          "value": 255.259995
+        },
+        {
+          "date": "2026-12-08",
+          "value": 259.619995
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 0.1574094946759308,
-        "1M": -4.326577845831581,
-        "3M": -1.5434628624245605,
-        "6M": 3.450800729385839,
-        "1Y": 11.090743699136896,
-        "3Y": 73.28431054996219,
-        "5Y": 50.168595102722065
+        "1W": -1.0896128772259095,
+        "1M": 0.12341188384474844,
+        "3M": 1.0312464449887315,
+        "6M": 6.318847157386909,
+        "1Y": 14.425490830029952,
+        "3Y": 76.10907510662157,
+        "5Y": 47.37905041556301
       },
       "series_id": "market.amazon.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -17493,24 +17537,16 @@
       "symbol": "META",
       "group": "us_tech",
       "unit": "USD",
-      "latest": 625.700012,
-      "previous_close": 627.51001,
-      "change": -1.8099979999999505,
-      "change_pct": -0.28844129514363454,
-      "day_change_pct": -0.28844129514363454,
-      "market_time": "2026-12-04T21:00:01+00:00",
+      "latest": 664.370117,
+      "previous_close": 650.599976,
+      "change": 13.77014100000008,
+      "change_pct": 2.1165295892971385,
+      "day_change_pct": 2.1165295892971385,
+      "market_time": "2026-12-08T14:40:20+00:00",
       "currency": "USD",
       "exchange": "NMS",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 599.27002
-        },
-        {
-          "date": "2025-05-06",
-          "value": 587.309998
-        },
         {
           "date": "2025-05-07",
           "value": 596.809998
@@ -19102,18 +19138,26 @@
         {
           "date": "2026-12-04",
           "value": 625.700012
+        },
+        {
+          "date": "2026-12-07",
+          "value": 650.599976
+        },
+        {
+          "date": "2026-12-08",
+          "value": 664.370117
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": -0.518317521936229,
-        "1M": -0.6825377777777808,
-        "3M": 1.4478641487794652,
-        "6M": 5.514335919055657,
-        "1Y": -5.416234400449261,
-        "3Y": 96.58173185071605,
-        "5Y": 103.91735763156511
+        "1W": 2.5310040177772386,
+        "1M": 8.886354317344104,
+        "3M": 8.295321552302347,
+        "6M": 13.6471862870148,
+        "1Y": -0.3644077750043273,
+        "3Y": 99.6604408715252,
+        "5Y": 100.98321666858192
       },
       "series_id": "market.meta.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -19124,24 +19168,16 @@
       "symbol": "AVGO",
       "group": "us_tech",
       "unit": "USD",
-      "latest": 317.179993,
-      "previous_close": 344.079987,
-      "change": -26.899993999999992,
-      "change_pct": -7.81794786570949,
-      "day_change_pct": -7.81794786570949,
-      "market_time": "2026-12-04T21:00:00+00:00",
+      "latest": 313.179993,
+      "previous_close": 310.220001,
+      "change": 2.9599919999999997,
+      "change_pct": 0.9541589808711268,
+      "day_change_pct": 0.9541589808711268,
+      "market_time": "2026-12-08T14:40:19+00:00",
       "currency": "USD",
       "exchange": "NMS",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 200.720001
-        },
-        {
-          "date": "2025-05-06",
-          "value": 200.089996
-        },
         {
           "date": "2025-05-07",
           "value": 204.809998
@@ -20733,18 +20769,26 @@
         {
           "date": "2026-12-04",
           "value": 317.179993
+        },
+        {
+          "date": "2026-12-07",
+          "value": 310.220001
+        },
+        {
+          "date": "2026-12-08",
+          "value": 313.179993
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 1.54959245116979,
-        "1M": -2.550085326130813,
-        "3M": -11.377480213089907,
-        "6M": -17.771502357901824,
-        "1Y": -16.757212336974014,
-        "3Y": 247.35851464685982,
-        "5Y": 468.3007113165628
+        "1W": -8.38939719721803,
+        "1M": 6.636245996552526,
+        "3M": -15.026048757467159,
+        "6M": -20.13974148164278,
+        "1Y": -21.919723681081173,
+        "3Y": 231.65306893995555,
+        "5Y": 432.1122711722216
       },
       "series_id": "market.broadcom.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -20755,24 +20799,16 @@
       "symbol": "TSLA",
       "group": "us_tech",
       "unit": "USD",
-      "latest": 410.649994,
-      "previous_close": 424.76001,
-      "change": -14.11001600000003,
-      "change_pct": -3.321879571478499,
-      "day_change_pct": -3.321879571478499,
-      "market_time": "2026-12-04T21:00:01+00:00",
+      "latest": 356.720001,
+      "previous_close": 368.119995,
+      "change": -11.399993999999992,
+      "change_pct": -3.0968146677281116,
+      "day_change_pct": -3.0968146677281116,
+      "market_time": "2026-12-08T14:40:22+00:00",
       "currency": "USD",
       "exchange": "NMS",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 280.26001
-        },
-        {
-          "date": "2025-05-06",
-          "value": 275.350006
-        },
         {
           "date": "2025-05-07",
           "value": 276.220001
@@ -22364,18 +22400,26 @@
         {
           "date": "2026-12-04",
           "value": 410.649994
+        },
+        {
+          "date": "2026-12-07",
+          "value": 368.119995
+        },
+        {
+          "date": "2026-12-08",
+          "value": 356.720001
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 2.662498499999999,
-        "1M": 6.609722959527908,
-        "3M": 15.97661801766841,
-        "6M": 5.02557391304348,
-        "1Y": -9.653929354836709,
-        "3Y": 72.0216120474966,
-        "5Y": 21.377969750085278
+        "1W": -15.959098957809658,
+        "1M": -0.4187370877708152,
+        "3M": -3.1073454138706436,
+        "6M": -10.07360913208446,
+        "1Y": -18.849808556002344,
+        "3Y": 46.29265372855402,
+        "5Y": 0.11225695783061429
       },
       "series_id": "market.tesla.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -22386,20 +22430,16 @@
       "symbol": "RELIANCE.NS",
       "group": "india_stocks",
       "unit": "INR",
-      "latest": 1328.5,
-      "previous_close": 1341.599976,
-      "change": -13.09997599999997,
-      "change_pct": -0.9764442631444986,
-      "day_change_pct": -0.9764442631444986,
-      "market_time": "2026-12-07T07:55:04+00:00",
+      "latest": 1327.099976,
+      "previous_close": 1339.0,
+      "change": -11.90002400000003,
+      "change_pct": -0.8887247199402561,
+      "day_change_pct": -0.8887247199402561,
+      "market_time": "2026-12-08T10:10:00+00:00",
       "currency": "INR",
       "exchange": "NSI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-04-28",
-          "value": 1368.800049
-        },
         {
           "date": "2025-04-29",
           "value": 1399.699951
@@ -23994,19 +24034,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 1328.5
+          "value": 1339.0
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1327.099976
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": -3.968485112589537,
-        "1M": 0.6439393939393856,
-        "3M": 1.450935471554038,
-        "6M": 5.161081965571901,
-        "1Y": -13.767362021560881,
-        "3Y": 8.195052427975158,
-        "5Y": 20.85805426762075
+        "1W": -3.0677087675297754,
+        "1M": 0.5378769696969599,
+        "3M": 2.4866747550542856,
+        "6M": 4.5619309198980496,
+        "1Y": -13.992224497731698,
+        "3Y": 8.08103235264175,
+        "5Y": 18.920802453072305
       },
       "series_id": "market.reliance.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -24017,20 +24061,16 @@
       "symbol": "TCS.NS",
       "group": "india_stocks",
       "unit": "INR",
-      "latest": 2653.899902,
-      "previous_close": 2546.0,
-      "change": 107.89990200000011,
-      "change_pct": 4.238016575019643,
-      "day_change_pct": 4.238016575019643,
-      "market_time": "2026-12-07T07:55:03+00:00",
+      "latest": 2667.100098,
+      "previous_close": 2664.600098,
+      "change": 2.5,
+      "change_pct": 0.09382270915160794,
+      "day_change_pct": 0.09382270915160794,
+      "market_time": "2026-12-08T10:10:00+00:00",
       "currency": "INR",
       "exchange": "NSI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-04-28",
-          "value": 3443.5
-        },
         {
           "date": "2025-04-29",
           "value": 3472.5
@@ -25625,19 +25665,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 2653.899902
+          "value": 2664.600098
+        },
+        {
+          "date": "2026-12-08",
+          "value": 2667.100098
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": 2.0652239063133626,
-        "1M": 6.219727916750051,
-        "3M": 16.911889955947146,
-        "6M": 23.356884953506896,
-        "1Y": -18.043976834091424,
-        "3Y": -26.823284587735664,
-        "5Y": -25.961782619612215
+        "1W": 1.5999389902121797,
+        "1M": 6.748052751650979,
+        "3M": 18.248729682997112,
+        "6M": 23.993495955369593,
+        "1Y": -17.59307591534065,
+        "3Y": -26.459311935507845,
+        "5Y": -26.463366233811215
       },
       "series_id": "market.tcs.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -25648,20 +25692,16 @@
       "symbol": "HDFCBANK.NS",
       "group": "india_stocks",
       "unit": "INR",
-      "latest": 862.950012,
-      "previous_close": 862.099976,
-      "change": 0.8500360000000455,
-      "change_pct": 0.09860062912239839,
-      "day_change_pct": 0.09860062912239839,
-      "market_time": "2026-12-07T07:55:04+00:00",
+      "latest": 870.900024,
+      "previous_close": 869.0,
+      "change": 1.9000240000000304,
+      "change_pct": 0.2186448791714649,
+      "day_change_pct": 0.2186448791714649,
+      "market_time": "2026-12-08T10:10:00+00:00",
       "currency": "INR",
       "exchange": "NSI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-04-28",
-          "value": 960.099976
-        },
         {
           "date": "2025-04-29",
           "value": 954.400024
@@ -27256,19 +27296,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 862.950012
+          "value": 869.0
+        },
+        {
+          "date": "2026-12-08",
+          "value": 870.900024
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": -1.2981786750293267,
-        "1M": 9.476690390104658,
-        "3M": 21.456722308233633,
-        "6M": 16.827994850237758,
-        "1Y": -13.988834613641,
-        "3Y": 4.397536541907665,
-        "5Y": 13.121850842137285
+        "1W": 0.3283262530268116,
+        "1M": 10.485255185537579,
+        "3M": 23.883360455192037,
+        "6M": 17.95219777998611,
+        "1Y": -13.179140181735981,
+        "3Y": 5.359309132135759,
+        "5Y": 12.099368914422893
       },
       "series_id": "market.hdfcbank.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -27279,20 +27323,16 @@
       "symbol": "BHARTIARTL.NS",
       "group": "india_stocks",
       "unit": "INR",
-      "latest": 2024.800049,
-      "previous_close": 2049.0,
-      "change": -24.199951000000056,
-      "change_pct": -1.1810615422157178,
-      "day_change_pct": -1.1810615422157178,
-      "market_time": "2026-12-07T07:55:04+00:00",
+      "latest": 2033.800049,
+      "previous_close": 2055.0,
+      "change": -21.199951000000056,
+      "change_pct": -1.0316277858880805,
+      "day_change_pct": -1.0316277858880805,
+      "market_time": "2026-12-08T10:10:00+00:00",
       "currency": "INR",
       "exchange": "NSI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-04-28",
-          "value": 1821.800049
-        },
         {
           "date": "2025-04-29",
           "value": 1823.800049
@@ -28887,19 +28927,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 2024.800049
+          "value": 2055.0
+        },
+        {
+          "date": "2026-12-08",
+          "value": 2033.800049
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": -5.660904683695511,
-        "1M": -3.910397869974136,
-        "3M": 9.212516127292346,
-        "6M": 11.663817034397495,
-        "1Y": -3.983307949932624,
-        "3Y": 102.42939755061235,
-        "5Y": 189.73314996579464
+        "1W": -3.032318869632533,
+        "1M": -3.4832907985389405,
+        "3M": 10.29284430585684,
+        "6M": 13.05169811006115,
+        "1Y": -2.511739201934249,
+        "3Y": 103.32917260684829,
+        "5Y": 184.38788796013517
       },
       "series_id": "market.bharti.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -28910,20 +28954,16 @@
       "symbol": "ICICIBANK.NS",
       "group": "india_stocks",
       "unit": "INR",
-      "latest": 1654.300049,
-      "previous_close": 1663.0,
-      "change": -8.699951000000056,
-      "change_pct": -0.5231479855682535,
-      "day_change_pct": -0.5231479855682535,
-      "market_time": "2026-12-07T07:55:04+00:00",
+      "latest": 1666.5,
+      "previous_close": 1652.199951,
+      "change": 14.300048999999944,
+      "change_pct": 0.8655156412118756,
+      "day_change_pct": 0.8655156412118756,
+      "market_time": "2026-12-08T10:10:00+00:00",
       "currency": "INR",
       "exchange": "NSI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-04-28",
-          "value": 1428.800049
-        },
         {
           "date": "2025-04-29",
           "value": 1429.800049
@@ -30518,19 +30558,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 1654.300049
+          "value": 1652.199951
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1666.5
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": -1.8277803951496807,
-        "1M": 5.288957522377102,
-        "3M": 15.887919369527136,
-        "6M": 32.322837453062725,
-        "1Y": 18.800721651705565,
-        "3Y": 63.6543590322052,
-        "5Y": 125.18205879756424
+        "1W": 1.2454434993924623,
+        "1M": 6.065431006368449,
+        "3M": 19.086749422551108,
+        "6M": 30.70588235294118,
+        "1Y": 19.92659965330914,
+        "3Y": 64.86125929333753,
+        "5Y": 121.19723213600535
       },
       "series_id": "market.icicibank.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -30541,20 +30585,16 @@
       "symbol": "INFY.NS",
       "group": "india_stocks",
       "unit": "INR",
-      "latest": 1219.900024,
-      "previous_close": 1171.300049,
-      "change": 48.599975000000086,
-      "change_pct": 4.149233583785165,
-      "day_change_pct": 4.149233583785165,
-      "market_time": "2026-12-07T07:55:06+00:00",
+      "latest": 1228.900024,
+      "previous_close": 1221.900024,
+      "change": 7.0,
+      "change_pct": 0.5728782930280063,
+      "day_change_pct": 0.5728782930280063,
+      "market_time": "2026-12-08T10:10:01+00:00",
       "currency": "INR",
       "exchange": "NSI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-04-28",
-          "value": 1482.099976
-        },
         {
           "date": "2025-04-29",
           "value": 1497.5
@@ -32149,19 +32189,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 1219.900024
+          "value": 1221.900024
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1228.900024
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": 2.9972981493286532,
-        "1M": 3.2588453714133214,
-        "3M": 12.17471485057471,
-        "6M": 2.7197750633838114,
-        "1Y": -24.520476365241517,
-        "3Y": -18.190657924034614,
-        "5Y": -28.729588006011674
+        "1W": 4.436141342203559,
+        "1M": 4.020653380315142,
+        "3M": 13.576712014787429,
+        "6M": 4.117594931998525,
+        "1Y": -23.708716996692857,
+        "3Y": -17.587096923790146,
+        "5Y": -29.911310301920004
       },
       "series_id": "market.infosys.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -32172,20 +32216,16 @@
       "symbol": "LT.NS",
       "group": "india_stocks",
       "unit": "INR",
-      "latest": 4107.100098,
-      "previous_close": 4110.700195,
-      "change": -3.60009700000046,
-      "change_pct": -0.08757868074104246,
-      "day_change_pct": -0.08757868074104246,
-      "market_time": "2026-12-07T07:55:07+00:00",
+      "latest": 4160.0,
+      "previous_close": 4150.0,
+      "change": 10.0,
+      "change_pct": 0.24096385542168677,
+      "day_change_pct": 0.24096385542168677,
+      "market_time": "2026-12-08T10:10:00+00:00",
       "currency": "INR",
       "exchange": "NSI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-04-28",
-          "value": 3327.300049
-        },
         {
           "date": "2025-04-29",
           "value": 3322.300049
@@ -33780,19 +33820,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 4107.100098
+          "value": 4150.0
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4160.0
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": -2.211902428571433,
-        "1M": -0.2574276051683366,
-        "3M": 2.703178244561144,
-        "6M": 5.976005625080627,
-        "1Y": 1.7062093961676572,
-        "3Y": 21.56758743116274,
-        "5Y": 128.41333367550192
+        "1W": 0.6678951373181974,
+        "1M": 1.027267722195102,
+        "3M": 5.420539182683459,
+        "6M": 6.6502562550056155,
+        "1Y": 4.08587211955056,
+        "3Y": 23.133391358029918,
+        "5Y": 127.93895445658544
       },
       "series_id": "market.lt.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -33803,20 +33847,16 @@
       "symbol": "SBIN.NS",
       "group": "india_stocks",
       "unit": "INR",
-      "latest": 1122.0,
-      "previous_close": 1126.900024,
-      "change": -4.90002400000003,
-      "change_pct": -0.4348233113534861,
-      "day_change_pct": -0.4348233113534861,
-      "market_time": "2026-12-07T07:55:06+00:00",
+      "latest": 1123.0,
+      "previous_close": 1129.800049,
+      "change": -6.8000489999999445,
+      "change_pct": -0.6018807492545918,
+      "day_change_pct": -0.6018807492545918,
+      "market_time": "2026-12-08T10:10:00+00:00",
       "currency": "INR",
       "exchange": "NSI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-04-28",
-          "value": 817.349976
-        },
         {
           "date": "2025-04-29",
           "value": 812.549988
@@ -35411,19 +35451,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 1122.0
+          "value": 1129.800049
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1123.0
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": -3.649635036496346,
-        "1M": 10.162002945508108,
-        "3M": 11.541900112331627,
-        "6M": 14.262435591273249,
-        "1Y": 15.491507977354612,
-        "3Y": 82.6915177324816,
-        "5Y": 135.3681501480642
+        "1W": -1.1182487935143093,
+        "1M": 10.26018654884635,
+        "3M": 11.408730158730162,
+        "6M": 11.997605122198806,
+        "1Y": 17.419486806704644,
+        "3Y": 82.85434439712729,
+        "5Y": 128.46099632088692
       },
       "series_id": "market.sbi.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -35434,24 +35478,16 @@
       "symbol": "ASML.AS",
       "group": "europe_stocks",
       "unit": "EUR",
-      "latest": 1235.0,
-      "previous_close": 1263.800049,
-      "change": -28.800048999999944,
-      "change_pct": -2.278845377699455,
-      "day_change_pct": -2.278845377699455,
-      "market_time": "2026-12-04T16:39:05+00:00",
+      "latest": 1238.599976,
+      "previous_close": 1222.599976,
+      "change": 16.0,
+      "change_pct": 1.3086864317098597,
+      "day_change_pct": 1.3086864317098597,
+      "market_time": "2026-12-08T14:25:20+00:00",
       "currency": "EUR",
       "exchange": "AMS",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-16",
-          "value": 668.400024
-        },
-        {
-          "date": "2025-05-19",
-          "value": 662.400024
-        },
         {
           "date": "2025-05-20",
           "value": 660.0
@@ -37043,18 +37079,26 @@
         {
           "date": "2026-12-04",
           "value": 1235.0
+        },
+        {
+          "date": "2026-12-07",
+          "value": 1222.599976
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1238.599976
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 3.088480801335569,
-        "1M": -7.670452888823909,
-        "3M": -15.83753715408145,
-        "6M": -15.538227233875757,
-        "1Y": 29.008671835479017,
-        "3Y": 91.9788625893772,
-        "5Y": 81.29770672992882
+        "1W": 1.8418044649304521,
+        "1M": -3.5057651013854496,
+        "3M": -18.40579868247695,
+        "6M": -17.886505151633436,
+        "1Y": 28.592188597273392,
+        "3Y": 90.67118561593051,
+        "5Y": 75.56342678951098
       },
       "series_id": "market.asml.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -37065,24 +37109,16 @@
       "symbol": "SAP.DE",
       "group": "europe_stocks",
       "unit": "EUR",
-      "latest": 191.059998,
-      "previous_close": 186.020004,
-      "change": 5.039994000000007,
-      "change_pct": 2.7093828037978147,
-      "day_change_pct": 2.7093828037978147,
-      "market_time": "2026-12-04T16:39:33+00:00",
+      "latest": 190.199997,
+      "previous_close": 189.220001,
+      "change": 0.9799959999999999,
+      "change_pct": 0.5179135370578504,
+      "day_change_pct": 0.5179135370578504,
+      "market_time": "2026-12-08T14:25:17+00:00",
       "currency": "EUR",
       "exchange": "GER",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-14",
-          "value": 258.0
-        },
-        {
-          "date": "2025-05-15",
-          "value": 263.200012
-        },
         {
           "date": "2025-05-16",
           "value": 266.25
@@ -38674,18 +38710,26 @@
         {
           "date": "2026-12-04",
           "value": 191.059998
+        },
+        {
+          "date": "2026-12-07",
+          "value": 189.220001
+        },
+        {
+          "date": "2026-12-08",
+          "value": 190.199997
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": -2.341035076370035,
-        "1M": -10.844612540672715,
-        "3M": 2.8974607942817032,
-        "6M": 18.31805965613227,
-        "1Y": -9.083985983839703,
-        "3Y": 29.84912280718448,
-        "5Y": 67.3615901415
+        "1W": 0.22130783128520015,
+        "1M": -9.750891103202852,
+        "3M": 4.678040803710082,
+        "6M": 22.94764103970861,
+        "1Y": -9.471684165492123,
+        "3Y": 28.357407197340056,
+        "5Y": 60.723342427694526
       },
       "series_id": "market.sap.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -38696,24 +38740,16 @@
       "symbol": "SIE.DE",
       "group": "europe_stocks",
       "unit": "EUR",
-      "latest": 267.799988,
-      "previous_close": 269.25,
-      "change": -1.4500120000000152,
-      "change_pct": -0.5385374187558088,
-      "day_change_pct": -0.5385374187558088,
-      "market_time": "2026-12-04T16:36:20+00:00",
+      "latest": 265.450012,
+      "previous_close": 265.049988,
+      "change": 0.40002400000003036,
+      "change_pct": 0.15092398344120295,
+      "day_change_pct": 0.15092398344120295,
+      "market_time": "2026-12-08T14:25:22+00:00",
       "currency": "EUR",
       "exchange": "GER",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-14",
-          "value": 224.050003
-        },
-        {
-          "date": "2025-05-15",
-          "value": 221.850006
-        },
         {
           "date": "2025-05-16",
           "value": 219.949997
@@ -40305,18 +40341,26 @@
         {
           "date": "2026-12-04",
           "value": 267.799988
+        },
+        {
+          "date": "2026-12-07",
+          "value": 265.049988
+        },
+        {
+          "date": "2026-12-08",
+          "value": 265.450012
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 6.017411575200038,
-        "1M": -2.8478164958712138,
-        "3M": -1.7788395770146237,
-        "6M": -0.37202382613201745,
-        "1Y": 16.333619239795215,
-        "3Y": 68.70352750713344,
-        "5Y": 82.74873808681018
+        "1W": 2.6687388591176475,
+        "1M": 0.6827301501854066,
+        "3M": -2.5871515596330275,
+        "6M": 0.4351207159343673,
+        "1Y": 13.270751100386157,
+        "3Y": 63.43431552067869,
+        "5Y": 75.09894557655888
       },
       "series_id": "market.siemens_eu.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -40327,24 +40371,16 @@
       "symbol": "SU.PA",
       "group": "europe_stocks",
       "unit": "EUR",
-      "latest": 231.300003,
-      "previous_close": 237.899994,
-      "change": -6.599990999999989,
-      "change_pct": -2.774271192289307,
-      "day_change_pct": -2.774271192289307,
-      "market_time": "2026-12-04T16:36:50+00:00",
+      "latest": 229.399994,
+      "previous_close": 228.050003,
+      "change": 1.3499909999999886,
+      "change_pct": 0.5919714896912274,
+      "day_change_pct": 0.5919714896912274,
+      "market_time": "2026-12-08T14:25:17+00:00",
       "currency": "EUR",
       "exchange": "PAR",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-16",
-          "value": 219.149994
-        },
-        {
-          "date": "2025-05-19",
-          "value": 218.649994
-        },
         {
           "date": "2025-05-20",
           "value": 221.550003
@@ -41936,18 +41972,26 @@
         {
           "date": "2026-12-04",
           "value": 231.300003
+        },
+        {
+          "date": "2026-12-07",
+          "value": 228.050003
+        },
+        {
+          "date": "2026-12-08",
+          "value": 229.399994
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 5.040874728077327,
-        "1M": -0.10796804006087957,
-        "3M": -19.68749895833333,
-        "6M": -14.030844335142657,
-        "1Y": -2.6310250141314495,
-        "3Y": 36.04281705580949,
-        "5Y": 44.67100060448459
+        "1W": -0.3475252000111895,
+        "1M": 0.3280122543978692,
+        "3M": -23.431245191630612,
+        "6M": -12.924659878170752,
+        "1Y": -3.4511834145324105,
+        "3Y": 31.13066844483059,
+        "5Y": 37.94346955002761
       },
       "series_id": "market.schneider.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -41958,24 +42002,16 @@
       "symbol": "AIR.PA",
       "group": "europe_stocks",
       "unit": "EUR",
-      "latest": 200.850006,
-      "previous_close": 202.850006,
-      "change": -2.0,
-      "change_pct": -0.9859501803514858,
-      "day_change_pct": -0.9859501803514858,
-      "market_time": "2026-12-04T16:39:22+00:00",
+      "latest": 198.039993,
+      "previous_close": 198.460007,
+      "change": -0.42001399999998057,
+      "change_pct": -0.2116365943693535,
+      "day_change_pct": -0.2116365943693535,
+      "market_time": "2026-12-08T14:25:23+00:00",
       "currency": "EUR",
       "exchange": "PAR",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-16",
-          "value": 160.240005
-        },
-        {
-          "date": "2025-05-19",
-          "value": 161.899994
-        },
         {
           "date": "2025-05-20",
           "value": 161.839996
@@ -43567,18 +43603,26 @@
         {
           "date": "2026-12-04",
           "value": 200.850006
+        },
+        {
+          "date": "2026-12-07",
+          "value": 198.460007
+        },
+        {
+          "date": "2026-12-08",
+          "value": 198.039993
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 2.6210938962748065,
-        "1M": 0.37481258246439,
-        "3M": 0.9499391503338783,
-        "6M": 12.231782601573116,
-        "1Y": 1.9439660553453253,
-        "3Y": 47.078213929089245,
-        "5Y": 103.8051749222169
+        "1W": 4.001677912001678,
+        "1M": 0.8350300662432808,
+        "3M": -1.3253632485106581,
+        "6M": 12.689192765187428,
+        "1Y": -0.02019840448103105,
+        "3Y": 39.641787635788226,
+        "5Y": 84.63545525572525
       },
       "series_id": "market.airbus.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -43589,24 +43633,16 @@
       "symbol": "MC.PA",
       "group": "europe_stocks",
       "unit": "EUR",
-      "latest": 396.649994,
-      "previous_close": 398.799988,
-      "change": -2.1499939999999924,
-      "change_pct": -0.5391158637647683,
-      "day_change_pct": -0.5391158637647683,
-      "market_time": "2026-12-04T16:36:16+00:00",
+      "latest": 397.5,
+      "previous_close": 399.0,
+      "change": -1.5,
+      "change_pct": -0.37593984962406013,
+      "day_change_pct": -0.37593984962406013,
+      "market_time": "2026-12-08T14:25:23+00:00",
       "currency": "EUR",
       "exchange": "PAR",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-16",
-          "value": 503.899994
-        },
-        {
-          "date": "2025-05-19",
-          "value": 498.600006
-        },
         {
           "date": "2025-05-20",
           "value": 504.899994
@@ -45198,18 +45234,26 @@
         {
           "date": "2026-12-04",
           "value": 396.649994
+        },
+        {
+          "date": "2026-12-07",
+          "value": 399.0
+        },
+        {
+          "date": "2026-12-08",
+          "value": 397.5
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": -1.072457381545111,
-        "1M": -4.708710150150153,
-        "3M": -7.562342471745387,
-        "6M": -17.200708916414797,
-        "1Y": -37.34796887750949,
-        "3Y": -44.38446616290859,
-        "5Y": -42.09489138686131
+        "1W": -0.12562814070351536,
+        "1M": -2.752293577981646,
+        "3M": -6.810453362385271,
+        "6M": -19.256548915455184,
+        "1Y": -36.420346709782216,
+        "3Y": -46.21837195134748,
+        "5Y": -44.38225922402811
       },
       "series_id": "market.lvmh.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -45220,24 +45264,16 @@
       "symbol": "NOVO-B.CO",
       "group": "europe_stocks",
       "unit": "DKK",
-      "latest": 286.200012,
-      "previous_close": 288.100006,
-      "change": -1.8999939999999924,
-      "change_pct": -0.6594911351719973,
-      "day_change_pct": -0.6594911351719973,
-      "market_time": "2026-12-04T15:59:32+00:00",
+      "latest": 283.899994,
+      "previous_close": 282.75,
+      "change": 1.1499939999999924,
+      "change_pct": 0.40671759504862687,
+      "day_change_pct": 0.40671759504862687,
+      "market_time": "2026-12-08T14:40:12+00:00",
       "currency": "DKK",
       "exchange": "CPH",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-01",
-          "value": 444.25
-        },
-        {
-          "date": "2025-05-02",
-          "value": 455.899994
-        },
         {
           "date": "2025-05-05",
           "value": 459.100006
@@ -46829,18 +46865,26 @@
         {
           "date": "2026-12-04",
           "value": 286.200012
+        },
+        {
+          "date": "2026-12-07",
+          "value": 282.75
+        },
+        {
+          "date": "2026-12-08",
+          "value": 283.899994
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 1.9957255453515677,
-        "1M": 0.3506311212918112,
-        "3M": -4.2489067430359295,
-        "6M": 0.8279041572400114,
-        "1Y": -6.409410323456244,
-        "3Y": -58.346671227361526,
-        "5Y": -18.7278100592556
+        "1W": -0.17580872382155777,
+        "1M": 5.362769106130139,
+        "3M": -2.7739746575342505,
+        "6M": 5.343225974025967,
+        "1Y": -5.05016923076923,
+        "3Y": -57.53813876894306,
+        "5Y": -23.124829887619715
       },
       "series_id": "market.novo.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -46851,20 +46895,16 @@
       "symbol": "SHEL.L",
       "group": "europe_stocks",
       "unit": "GBp",
-      "latest": 3757.5,
-      "previous_close": 3757.5,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "day_change_pct": 0.0,
-      "market_time": "2026-12-07T07:20:00+00:00",
+      "latest": 3824.0,
+      "previous_close": 3809.0,
+      "change": 15.0,
+      "change_pct": 0.3938041480703596,
+      "day_change_pct": 0.3938041480703596,
+      "market_time": "2026-12-08T14:25:22+00:00",
       "currency": "GBp",
       "exchange": "LSE",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-13",
-          "value": 2522.5
-        },
         {
           "date": "2025-05-14",
           "value": 2514.5
@@ -48459,19 +48499,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 3757.5
+          "value": 3809.0
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3824.0
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": 1.787891101178385,
-        "1M": 0.9402283411685586,
-        "3M": 7.896625987078254,
-        "6M": 15.864939870490291,
-        "1Y": 36.1413043478261,
-        "3Y": 49.0775639754017,
-        "5Y": 121.6029755357817
+        "1W": 2.300695559122534,
+        "1M": 2.726662189388862,
+        "3M": 9.241536923296678,
+        "6M": 20.157109190887667,
+        "1Y": 39.054545454545455,
+        "3Y": 51.71592937909144,
+        "5Y": 126.11164325891112
       },
       "series_id": "market.shell.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -48482,24 +48526,16 @@
       "symbol": "CAT",
       "group": "heavy_industry",
       "unit": "USD",
-      "latest": 586.440002,
-      "previous_close": 596.109985,
-      "change": -9.669983000000002,
-      "change_pct": -1.622181014129465,
-      "day_change_pct": -1.622181014129465,
-      "market_time": "2026-12-04T21:00:02+00:00",
+      "latest": 559.799988,
+      "previous_close": 563.690002,
+      "change": -3.8900140000000647,
+      "change_pct": -0.690098101119073,
+      "day_change_pct": -0.690098101119073,
+      "market_time": "2026-12-08T14:40:25+00:00",
       "currency": "USD",
       "exchange": "NYQ",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 323.109985
-        },
-        {
-          "date": "2025-05-06",
-          "value": 320.890015
-        },
         {
           "date": "2025-05-07",
           "value": 320.290009
@@ -50091,18 +50127,26 @@
         {
           "date": "2026-12-04",
           "value": 586.440002
+        },
+        {
+          "date": "2026-12-07",
+          "value": 563.690002
+        },
+        {
+          "date": "2026-12-08",
+          "value": 559.799988
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 4.397054231442565,
-        "1M": -0.8219154572348675,
-        "3M": -27.950463110424696,
-        "6M": -35.14840721977285,
-        "1Y": -2.121342149858607,
-        "3Y": 129.80524213483883,
-        "5Y": 196.48129075104214
+        "1W": -5.1202558410830985,
+        "1M": 0.2094379087281606,
+        "3M": -31.937554516524525,
+        "6M": -38.799608543134035,
+        "1Y": -6.152558591785418,
+        "3Y": 115.7225387283237,
+        "5Y": 174.1564143772328
       },
       "series_id": "market.caterpillar.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -50113,24 +50157,16 @@
       "symbol": "DE",
       "group": "heavy_industry",
       "unit": "USD",
-      "latest": 670.159973,
-      "previous_close": 665.789978,
-      "change": 4.369995000000017,
-      "change_pct": 0.656362388200445,
-      "day_change_pct": 0.656362388200445,
-      "market_time": "2026-12-04T21:00:02+00:00",
+      "latest": 653.539978,
+      "previous_close": 661.219971,
+      "change": -7.679992999999968,
+      "change_pct": -1.1614883604294475,
+      "day_change_pct": -1.1614883604294475,
+      "market_time": "2026-12-08T14:40:23+00:00",
       "currency": "USD",
       "exchange": "NYQ",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 481.339996
-        },
-        {
-          "date": "2025-05-06",
-          "value": 475.299988
-        },
         {
           "date": "2025-05-07",
           "value": 472.399994
@@ -51722,18 +51758,26 @@
         {
           "date": "2026-12-04",
           "value": 670.159973
+        },
+        {
+          "date": "2026-12-07",
+          "value": 661.219971
+        },
+        {
+          "date": "2026-12-08",
+          "value": 653.539978
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 2.4333552279492965,
-        "1M": -0.9371806356245349,
-        "3M": -3.3697251773938675,
-        "6M": 14.863562783273121,
-        "1Y": 38.74085965414336,
-        "3Y": 85.5679086129517,
-        "5Y": 91.89096099790865
+        "1W": 0.0612369462618334,
+        "1M": -2.696351574908906,
+        "3M": -3.994241887216421,
+        "6M": 13.200415491301221,
+        "1Y": 40.13937377326848,
+        "3Y": 79.70686464050036,
+        "5Y": 81.00592190220972
       },
       "series_id": "market.deere.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -51744,24 +51788,16 @@
       "symbol": "GEV",
       "group": "heavy_industry",
       "unit": "USD",
-      "latest": 785.169983,
-      "previous_close": 841.390015,
-      "change": -56.22003199999995,
-      "change_pct": -6.681804038285379,
-      "day_change_pct": -6.681804038285379,
-      "market_time": "2026-12-04T21:00:02+00:00",
+      "latest": 729.630005,
+      "previous_close": 731.419983,
+      "change": -1.7899780000000192,
+      "change_pct": -0.24472642826331137,
+      "day_change_pct": -0.24472642826331137,
+      "market_time": "2026-12-08T14:40:27+00:00",
       "currency": "USD",
       "exchange": "NYQ",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 401.100006
-        },
-        {
-          "date": "2025-05-06",
-          "value": 401.230011
-        },
         {
           "date": "2025-05-07",
           "value": 406.809998
@@ -53353,18 +53389,26 @@
         {
           "date": "2026-12-04",
           "value": 785.169983
+        },
+        {
+          "date": "2026-12-07",
+          "value": 731.419983
+        },
+        {
+          "date": "2026-12-08",
+          "value": 729.630005
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 6.780811512915141,
-        "1M": -5.722660450169625,
-        "3M": -16.644198418461297,
-        "6M": -15.899573096361008,
-        "1Y": 24.806472909502443,
-        "3Y": 498.22474895238093,
-        "5Y": 498.22474895238093
+        "1W": -9.10528810052491,
+        "1M": -5.74595094520064,
+        "3M": -24.881859910598802,
+        "6M": -20.705321309647662,
+        "1Y": 17.32271697098373,
+        "3Y": 455.9085752380952,
+        "5Y": 455.9085752380952
       },
       "series_id": "market.gevernova.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -53375,24 +53419,16 @@
       "symbol": "SIE.DE",
       "group": "heavy_industry",
       "unit": "EUR",
-      "latest": 267.799988,
-      "previous_close": 269.25,
-      "change": -1.4500120000000152,
-      "change_pct": -0.5385374187558088,
-      "day_change_pct": -0.5385374187558088,
-      "market_time": "2026-12-04T16:36:20+00:00",
+      "latest": 265.450012,
+      "previous_close": 265.049988,
+      "change": 0.40002400000003036,
+      "change_pct": 0.15092398344120295,
+      "day_change_pct": 0.15092398344120295,
+      "market_time": "2026-12-08T14:25:22+00:00",
       "currency": "EUR",
       "exchange": "GER",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-14",
-          "value": 224.050003
-        },
-        {
-          "date": "2025-05-15",
-          "value": 221.850006
-        },
         {
           "date": "2025-05-16",
           "value": 219.949997
@@ -54984,18 +55020,26 @@
         {
           "date": "2026-12-04",
           "value": 267.799988
+        },
+        {
+          "date": "2026-12-07",
+          "value": 265.049988
+        },
+        {
+          "date": "2026-12-08",
+          "value": 265.450012
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 6.017411575200038,
-        "1M": -2.8478164958712138,
-        "3M": -1.7788395770146237,
-        "6M": -0.37202382613201745,
-        "1Y": 16.333619239795215,
-        "3Y": 68.70352750713344,
-        "5Y": 82.74873808681018
+        "1W": 2.6687388591176475,
+        "1M": 0.6827301501854066,
+        "3M": -2.5871515596330275,
+        "6M": 0.4351207159343673,
+        "1Y": 13.270751100386157,
+        "3Y": 63.43431552067869,
+        "5Y": 75.09894557655888
       },
       "series_id": "market.siemens_heavy.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -55006,24 +55050,16 @@
       "symbol": "ABBN.SW",
       "group": "heavy_industry",
       "unit": "CHF",
-      "latest": 70.519997,
-      "previous_close": 71.580002,
-      "change": -1.0600049999999896,
-      "change_pct": -1.4808675193945786,
-      "day_change_pct": -1.4808675193945786,
-      "market_time": "2026-12-04T16:31:19+00:00",
+      "latest": 69.639999,
+      "previous_close": 69.400002,
+      "change": 0.23999700000000246,
+      "change_pct": 0.34581699291594037,
+      "day_change_pct": 0.34581699291594037,
+      "market_time": "2026-12-08T14:25:21+00:00",
       "currency": "CHF",
       "exchange": "EBS",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-06",
-          "value": 44.689999
-        },
-        {
-          "date": "2025-05-07",
-          "value": 44.32
-        },
         {
           "date": "2025-05-08",
           "value": 45.049999
@@ -56615,18 +56651,26 @@
         {
           "date": "2026-12-04",
           "value": 70.519997
+        },
+        {
+          "date": "2026-12-07",
+          "value": 69.400002
+        },
+        {
+          "date": "2026-12-08",
+          "value": 69.639999
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 7.271066543080829,
-        "1M": 0.08515186041941902,
-        "3M": -9.310705779045625,
-        "6M": -15.13838905266881,
-        "1Y": 20.919062071330586,
-        "3Y": 99.32163653698032,
-        "5Y": 126.8180697717114
+        "1W": 0.6067581536151723,
+        "1M": 3.971328576978417,
+        "3M": -14.003462064579075,
+        "6M": -13.512168908799138,
+        "1Y": 17.476383560667742,
+        "3Y": 93.60577443409022,
+        "5Y": 114.77634438998723
       },
       "series_id": "market.abb.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -56637,24 +56681,16 @@
       "symbol": "HON",
       "group": "heavy_industry",
       "unit": "USD",
-      "latest": 232.740005,
-      "previous_close": 237.320007,
-      "change": -4.5800020000000075,
-      "change_pct": -1.9298844871515648,
-      "day_change_pct": -1.9298844871515648,
-      "market_time": "2026-12-04T21:00:01+00:00",
+      "latest": 230.549255,
+      "previous_close": 230.25,
+      "change": 0.29925499999998806,
+      "change_pct": 0.1299695982627527,
+      "day_change_pct": 0.1299695982627527,
+      "market_time": "2026-12-08T14:40:00+00:00",
       "currency": "USD",
       "exchange": "NMS",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 211.779907
-        },
-        {
-          "date": "2025-05-06",
-          "value": 207.509705
-        },
         {
           "date": "2025-05-07",
           "value": 212.135757
@@ -58246,18 +58282,26 @@
         {
           "date": "2026-12-04",
           "value": 232.740005
+        },
+        {
+          "date": "2026-12-07",
+          "value": 230.25
+        },
+        {
+          "date": "2026-12-08",
+          "value": 230.549255
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 1.8644997700367538,
-        "1M": 1.868956091088747,
-        "3M": 11.034780730715221,
-        "6M": 3.7143469518265304,
-        "1Y": 15.443788900585375,
-        "3Y": 19.550431316414073,
-        "5Y": 15.702492260165112
+        "1W": -1.4156957093316769,
+        "1M": 4.77130282065934,
+        "3M": 10.713239274077036,
+        "6M": 1.9141001886608278,
+        "1Y": 14.500088786898813,
+        "3Y": 19.84906683229233,
+        "5Y": 13.969343447654614
       },
       "series_id": "market.honeywell.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -58268,20 +58312,16 @@
       "symbol": "LT.NS",
       "group": "heavy_industry",
       "unit": "INR",
-      "latest": 4107.799805,
-      "previous_close": 4110.700195,
-      "change": -2.900390000000698,
-      "change_pct": -0.07055707938828892,
-      "day_change_pct": -0.07055707938828892,
-      "market_time": "2026-12-07T07:55:14+00:00",
+      "latest": 4160.0,
+      "previous_close": 4150.0,
+      "change": 10.0,
+      "change_pct": 0.24096385542168677,
+      "day_change_pct": 0.24096385542168677,
+      "market_time": "2026-12-08T10:10:00+00:00",
       "currency": "INR",
       "exchange": "NSI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-04-28",
-          "value": 3327.300049
-        },
         {
           "date": "2025-04-29",
           "value": 3322.300049
@@ -59876,19 +59916,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 4107.799805
+          "value": 4150.0
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4160.0
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": -2.195242738095249,
-        "1M": -0.24043494016446898,
-        "3M": 2.720675293823449,
-        "6M": 5.9940602502902784,
-        "1Y": 1.723536596615638,
-        "3Y": 21.58829831959228,
-        "5Y": 128.45224736269057
+        "1W": 0.6678951373181974,
+        "1M": 1.027267722195102,
+        "3M": 5.420539182683459,
+        "6M": 6.6502562550056155,
+        "1Y": 4.08587211955056,
+        "3Y": 23.133391358029918,
+        "5Y": 127.93895445658544
       },
       "series_id": "market.lt_heavy.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -59899,20 +59943,16 @@
       "symbol": "7011.T",
       "group": "heavy_industry",
       "unit": "JPY",
-      "latest": 3020.0,
-      "previous_close": 3037.0,
-      "change": -17.0,
-      "change_pct": -0.5597629239380968,
-      "day_change_pct": -0.5597629239380968,
-      "market_time": "2026-12-07T06:30:00+00:00",
+      "latest": 3007.0,
+      "previous_close": 3020.0,
+      "change": -13.0,
+      "change_pct": -0.4304635761589404,
+      "day_change_pct": -0.4304635761589404,
+      "market_time": "2026-12-08T06:30:00+00:00",
       "currency": "JPY",
       "exchange": "JPX",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-04-16",
-          "value": 2564.0
-        },
         {
           "date": "2025-04-17",
           "value": 2630.0
@@ -61508,18 +61548,22 @@
         {
           "date": "2026-12-07",
           "value": 3020.0
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3007.0
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": 6.90265486725663,
-        "1M": 3.6909871244635184,
-        "3M": -21.128231914337945,
-        "6M": -18.356312516896455,
-        "1Y": -26.034778349252996,
-        "3Y": 291.2930871929477,
-        "5Y": 1013.7746881159807
+        "1W": 3.743315508021383,
+        "1M": 3.2446351931330497,
+        "3M": -18.905070118662348,
+        "6M": -17.139707908514744,
+        "1Y": -28.54087452471483,
+        "3Y": 289.6087129765542,
+        "5Y": 1007.5506445672191
       },
       "series_id": "market.mhi.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -61530,24 +61574,16 @@
       "symbol": "LMT",
       "group": "defence",
       "unit": "USD",
-      "latest": 627.109985,
-      "previous_close": 618.280029,
-      "change": 8.829956000000038,
-      "change_pct": 1.42814834473653,
-      "day_change_pct": 1.42814834473653,
-      "market_time": "2026-12-04T21:00:02+00:00",
+      "latest": 615.117615,
+      "previous_close": 618.23999,
+      "change": -3.1223750000000337,
+      "change_pct": -0.5050425482829141,
+      "day_change_pct": -0.5050425482829141,
+      "market_time": "2026-12-08T14:40:00+00:00",
       "currency": "USD",
       "exchange": "NYQ",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 471.559998
-        },
-        {
-          "date": "2025-05-06",
-          "value": 468.209991
-        },
         {
           "date": "2025-05-07",
           "value": 471.320007
@@ -63139,18 +63175,26 @@
         {
           "date": "2026-12-04",
           "value": 627.109985
+        },
+        {
+          "date": "2026-12-07",
+          "value": 618.23999
+        },
+        {
+          "date": "2026-12-08",
+          "value": 615.117615
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 3.5039908603684777,
-        "1M": 5.389555019108316,
-        "3M": 19.38584190871646,
-        "6M": 19.732314996710066,
-        "1Y": 39.87063156189632,
-        "3Y": 40.53200050493011,
-        "5Y": 87.86435060581978
+        "1W": 2.6479123904881163,
+        "1M": 8.47104404315484,
+        "3M": 14.728637035368287,
+        "6M": 16.0314657156597,
+        "1Y": 32.175342384982784,
+        "3Y": 37.29691310715155,
+        "5Y": 80.34409477094297
       },
       "series_id": "market.lockheed.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -63161,24 +63205,16 @@
       "symbol": "RTX",
       "group": "defence",
       "unit": "USD",
-      "latest": 206.259995,
-      "previous_close": 205.490005,
-      "change": 0.7699900000000071,
-      "change_pct": 0.3747092224753253,
-      "day_change_pct": 0.3747092224753253,
-      "market_time": "2026-12-04T21:00:02+00:00",
+      "latest": 201.779495,
+      "previous_close": 203.160004,
+      "change": -1.3805089999999893,
+      "change_pct": -0.6795181004229501,
+      "day_change_pct": -0.6795181004229501,
+      "market_time": "2026-12-08T14:40:18+00:00",
       "currency": "USD",
       "exchange": "NYQ",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 128.589996
-        },
-        {
-          "date": "2025-05-06",
-          "value": 128.160004
-        },
         {
           "date": "2025-05-07",
           "value": 127.5
@@ -64770,18 +64806,26 @@
         {
           "date": "2026-12-04",
           "value": 206.259995
+        },
+        {
+          "date": "2026-12-07",
+          "value": 203.160004
+        },
+        {
+          "date": "2026-12-08",
+          "value": 201.779495
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 3.9197899822609905,
-        "1M": 3.9459770580146047,
-        "3M": 2.7242403459817766,
-        "6M": 13.962091442563374,
-        "1Y": 20.401609601326353,
-        "3Y": 149.4376466456005,
-        "5Y": 154.2966249007937
+        "1W": 0.7839208556643218,
+        "1M": 6.46309083766734,
+        "3M": 1.4936356470362178,
+        "6M": 11.136537355546782,
+        "1Y": 17.641960292864734,
+        "3Y": 148.13022011805214,
+        "5Y": 133.27109248554913
       },
       "series_id": "market.rtx.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -64792,24 +64836,16 @@
       "symbol": "NOC",
       "group": "defence",
       "unit": "USD",
-      "latest": 586.799988,
-      "previous_close": 585.630005,
-      "change": 1.169983000000002,
-      "change_pct": 0.1997819425252984,
-      "day_change_pct": 0.1997819425252984,
-      "market_time": "2026-12-04T21:00:02+00:00",
+      "latest": 572.130005,
+      "previous_close": 575.090027,
+      "change": -2.960021999999981,
+      "change_pct": -0.5147058479593458,
+      "day_change_pct": -0.5147058479593458,
+      "market_time": "2026-12-08T14:40:23+00:00",
       "currency": "USD",
       "exchange": "NYQ",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 493.329987
-        },
-        {
-          "date": "2025-05-06",
-          "value": 487.480011
-        },
         {
           "date": "2025-05-07",
           "value": 486.040009
@@ -66401,18 +66437,26 @@
         {
           "date": "2026-12-04",
           "value": 586.799988
+        },
+        {
+          "date": "2026-12-07",
+          "value": 575.090027
+        },
+        {
+          "date": "2026-12-08",
+          "value": 572.130005
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 4.511375195166045,
-        "1M": 11.696966747363092,
-        "3M": 13.946174761978124,
-        "6M": 7.788383932914744,
-        "1Y": 6.112113562386967,
-        "3Y": 23.119533049648556,
-        "5Y": 63.983901900110695
+        "1W": 3.0957730657729776,
+        "1M": 8.975066018265053,
+        "3M": 10.32627294622499,
+        "6M": 4.275798335408476,
+        "1Y": 3.3546511791121114,
+        "3Y": 20.132284514435696,
+        "5Y": 57.139721301213676
       },
       "series_id": "market.northrop.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -66423,24 +66467,16 @@
       "symbol": "GD",
       "group": "defence",
       "unit": "USD",
-      "latest": 377.109985,
-      "previous_close": 374.170013,
-      "change": 2.9399720000000116,
-      "change_pct": 0.7857315920183084,
-      "day_change_pct": 0.7857315920183084,
-      "market_time": "2026-12-04T21:00:02+00:00",
+      "latest": 371.970001,
+      "previous_close": 372.519989,
+      "change": -0.5499879999999848,
+      "change_pct": -0.14763986262224035,
+      "day_change_pct": -0.14763986262224035,
+      "market_time": "2026-12-08T14:40:03+00:00",
       "currency": "USD",
       "exchange": "NYQ",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 272.140015
-        },
-        {
-          "date": "2025-05-06",
-          "value": 270.609985
-        },
         {
           "date": "2025-05-07",
           "value": 269.450012
@@ -68032,18 +68068,26 @@
         {
           "date": "2026-12-04",
           "value": 377.109985
+        },
+        {
+          "date": "2026-12-07",
+          "value": 372.519989
+        },
+        {
+          "date": "2026-12-08",
+          "value": 371.970001
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 3.7841260919250663,
-        "1M": 3.3546167587718445,
-        "3M": 4.930568257440315,
-        "6M": 8.852898863567148,
-        "1Y": 10.362883159629499,
-        "3Y": 50.308894935266046,
-        "5Y": 90.81615921630927
+        "1W": 1.010183570943668,
+        "1M": 5.058465542893664,
+        "3M": 4.316006102720515,
+        "6M": 7.605302167429739,
+        "1Y": 10.70205944162199,
+        "3Y": 47.43747723676064,
+        "5Y": 85.17024678489031
       },
       "series_id": "market.generaldynamics.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -68054,24 +68098,16 @@
       "symbol": "BA.L",
       "group": "defence",
       "unit": "GBp",
-      "latest": 2079.0,
-      "previous_close": 2061.0,
-      "change": 18.0,
-      "change_pct": 0.8733624454148471,
-      "day_change_pct": 0.8733624454148471,
-      "market_time": "2026-12-04T18:15:38+00:00",
+      "latest": 2088.0,
+      "previous_close": 2073.0,
+      "change": 15.0,
+      "change_pct": 0.723589001447178,
+      "day_change_pct": 0.723589001447178,
+      "market_time": "2026-12-08T14:25:23+00:00",
       "currency": "GBp",
       "exchange": "LSE",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-12",
-          "value": 1665.5
-        },
-        {
-          "date": "2025-05-13",
-          "value": 1673.5
-        },
         {
           "date": "2025-05-14",
           "value": 1701.0
@@ -69663,18 +69699,26 @@
         {
           "date": "2026-12-04",
           "value": 2079.0
+        },
+        {
+          "date": "2026-12-07",
+          "value": 2073.0
+        },
+        {
+          "date": "2026-12-08",
+          "value": 2088.0
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 7.776049766718507,
-        "1M": 4.577464788732399,
-        "3M": 6.261180679785339,
-        "6M": 7.692307692307687,
-        "1Y": 23.273050696709152,
-        "3Y": 99.0426041168023,
-        "5Y": 277.45098861548996
+        "1W": 7.0769230769230695,
+        "1M": 13.10942578548213,
+        "3M": 7.43503987651144,
+        "6M": 7.990690457719163,
+        "1Y": 23.477232406859837,
+        "3Y": 100.28776978417264,
+        "5Y": 276.759284516219
       },
       "series_id": "market.bae.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -69685,24 +69729,16 @@
       "symbol": "RHM.DE",
       "group": "defence",
       "unit": "EUR",
-      "latest": 800.200012,
-      "previous_close": 765.400024,
-      "change": 34.799987999999985,
-      "change_pct": 4.54664056817432,
-      "day_change_pct": 4.54664056817432,
-      "market_time": "2026-12-04T16:36:10+00:00",
+      "latest": 762.0,
+      "previous_close": 778.099976,
+      "change": -16.09997599999997,
+      "change_pct": -2.0691397630887436,
+      "day_change_pct": -2.0691397630887436,
+      "market_time": "2026-12-08T14:25:20+00:00",
       "currency": "EUR",
       "exchange": "GER",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-14",
-          "value": 1592.0
-        },
-        {
-          "date": "2025-05-15",
-          "value": 1682.0
-        },
         {
           "date": "2025-05-16",
           "value": 1723.0
@@ -71294,18 +71330,26 @@
         {
           "date": "2026-12-04",
           "value": 800.200012
+        },
+        {
+          "date": "2026-12-07",
+          "value": 778.099976
+        },
+        {
+          "date": "2026-12-08",
+          "value": 762.0
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 1.1503016402569122,
-        "1M": -20.251146814802144,
-        "3M": -22.611217408123785,
-        "6M": -33.856837527702886,
-        "1Y": -48.03896025974026,
-        "3Y": 182.25749982363317,
-        "5Y": 900.250015
+        "1W": -0.5481613069982627,
+        "1M": -6.238465762444212,
+        "3M": -27.55277006076655,
+        "6M": -36.878725072115245,
+        "1Y": -51.92429022082019,
+        "3Y": 167.65014677976197,
+        "5Y": 813.8882554769101
       },
       "series_id": "market.rheinmetall.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -71316,24 +71360,16 @@
       "symbol": "LDO.MI",
       "group": "defence",
       "unit": "EUR",
-      "latest": 55.639999,
-      "previous_close": 55.369999,
-      "change": 0.2700000000000031,
-      "change_pct": 0.4876286885972368,
-      "day_change_pct": 0.4876286885972368,
-      "market_time": "2026-12-04T16:35:29+00:00",
+      "latest": 56.119999,
+      "previous_close": 55.599998,
+      "change": 0.5200010000000006,
+      "change_pct": 0.9352536307645203,
+      "day_change_pct": 0.9352536307645203,
+      "market_time": "2026-12-08T14:25:19+00:00",
       "currency": "EUR",
       "exchange": "MIL",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-13",
-          "value": 45.43
-        },
-        {
-          "date": "2025-05-14",
-          "value": 45.48
-        },
         {
           "date": "2025-05-15",
           "value": 47.310001
@@ -72925,18 +72961,26 @@
         {
           "date": "2026-12-04",
           "value": 55.639999
+        },
+        {
+          "date": "2026-12-07",
+          "value": 55.599998
+        },
+        {
+          "date": "2026-12-08",
+          "value": 56.119999
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 6.630891146032969,
-        "1M": 8.841940705045804,
-        "3M": 10.265557080173537,
-        "6M": 7.288850611476083,
-        "1Y": 17.507922598011525,
-        "3Y": 300.1438259618842,
-        "5Y": 830.1236877298562
+        "1W": 6.692017364715497,
+        "1M": 16.746409402954022,
+        "3M": 10.75587372235538,
+        "6M": 7.860849660981173,
+        "1Y": 16.455696544006983,
+        "3Y": 305.1985487364621,
+        "5Y": 821.5106568144499
       },
       "series_id": "market.leonardo.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -72947,24 +72991,16 @@
       "symbol": "HO.PA",
       "group": "defence",
       "unit": "EUR",
-      "latest": 260.299988,
-      "previous_close": 258.700012,
-      "change": 1.5999759999999696,
-      "change_pct": 0.6184676945434272,
-      "day_change_pct": 0.6184676945434272,
-      "market_time": "2026-12-04T16:38:47+00:00",
+      "latest": 261.600006,
+      "previous_close": 260.200012,
+      "change": 1.3999939999999924,
+      "change_pct": 0.5380453249171996,
+      "day_change_pct": 0.5380453249171996,
+      "market_time": "2026-12-08T14:25:07+00:00",
       "currency": "EUR",
       "exchange": "PAR",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-16",
-          "value": 250.800003
-        },
-        {
-          "date": "2025-05-19",
-          "value": 253.100006
-        },
         {
           "date": "2025-05-20",
           "value": 254.5
@@ -74556,18 +74592,26 @@
         {
           "date": "2026-12-04",
           "value": 260.299988
+        },
+        {
+          "date": "2026-12-07",
+          "value": 260.200012
+        },
+        {
+          "date": "2026-12-08",
+          "value": 261.600006
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 8.821066582204008,
-        "1M": 14.41757714285714,
-        "3M": 11.429786521495199,
-        "6M": 12.005161239375939,
-        "1Y": 15.843342890654322,
-        "3Y": 92.24519906551842,
-        "5Y": 255.4068748063046
+        "1W": 9.136424394698683,
+        "1M": 17.997297943129876,
+        "3M": 12.41942817902142,
+        "6M": 13.002162419006492,
+        "1Y": 15.242293392070483,
+        "3Y": 88.26916995183527,
+        "5Y": 250.95251206127566
       },
       "series_id": "market.thales.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -74578,24 +74622,16 @@
       "symbol": "^IRX",
       "group": "bond_yields",
       "unit": "%",
-      "latest": 4.218,
-      "previous_close": 4.213,
-      "change": 0.004999999999999893,
-      "change_pct": 0.11868027533823626,
-      "day_change_pct": 0.11868027533823626,
-      "market_time": "2026-12-04T19:59:54+00:00",
+      "latest": 4.255,
+      "previous_close": 4.232,
+      "change": 0.022999999999999687,
+      "change_pct": 0.5434782608695579,
+      "day_change_pct": 0.5434782608695579,
+      "market_time": "2026-12-08T14:25:25+00:00",
       "currency": "USD",
       "exchange": "CGI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 4.208
-        },
-        {
-          "date": "2025-05-06",
-          "value": 4.21
-        },
         {
           "date": "2025-05-07",
           "value": 4.215
@@ -76187,18 +76223,26 @@
         {
           "date": "2026-12-04",
           "value": 4.218
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.232
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.255
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 1.5651336383337489,
-        "1M": 4.7950310559006,
-        "3M": 12.2704285334043,
-        "6M": 16.35862068965517,
-        "1Y": 16.77740863787376,
-        "3Y": -19.549876025176427,
-        "5Y": 9709.302325581397
+        "1W": 1.1409555502733593,
+        "1M": 6.374999999999997,
+        "3M": 12.715231788079473,
+        "6M": 17.05639614855572,
+        "1Y": 17.60641238253178,
+        "3Y": -18.689088476973048,
+        "5Y": 6991.666666666667
       },
       "series_id": "market.us3m.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -76209,24 +76253,16 @@
       "symbol": "^FVX",
       "group": "bond_yields",
       "unit": "%",
-      "latest": 4.859,
-      "previous_close": 4.923,
-      "change": -0.06400000000000006,
-      "change_pct": -1.300020312817389,
-      "day_change_pct": -1.300020312817389,
-      "market_time": "2026-12-04T19:59:54+00:00",
+      "latest": 4.832,
+      "previous_close": 4.837,
+      "change": -0.004999999999999893,
+      "change_pct": -0.10336985734959467,
+      "day_change_pct": -0.10336985734959467,
+      "market_time": "2026-12-08T14:25:25+00:00",
       "currency": "USD",
       "exchange": "CGI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 3.943
-        },
-        {
-          "date": "2025-05-06",
-          "value": 3.898
-        },
         {
           "date": "2025-05-07",
           "value": 3.873
@@ -77818,18 +77854,26 @@
         {
           "date": "2026-12-04",
           "value": 4.859
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.837
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.832
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 2.3809523809523725,
-        "1M": 3.6255065045851964,
-        "3M": 6.791208791208803,
-        "6M": 13.52803738317756,
-        "1Y": 31.966322650733293,
-        "3Y": 17.45226009185401,
-        "5Y": 332.2953736654804
+        "1W": -1.1254348270922754,
+        "1M": 3.9586919104991347,
+        "3M": 5.6636781106494505,
+        "6M": 13.613919586174461,
+        "1Y": 28.75033306687982,
+        "3Y": 13.560517038777897,
+        "5Y": 283.187946074544
       },
       "series_id": "market.us5y.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -77840,24 +77884,16 @@
       "symbol": "^TNX",
       "group": "bond_yields",
       "unit": "%",
-      "latest": 5.022,
-      "previous_close": 5.076,
-      "change": -0.05399999999999938,
-      "change_pct": -1.0638297872340303,
-      "day_change_pct": -1.0638297872340303,
-      "market_time": "2026-12-04T19:59:54+00:00",
+      "latest": 4.987,
+      "previous_close": 5.004,
+      "change": -0.01699999999999946,
+      "change_pct": -0.33972821742604836,
+      "day_change_pct": -0.33972821742604836,
+      "market_time": "2026-12-08T14:25:25+00:00",
       "currency": "USD",
       "exchange": "CGI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 4.343
-        },
-        {
-          "date": "2025-05-06",
-          "value": 4.308
-        },
         {
           "date": "2025-05-07",
           "value": 4.275
@@ -79449,18 +79485,26 @@
         {
           "date": "2026-12-04",
           "value": 5.022
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.004
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.987
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 1.7423014586710028,
-        "1M": 2.615447486718425,
-        "3M": 4.974916387959882,
-        "6M": 10.71428571428572,
-        "1Y": 22.249269717624152,
-        "3Y": 20.40278110764804,
-        "5Y": 273.9389426656739
+        "1W": -1.3256826276216938,
+        "1M": 2.6342868903066474,
+        "3M": 3.7661256762380413,
+        "6M": 10.13692579505301,
+        "1Y": 19.534995206136152,
+        "3Y": 17.4793875147232,
+        "5Y": 230.48376408217365
       },
       "series_id": "market.us10y.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -79471,24 +79515,16 @@
       "symbol": "^TYX",
       "group": "bond_yields",
       "unit": "%",
-      "latest": 5.378,
-      "previous_close": 5.418,
-      "change": -0.040000000000000036,
-      "change_pct": -0.7382798080472506,
-      "day_change_pct": -0.7382798080472506,
-      "market_time": "2026-12-04T19:59:54+00:00",
+      "latest": 5.34,
+      "previous_close": 5.366,
+      "change": -0.0259999999999998,
+      "change_pct": -0.48453224002981365,
+      "day_change_pct": -0.48453224002981365,
+      "market_time": "2026-12-08T14:25:25+00:00",
       "currency": "USD",
       "exchange": "CGI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-05",
-          "value": 4.83
-        },
-        {
-          "date": "2025-05-06",
-          "value": 4.813
-        },
         {
           "date": "2025-05-07",
           "value": 4.773
@@ -81080,18 +81116,26 @@
         {
           "date": "2026-12-04",
           "value": 5.378
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.366
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.34
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": 0.995305164319249,
-        "1M": 1.8174933737220789,
-        "3M": 2.516202821197089,
-        "6M": 7.581516303260671,
-        "1Y": 12.864637985309567,
-        "3Y": 24.92450638792103,
-        "5Y": 220.50059594755663
+        "1W": -1.3850415512465353,
+        "1M": 1.520912547528508,
+        "3M": 1.4437689969604817,
+        "6M": 6.565555777289966,
+        "1Y": 10.880398671096337,
+        "3Y": 23.468208092485533,
+        "5Y": 184.79999999999998
       },
       "series_id": "market.us30y.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -81102,20 +81146,16 @@
       "symbol": "BZ=F",
       "group": "commodities",
       "unit": "USD",
-      "latest": 92.839996,
-      "previous_close": 91.629997,
-      "change": 1.2099989999999963,
-      "change_pct": 1.320527163173427,
-      "day_change_pct": 1.320527163173427,
-      "market_time": "2026-12-07T07:45:04+00:00",
+      "latest": 89.879997,
+      "previous_close": 89.889999,
+      "change": -0.010002000000000066,
+      "change_pct": -0.011126933041794858,
+      "day_change_pct": -0.011126933041794858,
+      "market_time": "2026-12-08T14:30:17+00:00",
       "currency": "USD",
       "exchange": "NYM",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-08",
-          "value": 62.84
-        },
         {
           "date": "2025-05-09",
           "value": 63.91
@@ -82710,19 +82750,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 92.839996
+          "value": 89.889999
+        },
+        {
+          "date": "2026-12-08",
+          "value": 89.879997
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": -2.947948862724281,
-        "1M": -5.573641171684285,
-        "3M": -3.57291549203278,
-        "6M": -1.4960254641909865,
-        "1Y": 45.63136627450981,
-        "3Y": 22.41561299660406,
-        "5Y": 23.064678603799592
+        "1W": -5.179875459648953,
+        "1M": -8.584217860048815,
+        "3M": -8.21078550267128,
+        "6M": -1.7167851848043147,
+        "1Y": 43.831003557977176,
+        "3Y": 18.512660522819658,
+        "5Y": 18.543915853336856
       },
       "series_id": "market.brent.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -82733,20 +82777,16 @@
       "symbol": "CL=F",
       "group": "commodities",
       "unit": "USD",
-      "latest": 84.32,
-      "previous_close": 83.150002,
-      "change": 1.1699979999999925,
-      "change_pct": 1.407093171206409,
-      "day_change_pct": 1.407093171206409,
-      "market_time": "2026-12-07T07:45:21+00:00",
+      "latest": 81.550003,
+      "previous_close": 81.589996,
+      "change": -0.039992999999995504,
+      "change_pct": -0.049017038804604805,
+      "day_change_pct": -0.049017038804604805,
+      "market_time": "2026-12-08T14:30:30+00:00",
       "currency": "USD",
       "exchange": "NYM",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-08",
-          "value": 59.91
-        },
         {
           "date": "2025-05-09",
           "value": 61.02
@@ -84341,19 +84381,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 84.32
+          "value": 81.589996
+        },
+        {
+          "date": "2026-12-08",
+          "value": 81.550003
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": 2.330094603638466,
-        "1M": -7.167237538979688,
-        "3M": -7.82685042106962,
-        "6M": -7.645128993040684,
-        "1Y": 40.34620038794272,
-        "3Y": 18.37708331979151,
-        "5Y": 17.029835515759785
+        "1W": -5.624349930593686,
+        "1M": -10.216887367237959,
+        "3M": -12.340101175320871,
+        "6M": -7.539675993413009,
+        "1Y": 38.50204078631045,
+        "3Y": 14.488276800999156,
+        "5Y": 12.700389542559588
       },
       "series_id": "market.wti.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -84364,20 +84408,16 @@
       "symbol": "NG=F",
       "group": "commodities",
       "unit": "USD",
-      "latest": 3.482,
-      "previous_close": 3.584,
-      "change": -0.10199999999999987,
-      "change_pct": -2.845982142857139,
-      "day_change_pct": -2.845982142857139,
-      "market_time": "2026-12-07T07:45:18+00:00",
+      "latest": 3.576,
+      "previous_close": 3.477,
+      "change": 0.0990000000000002,
+      "change_pct": 2.8472821397756745,
+      "day_change_pct": 2.8472821397756745,
+      "market_time": "2026-12-08T14:30:30+00:00",
       "currency": "USD",
       "exchange": "NYM",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-08",
-          "value": 3.592
-        },
         {
           "date": "2025-05-09",
           "value": 3.795
@@ -85972,19 +86012,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 3.482
+          "value": 3.477
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.576
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": 2.926396689329014,
-        "1M": 16.1440960640427,
-        "3M": 17.042016806722682,
-        "6M": 10.645058786145544,
-        "1Y": -34.16524862923047,
-        "3Y": 34.908950019372355,
-        "5Y": -6.094929881337652
+        "1W": 2.611190817790532,
+        "1M": 19.279519679786517,
+        "3M": 22.633744855967073,
+        "6M": 13.885350318471335,
+        "1Y": -27.19869706840391,
+        "3Y": 38.550949244478886,
+        "5Y": -6.264744429882041
       },
       "series_id": "market.natgas.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -85995,20 +86039,16 @@
       "symbol": "HG=F",
       "group": "commodities",
       "unit": "USD",
-      "latest": 5.6035,
-      "previous_close": 5.578,
-      "change": 0.025500000000000078,
-      "change_pct": 0.4571531014700624,
-      "day_change_pct": 0.4571531014700624,
-      "market_time": "2026-12-07T07:45:05+00:00",
+      "latest": 5.572,
+      "previous_close": 5.469,
+      "change": 0.10299999999999976,
+      "change_pct": 1.8833424757725314,
+      "day_change_pct": 1.8833424757725314,
+      "market_time": "2026-12-08T14:30:31+00:00",
       "currency": "USD",
       "exchange": "CMX",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-08",
-          "value": 4.561
-        },
         {
           "date": "2025-05-09",
           "value": 4.611
@@ -87603,19 +87643,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 5.6035
+          "value": 5.469
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.572
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": 2.5906261442695033,
-        "1M": -9.882598906400764,
-        "3M": -15.059875701076242,
-        "6M": -11.470100323880239,
-        "1Y": 4.1155704199182574,
-        "3Y": 46.68848167539268,
-        "5Y": 29.172429691101897
+        "1W": 1.2354651162790775,
+        "1M": -10.38919266645223,
+        "3M": -17.317109363407035,
+        "6M": -11.590638635462124,
+        "1Y": 3.8680212508155565,
+        "3Y": 45.863874345549746,
+        "5Y": 26.89592347984513
       },
       "series_id": "market.copper.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -87626,20 +87670,16 @@
       "symbol": "ZW=F",
       "group": "commodities",
       "unit": "USD",
-      "latest": 583.0,
-      "previous_close": 557.5,
-      "change": 25.5,
-      "change_pct": 4.573991031390134,
-      "day_change_pct": 4.573991031390134,
-      "market_time": "2026-12-07T07:43:50+00:00",
+      "latest": 575.5,
+      "previous_close": 552.75,
+      "change": 22.75,
+      "change_pct": 4.1157847127996385,
+      "day_change_pct": 4.1157847127996385,
+      "market_time": "2026-12-08T14:30:31+00:00",
       "currency": "USX",
       "exchange": "CBT",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-06",
-          "value": 519.0
-        },
         {
           "date": "2025-05-07",
           "value": 518.0
@@ -89234,19 +89274,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 583.0
+          "value": 552.75
+        },
+        {
+          "date": "2026-12-08",
+          "value": 575.5
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": 4.014272970562005,
-        "1M": -1.3953488372092981,
-        "3M": -18.575418994413408,
-        "6M": -0.04286326618088143,
-        "1Y": 8.465116279069761,
-        "3Y": -5.203252032520322,
-        "5Y": -27.05661557710354
+        "1W": 1.9486271036315284,
+        "1M": -2.663847780126849,
+        "3M": -21.191372817528244,
+        "6M": -1.6659547202050429,
+        "1Y": 7.3694029850746245,
+        "3Y": -6.422764227642275,
+        "5Y": -27.266982622432856
       },
       "series_id": "market.wheat.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -89257,20 +89301,16 @@
       "symbol": "ZC=F",
       "group": "commodities",
       "unit": "USD",
-      "latest": 460.5,
-      "previous_close": 444.5,
-      "change": 16.0,
-      "change_pct": 3.59955005624297,
-      "day_change_pct": 3.59955005624297,
-      "market_time": "2026-12-07T07:43:13+00:00",
+      "latest": 457.25,
+      "previous_close": 443.25,
+      "change": 14.0,
+      "change_pct": 3.1584884376762554,
+      "day_change_pct": 3.1584884376762554,
+      "market_time": "2026-12-08T14:30:32+00:00",
       "currency": "USX",
       "exchange": "CBT",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-06",
-          "value": 447.5
-        },
         {
           "date": "2025-05-07",
           "value": 441.0
@@ -90865,19 +90905,23 @@
         },
         {
           "date": "2026-12-07",
-          "value": 460.5
+          "value": 443.25
+        },
+        {
+          "date": "2026-12-08",
+          "value": 457.25
         }
       ],
       "history_fetch": "incremental",
       "history_points_added": 1,
       "performance_pct": {
-        "1W": 4.540295119182747,
-        "1M": 4.303510758776907,
-        "3M": -10.05859375,
-        "6M": 9.970149253731343,
-        "1Y": 5.437893531768756,
-        "3Y": -1.1272141706924366,
-        "5Y": -21.4498933901919
+        "1W": 2.522421524663687,
+        "1M": 3.5673839184597878,
+        "3M": -10.518590998043054,
+        "6M": 8.99880810488678,
+        "1Y": 4.813753581661895,
+        "3Y": -1.8250134192163148,
+        "5Y": -21.80418982471142
       },
       "series_id": "market.corn.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -90888,24 +90932,16 @@
       "symbol": "^VIX",
       "group": "risk",
       "unit": "index",
-      "latest": 21.67,
-      "previous_close": 18.459999,
-      "change": 3.210001000000002,
-      "change_pct": 17.388955438188276,
-      "day_change_pct": 17.388955438188276,
-      "market_time": "2026-12-04T21:15:01+00:00",
+      "latest": 22.459999,
+      "previous_close": 23.26,
+      "change": -0.8000010000000017,
+      "change_pct": -3.4393852106620884,
+      "day_change_pct": -3.4393852106620884,
+      "market_time": "2026-12-08T14:25:01+00:00",
       "currency": "USD",
       "exchange": "CXI",
       "source": "Yahoo Finance chart",
       "history": [
-        {
-          "date": "2025-05-08",
-          "value": 22.48
-        },
-        {
-          "date": "2025-05-09",
-          "value": 21.9
-        },
         {
           "date": "2025-05-12",
           "value": 18.389999
@@ -92497,18 +92533,26 @@
         {
           "date": "2026-12-04",
           "value": 21.67
+        },
+        {
+          "date": "2026-12-07",
+          "value": 23.26
+        },
+        {
+          "date": "2026-12-08",
+          "value": 22.459999
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 2,
       "performance_pct": {
-        "1W": -8.987816421159867,
-        "1M": 30.46356830442094,
-        "3M": 49.13971094287683,
-        "6M": 0.7438400743840168,
-        "1Y": 37.3257287705957,
-        "3Y": 68.63813229571987,
-        "5Y": -29.344636452559502
+        "1W": 16.614740394600204,
+        "1M": -12.402496583560707,
+        "3M": 42.87531170483461,
+        "6M": 13.03471499573654,
+        "1Y": 34.813919567827135,
+        "3Y": 81.86234008097166,
+        "5Y": 12.864316582914581
       },
       "series_id": "market.vix.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -92519,20 +92563,16 @@
       "symbol": "USD/INR",
       "group": "currencies",
       "unit": "INR per USD",
-      "latest": 92.98,
-      "previous_close": 92.97,
-      "change": 0.010000000000005116,
-      "change_pct": 0.010756157900404517,
-      "day_change_pct": 0.010756157900404517,
-      "market_time": "2026-12-04",
+      "latest": 92.73,
+      "previous_close": 92.98,
+      "change": -0.25,
+      "change_pct": -0.2688750268875051,
+      "day_change_pct": -0.2688750268875051,
+      "market_time": "2026-12-07",
       "currency": "INR",
       "exchange": "Frankfurter",
       "source": "Frankfurter",
       "history": [
-        {
-          "date": "2025-10-19",
-          "value": 87.91
-        },
         {
           "date": "2025-10-20",
           "value": 87.86
@@ -94128,18 +94168,22 @@
         {
           "date": "2026-12-04",
           "value": 92.98
+        },
+        {
+          "date": "2026-12-07",
+          "value": 92.73
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 1,
       "performance_pct": {
-        "1W": -0.021505376344077565,
-        "1M": -1.7540152155536726,
-        "3M": -1.525100614276631,
-        "6M": -2.5060291496277642,
-        "1Y": 3.322591399044339,
-        "3Y": 4.896209386281591,
-        "5Y": 4.896209386281591
+        "1W": 0.45498862528436934,
+        "1M": -1.2670357751277672,
+        "3M": -1.758660875092699,
+        "6M": -2.768166089965396,
+        "1Y": 3.1708945260347177,
+        "3Y": 4.614169675090252,
+        "5Y": 4.614169675090252
       },
       "series_id": "market.usd_inr.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -94150,20 +94194,16 @@
       "symbol": "USD/EUR",
       "group": "currencies",
       "unit": "EUR per USD",
-      "latest": 0.92584,
-      "previous_close": 0.92362,
-      "change": 0.0022199999999999998,
-      "change_pct": 0.24035858903010965,
-      "day_change_pct": 0.24035858903010965,
-      "market_time": "2026-12-04",
+      "latest": 0.92039,
+      "previous_close": 0.92584,
+      "change": -0.005449999999999955,
+      "change_pct": -0.5886546271493986,
+      "day_change_pct": -0.5886546271493986,
+      "market_time": "2026-12-07",
       "currency": "EUR",
       "exchange": "Frankfurter",
       "source": "Frankfurter",
       "history": [
-        {
-          "date": "2025-10-19",
-          "value": 0.85604
-        },
         {
           "date": "2025-10-20",
           "value": 0.85697
@@ -95759,18 +95799,22 @@
         {
           "date": "2026-12-04",
           "value": 0.92584
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.92039
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 1,
       "performance_pct": {
-        "1W": 1.4441303442684017,
-        "1M": 4.314123147991666,
-        "3M": 7.614520009763681,
-        "6M": 7.552013754167497,
-        "1Y": 8.02889047057862,
-        "3Y": 7.345012695799369,
-        "5Y": 7.345012695799369
+        "1W": 0.26690197616403566,
+        "1M": 2.761092378804464,
+        "3M": 6.911452101894544,
+        "6M": 6.434229546111592,
+        "1Y": 7.272812037436327,
+        "3Y": 6.71312131155144,
+        "5Y": 6.71312131155144
       },
       "series_id": "market.usd_eur.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -95781,20 +95825,16 @@
       "symbol": "USD/GBP",
       "group": "currencies",
       "unit": "GBP per USD",
-      "latest": 0.77227,
-      "previous_close": 0.7703,
-      "change": 0.0019700000000000273,
-      "change_pct": 0.255744515123979,
-      "day_change_pct": 0.255744515123979,
-      "market_time": "2026-12-04",
+      "latest": 0.77009,
+      "previous_close": 0.77227,
+      "change": -0.0021799999999999597,
+      "change_pct": -0.28228469317724825,
+      "day_change_pct": -0.28228469317724825,
+      "market_time": "2026-12-07",
       "currency": "GBP",
       "exchange": "Frankfurter",
       "source": "Frankfurter",
       "history": [
-        {
-          "date": "2025-10-19",
-          "value": 0.74412
-        },
         {
           "date": "2025-10-20",
           "value": 0.74487
@@ -97390,18 +97430,22 @@
         {
           "date": "2026-12-04",
           "value": 0.77227
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.77009
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 1,
       "performance_pct": {
-        "1W": 1.3331408851740667,
-        "1M": 4.255146810664856,
-        "3M": 4.506272243798803,
-        "6M": 3.8695359784801653,
-        "1Y": 2.9473712274714625,
-        "3Y": 2.952860875593233,
-        "5Y": 2.952860875593233
+        "1W": 0.4827829173136511,
+        "1M": 3.0758522841348723,
+        "3M": 4.221139531736373,
+        "6M": 2.958714369752413,
+        "1Y": 2.8226183323319276,
+        "3Y": 2.662240708153374,
+        "5Y": 2.662240708153374
       },
       "series_id": "market.usd_gbp.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -97412,20 +97456,16 @@
       "symbol": "USD/JPY",
       "group": "currencies",
       "unit": "JPY per USD",
-      "latest": 161.05,
-      "previous_close": 160.35,
-      "change": 0.700000000000017,
-      "change_pct": 0.4365450576863328,
-      "day_change_pct": 0.4365450576863328,
-      "market_time": "2026-12-04",
+      "latest": 160.43,
+      "previous_close": 161.05,
+      "change": -0.6200000000000045,
+      "change_pct": -0.3849736106799173,
+      "day_change_pct": -0.3849736106799173,
+      "market_time": "2026-12-07",
       "currency": "JPY",
       "exchange": "Frankfurter",
       "source": "Frankfurter",
       "history": [
-        {
-          "date": "2025-10-19",
-          "value": 150.35
-        },
         {
           "date": "2025-10-20",
           "value": 150.55
@@ -99021,18 +99061,22 @@
         {
           "date": "2026-12-04",
           "value": 161.05
+        },
+        {
+          "date": "2026-12-07",
+          "value": 160.43
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 1,
       "performance_pct": {
-        "1W": 0.9464711044252283,
-        "1M": 1.7693522906793158,
-        "3M": 2.95997954225804,
-        "6M": 0.6499593775389112,
-        "1Y": 3.789392279435466,
-        "3Y": 5.766073422210538,
-        "5Y": 5.766073422210538
+        "1W": 0.4948634427461851,
+        "1M": 1.3263437124992006,
+        "3M": 3.057750369371126,
+        "6M": 0.16232752700258146,
+        "1Y": 3.4698484359883874,
+        "3Y": 5.358901950482697,
+        "5Y": 5.358901950482697
       },
       "series_id": "market.usd_jpy.close",
       "history_scope": "recent 400 points; full series in canonical history"
@@ -99043,20 +99087,16 @@
       "symbol": "USD/CHF",
       "group": "currencies",
       "unit": "CHF per USD",
-      "latest": 0.8539,
-      "previous_close": 0.84853,
-      "change": 0.005369999999999986,
-      "change_pct": 0.6328591799936278,
-      "day_change_pct": 0.6328591799936278,
-      "market_time": "2026-12-04",
+      "latest": 0.85219,
+      "previous_close": 0.8539,
+      "change": -0.0017099999999999893,
+      "change_pct": -0.20025764140999547,
+      "day_change_pct": -0.20025764140999547,
+      "market_time": "2026-12-07",
       "currency": "CHF",
       "exchange": "Frankfurter",
       "source": "Frankfurter",
       "history": [
-        {
-          "date": "2025-05-16",
-          "value": 0.83804
-        },
         {
           "date": "2025-05-19",
           "value": 0.83413
@@ -100652,18 +100692,22 @@
         {
           "date": "2026-12-04",
           "value": 0.8539
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.85219
         }
       ],
       "history_fetch": "incremental",
-      "history_points_added": 0,
+      "history_points_added": 1,
       "performance_pct": {
-        "1W": 2.1753697410616057,
-        "1M": 4.711335655074311,
-        "3M": 5.518758341159602,
-        "6M": 8.331324613374269,
-        "1Y": 6.6548424970647835,
-        "3Y": -2.319888352513211,
-        "5Y": -7.178729047546573
+        "1W": 1.4282483723919492,
+        "1M": 4.065209427280503,
+        "3M": 5.307448964460493,
+        "6M": 7.045597286773009,
+        "1Y": 5.96610338095771,
+        "3Y": -2.6902654867256626,
+        "5Y": -7.891266753134463
       },
       "series_id": "market.usd_chf.close",
       "history_scope": "recent 400 points; full series in canonical history"
