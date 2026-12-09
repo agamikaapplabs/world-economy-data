@@ -1,15 +1,17 @@
 {
   "schema_version": "5.8.4",
-  "attempted_at": "2026-12-08T14:41:00.953325+00:00",
+  "attempted_at": "2026-12-09T05:43:04.714708+00:00",
   "success": true,
   "fresh_item_count": 40,
   "provider_results": [
     {
       "provider": "google",
-      "candidates": 268,
-      "errors": 0
+      "candidates": 251,
+      "errors": 1
     }
   ],
-  "errors": [],
-  "last_good_generated_at": "2026-12-08T14:41:00.953325+00:00"
+  "errors": [
+    "google/markets: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
+  "last_good_generated_at": "2026-12-09T05:43:04.714708+00:00"
 }

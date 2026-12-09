@@ -3358,6 +3358,42 @@
       "status": "observed",
       "revision_no": 0,
       "is_revision": false
+    },
+    {
+      "period": "2026-12-08",
+      "value": 3.607,
+      "released_at": "2026-12-08",
+      "collected_at": "2026-12-09T07:47:01.899194+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/NG=F",
+      "status": "observed",
+      "revision_no": 1,
+      "is_revision": true
+    },
+    {
+      "period": "2026-12-09",
+      "value": 3.57,
+      "released_at": "2026-12-09",
+      "collected_at": "2026-12-09T07:47:01.899194+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/NG=F",
+      "status": "observed",
+      "revision_no": 0,
+      "is_revision": false
+    },
+    {
+      "period": "2026-12-09",
+      "value": 3.577,
+      "released_at": "2026-12-09",
+      "collected_at": "2026-12-09T11:13:31.278494+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/NG=F",
+      "status": "observed",
+      "revision_no": 1,
+      "is_revision": true
     }
   ]
 }
