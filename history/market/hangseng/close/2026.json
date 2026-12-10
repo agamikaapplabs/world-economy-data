@@ -2986,6 +2986,18 @@
       "status": "observed",
       "revision_no": 0,
       "is_revision": false
+    },
+    {
+      "period": "2026-12-10",
+      "value": 22473.710938,
+      "released_at": "2026-12-10",
+      "collected_at": "2026-12-10T13:08:22.673852+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/^HSI",
+      "status": "observed",
+      "revision_no": 1,
+      "is_revision": true
     }
   ]
 }

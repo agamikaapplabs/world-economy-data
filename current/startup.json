@@ -1,10 +1,10 @@
 {
   "schema_version": "5.5",
-  "published_at": "2026-12-10T11:42:59.069952+05:30",
+  "published_at": "2026-12-10T13:08:22.673852+05:30",
   "payload_role": "startup",
   "markets": {
     "schema_version": "5.5",
-    "generated_at": "2026-12-10T06:12:33.463128+00:00",
+    "generated_at": "2026-12-10T07:38:05.849221+00:00",
     "payload_role": "startup-summary",
     "instruments": {
       "gold": {
@@ -14,22 +14,22 @@
         "symbol": "GC=F",
         "group": "metals",
         "unit": "USD",
-        "latest": 3804.600098,
+        "latest": 3799.800049,
         "previous_close": 3801.800049,
-        "day_change_pct": 0.07365061191833196,
-        "change_pct": 0.07365061191833196,
-        "market_time": "2026-12-10T06:02:03+00:00",
+        "day_change_pct": -0.05260665932512854,
+        "change_pct": -0.05260665932512854,
+        "market_time": "2026-12-10T07:27:28+00:00",
         "currency": "USD",
         "exchange": "CMX",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 0.8936910784114405,
-          "1M": -5.597733505604918,
-          "3M": -13.675033096596877,
-          "6M": -7.520658774914923,
-          "1Y": -9.943903179146197,
-          "3Y": -12.726517788502722,
-          "5Y": -12.726517788502722
+          "1W": 0.7663992084401938,
+          "1M": -5.716835511916274,
+          "3M": -13.783944430347184,
+          "6M": -7.6373347350510485,
+          "1Y": -10.057521868720443,
+          "3Y": -12.83662581043018,
+          "5Y": -12.83662581043018
         },
         "history": []
       },
@@ -40,22 +40,22 @@
         "symbol": "SI=F",
         "group": "metals",
         "unit": "USD",
-        "latest": 45.68,
+        "latest": 45.43,
         "previous_close": 45.466999,
-        "day_change_pct": 0.4684738484719399,
-        "change_pct": 0.4684738484719399,
-        "market_time": "2026-12-10T06:02:04+00:00",
+        "day_change_pct": -0.0813755049019214,
+        "change_pct": -0.0813755049019214,
+        "market_time": "2026-12-10T07:27:35+00:00",
         "currency": "USD",
         "exchange": "CMX",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": -0.5356421315952153,
-          "1M": -10.608406465297882,
-          "3M": -28.940323981410177,
-          "6M": -28.496514940800346,
-          "1Y": -24.344559388378094,
-          "3Y": -10.639877748779869,
-          "5Y": -10.639877748779869
+          "1W": -1.07999610416748,
+          "1M": -11.097633662838946,
+          "3M": -29.329223259095105,
+          "6M": -28.887843120852885,
+          "1Y": -24.758610617644862,
+          "3Y": -11.128932708561056,
+          "5Y": -11.128932708561056
         },
         "history": []
       },
@@ -118,22 +118,22 @@
         "symbol": "^NSEI",
         "group": "indices",
         "unit": "index",
-        "latest": 25877.25,
+        "latest": 25832.199219,
         "previous_close": 25963.349609,
-        "day_change_pct": -0.3316198036718459,
-        "change_pct": -0.3316198036718459,
-        "market_time": "2026-12-10T06:12:07+00:00",
+        "day_change_pct": -0.505136632888617,
+        "change_pct": -0.505136632888617,
+        "market_time": "2026-12-10T07:37:43+00:00",
         "currency": "INR",
         "exchange": "NSI",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 0.8918650213462831,
-          "1M": 3.3244608968436618,
-          "3M": 10.220076579497217,
-          "6M": 11.724796373497304,
-          "1Y": 0.4629629629629539,
-          "3Y": 1.1410818324903316,
-          "5Y": 1.1410818324903316
+          "1W": 0.7162181765015374,
+          "1M": 3.144579044645046,
+          "3M": 10.028189863104009,
+          "6M": 11.530290027819468,
+          "1Y": 0.28806281155369096,
+          "3Y": 0.9650011157318339,
+          "5Y": 0.9650011157318339
         },
         "history": []
       },
@@ -170,22 +170,22 @@
         "symbol": "^N225",
         "group": "indices",
         "unit": "index",
-        "latest": 59913.691406,
+        "latest": 59814.039062,
         "previous_close": 59354.988281,
-        "day_change_pct": 0.941290936416283,
-        "change_pct": 0.941290936416283,
-        "market_time": "2026-12-10T05:57:05+00:00",
+        "day_change_pct": 0.7733988234093395,
+        "change_pct": 0.7733988234093395,
+        "market_time": "2026-12-10T06:45:03+00:00",
         "currency": "JPY",
         "exchange": "OSA",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": -2.753140444967528,
-          "1M": -0.9028953491395209,
-          "3M": -8.20772162363549,
-          "6M": -6.701590018433445,
-          "1Y": 18.399951151510162,
-          "3Y": 24.102109045111163,
-          "5Y": 24.102109045111163
+          "1W": -2.914887739682326,
+          "1M": -1.0677200917038276,
+          "3M": -8.36039650456244,
+          "6M": -6.856769995296041,
+          "1Y": 18.203020660584812,
+          "3Y": 23.89569435472123,
+          "5Y": 23.89569435472123
         },
         "history": []
       },
@@ -196,22 +196,22 @@
         "symbol": "^HSI",
         "group": "indices",
         "unit": "index",
-        "latest": 22448.759766,
+        "latest": 22473.710938,
         "previous_close": 22443.289062,
-        "day_change_pct": 0.024375678559797834,
-        "change_pct": 0.024375678559797834,
-        "market_time": "2026-12-10T05:56:50+00:00",
+        "day_change_pct": 0.13554998964705817,
+        "change_pct": 0.13554998964705817,
+        "market_time": "2026-12-10T07:22:42+00:00",
         "currency": "HKD",
         "exchange": "HKG",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": -0.389851620823467,
-          "1M": -8.58523411832003,
-          "3M": -10.041130372277408,
-          "6M": -7.42508075761088,
-          "1Y": -12.106206686352705,
-          "3Y": -13.286782557555732,
-          "5Y": -13.286782557555732
+          "1W": -0.27913771185649194,
+          "1M": -8.483629149019755,
+          "3M": -9.941143591163259,
+          "6M": -7.322186310123335,
+          "1Y": -12.008515180115342,
+          "3Y": -13.190403228557933,
+          "5Y": -13.190403228557933
         },
         "history": []
       },
@@ -430,22 +430,22 @@
         "symbol": "RELIANCE.NS",
         "group": "india_stocks",
         "unit": "INR",
-        "latest": 1303.699951,
+        "latest": 1299.5,
         "previous_close": 1324.900024,
-        "day_change_pct": -1.6001262446954243,
-        "change_pct": -1.6001262446954243,
-        "market_time": "2026-12-10T06:10:35+00:00",
+        "day_change_pct": -1.9171275975461852,
+        "change_pct": -1.9171275975461852,
+        "market_time": "2026-12-10T07:37:47+00:00",
         "currency": "INR",
         "exchange": "NSI",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": -2.395747635989842,
-          "1M": -1.5629773954156878,
-          "3M": 2.3312363422292037,
-          "6M": 3.222482264449722,
-          "1Y": -15.17340551489249,
-          "3Y": 6.019875093033633,
-          "5Y": 14.883163976462166
+          "1W": -2.710185844724944,
+          "1M": -1.8800984256098219,
+          "3M": 2.001569858712715,
+          "6M": 2.88994457640539,
+          "1Y": -15.446679698926214,
+          "3Y": 5.678325428883291,
+          "5Y": 14.51306067235758
         },
         "history": []
       },
@@ -456,22 +456,22 @@
         "symbol": "TCS.NS",
         "group": "india_stocks",
         "unit": "INR",
-        "latest": 2688.399902,
+        "latest": 2689.399902,
         "previous_close": 2693.0,
-        "day_change_pct": -0.1708168585220902,
-        "change_pct": -0.1708168585220902,
-        "market_time": "2026-12-10T06:12:12+00:00",
+        "day_change_pct": -0.13368354994429593,
+        "change_pct": -0.13368354994429593,
+        "market_time": "2026-12-10T07:37:46+00:00",
         "currency": "INR",
         "exchange": "NSI",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 7.535996079999996,
-          "1M": 8.60467029298606,
-          "3M": 21.97267739516249,
-          "6M": 25.884986824906964,
-          "1Y": -15.702999394659155,
-          "3Y": -26.201653234445644,
-          "5Y": -26.077874346179097
+          "1W": 7.575996080000014,
+          "1M": 8.64506780609866,
+          "3M": 22.018047385432315,
+          "6M": 25.931812070932025,
+          "1Y": -15.671643568264937,
+          "3Y": -26.174202576263927,
+          "5Y": -26.05037764615362
         },
         "history": []
       },
@@ -482,22 +482,22 @@
         "symbol": "HDFCBANK.NS",
         "group": "india_stocks",
         "unit": "INR",
-        "latest": 861.950012,
+        "latest": 860.950012,
         "previous_close": 866.5,
-        "day_change_pct": -0.5250995960761667,
-        "change_pct": -0.5250995960761667,
-        "market_time": "2026-12-10T06:12:13+00:00",
+        "day_change_pct": -0.6405064050778978,
+        "change_pct": -0.6405064050778978,
+        "market_time": "2026-12-10T07:37:48+00:00",
         "currency": "INR",
         "exchange": "NSI",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": -0.005799071925749466,
-          "1M": 7.993483190072537,
-          "3M": 24.236094970932754,
-          "6M": 15.760145015100036,
-          "1Y": -12.91674859062536,
-          "3Y": 4.415507207752878,
-          "5Y": 13.224522652932858
+          "1W": -0.12180835266820678,
+          "1M": 7.868193461333517,
+          "3M": 24.091961212314118,
+          "6M": 15.62584471531061,
+          "1Y": -13.017779103064608,
+          "3Y": 4.294368503937007,
+          "5Y": 13.09316408100103
         },
         "history": []
       },
@@ -508,22 +508,22 @@
         "symbol": "BHARTIARTL.NS",
         "group": "india_stocks",
         "unit": "INR",
-        "latest": 2007.099976,
+        "latest": 1998.699951,
         "previous_close": 2036.0,
-        "day_change_pct": -1.4194510805500997,
-        "change_pct": -1.4194510805500997,
-        "market_time": "2026-12-10T06:11:51+00:00",
+        "day_change_pct": -1.8320259823182683,
+        "change_pct": -1.8320259823182683,
+        "market_time": "2026-12-10T07:37:47+00:00",
         "currency": "INR",
         "exchange": "NSI",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": -2.2785884528466194,
-          "1M": -3.1369199809767045,
-          "3M": 9.140836106579652,
-          "6M": 12.593964042553086,
-          "1Y": -2.897920851475566,
-          "3Y": 100.53954380071843,
-          "5Y": 182.41169862256874
+          "1W": -2.6875677313314417,
+          "1M": -3.542307008761114,
+          "3M": 8.684064763458398,
+          "6M": 12.122740822924815,
+          "1Y": -3.3043081277213338,
+          "3Y": 99.70025467633124,
+          "5Y": 181.22976181967476
         },
         "history": []
       },
@@ -534,22 +534,22 @@
         "symbol": "ICICIBANK.NS",
         "group": "india_stocks",
         "unit": "INR",
-        "latest": 1666.199951,
+        "latest": 1664.699951,
         "previous_close": 1665.300049,
-        "day_change_pct": 0.05403842992381434,
-        "change_pct": 0.05403842992381434,
-        "market_time": "2026-12-10T06:12:12+00:00",
+        "day_change_pct": -0.03603542799150479,
+        "change_pct": -0.03603542799150479,
+        "market_time": "2026-12-10T07:37:49+00:00",
         "currency": "INR",
         "exchange": "NSI",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 1.4120481436396881,
-          "1M": 4.858398426683452,
-          "3M": 20.346692018779343,
-          "6M": 26.51480265755506,
-          "1Y": 22.19125699075255,
-          "3Y": 63.81869927406232,
-          "5Y": 119.81529696569923
+          "1W": 1.3207517346317754,
+          "1M": 4.7639994336060365,
+          "3M": 20.238349656915865,
+          "6M": 26.400907441154153,
+          "1Y": 22.081254055404887,
+          "3Y": 63.671221146504095,
+          "5Y": 119.61740778364116
         },
         "history": []
       },
@@ -560,22 +560,22 @@
         "symbol": "INFY.NS",
         "group": "india_stocks",
         "unit": "INR",
-        "latest": 1230.800049,
+        "latest": 1232.5,
         "previous_close": 1252.800049,
-        "day_change_pct": -1.7560663425548764,
-        "change_pct": -1.7560663425548764,
-        "market_time": "2026-12-10T06:12:11+00:00",
+        "day_change_pct": -1.6203742182324856,
+        "change_pct": -1.6203742182324856,
+        "market_time": "2026-12-10T07:37:48+00:00",
         "currency": "INR",
         "exchange": "NSI",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 6.858829366137664,
-          "1M": 6.645877705139114,
-          "3M": 18.745783791606364,
-          "6M": 10.4252714428553,
-          "1Y": -22.337202741971897,
-          "3Y": -17.31272764528049,
-          "5Y": -30.03836583771494
+          "1W": 7.006420174236339,
+          "1M": 6.793174389598988,
+          "3M": 18.909792571152927,
+          "6M": 10.577788133740285,
+          "1Y": -22.229936781128913,
+          "3Y": -17.198522002015448,
+          "5Y": -29.941736535455455
         },
         "history": []
       },
@@ -586,22 +586,22 @@
         "symbol": "LT.NS",
         "group": "india_stocks",
         "unit": "INR",
-        "latest": 4142.0,
+        "latest": 4132.299805,
         "previous_close": 4137.5,
-        "day_change_pct": 0.10876132930513595,
-        "change_pct": 0.10876132930513595,
-        "market_time": "2026-12-10T06:12:13+00:00",
+        "day_change_pct": -0.1256844712991021,
+        "change_pct": -0.1256844712991021,
+        "market_time": "2026-12-10T07:37:52+00:00",
         "currency": "INR",
         "exchange": "NSI",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 0.29055690072639084,
-          "1M": -1.0274790919952204,
-          "3M": 4.728192161820477,
-          "6M": 7.250129466597621,
-          "1Y": 3.7757108999549427,
-          "3Y": 22.33445389733941,
-          "5Y": 121.09533185316113
+          "1W": 0.05568535108957384,
+          "1M": -1.2592639187574806,
+          "3M": 4.482928065739555,
+          "6M": 6.998959218021739,
+          "1Y": 3.5326774301352337,
+          "3Y": 22.047957504769933,
+          "5Y": 120.5775462827687
         },
         "history": []
       },
@@ -612,22 +612,22 @@
         "symbol": "SBIN.NS",
         "group": "india_stocks",
         "unit": "INR",
-        "latest": 1140.300049,
+        "latest": 1136.599976,
         "previous_close": 1132.5,
-        "day_change_pct": 0.6887460485651165,
-        "change_pct": 0.6887460485651165,
-        "market_time": "2026-12-10T06:12:14+00:00",
+        "day_change_pct": 0.362028785871962,
+        "change_pct": 0.362028785871962,
+        "market_time": "2026-12-10T07:37:49+00:00",
         "currency": "INR",
         "exchange": "NSI",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 2.177423745519702,
-          "1M": 9.43378589251438,
-          "3M": 12.934538521130555,
-          "6M": 13.950238365741118,
-          "1Y": 18.812195780151075,
-          "3Y": 85.6410336182336,
-          "5Y": 130.50333966840492
+          "1W": 1.8458759856630813,
+          "1M": 9.078692514395392,
+          "3M": 12.568085816760387,
+          "6M": 13.58048989410825,
+          "1Y": 18.42667111226881,
+          "3Y": 85.03866113146113,
+          "5Y": 129.75539689293555
         },
         "history": []
       },
@@ -1002,22 +1002,22 @@
         "symbol": "LT.NS",
         "group": "heavy_industry",
         "unit": "INR",
-        "latest": 4142.0,
+        "latest": 4132.0,
         "previous_close": 4137.5,
-        "day_change_pct": 0.10876132930513595,
-        "change_pct": 0.10876132930513595,
-        "market_time": "2026-12-10T06:12:18+00:00",
+        "day_change_pct": -0.13293051359516617,
+        "change_pct": -0.13293051359516617,
+        "market_time": "2026-12-10T07:37:56+00:00",
         "currency": "INR",
         "exchange": "NSI",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 0.29055690072639084,
-          "1M": -1.0274790919952204,
-          "3M": 4.728192161820477,
-          "6M": 7.250129466597621,
-          "1Y": 3.7757108999549427,
-          "3Y": 22.33445389733941,
-          "5Y": 121.09533185316113
+          "1W": 0.04842615012106144,
+          "1M": -1.2664277180406192,
+          "3M": 4.475347661188378,
+          "6M": 6.991196271361999,
+          "1Y": 3.525165967796684,
+          "3Y": 22.039102729069636,
+          "5Y": 120.56154302686184
         },
         "history": []
       },
@@ -1028,22 +1028,22 @@
         "symbol": "7011.T",
         "group": "heavy_industry",
         "unit": "JPY",
-        "latest": 3084.0,
+        "latest": 3071.0,
         "previous_close": 3031.0,
-        "day_change_pct": 1.7485978225008247,
-        "change_pct": 1.7485978225008247,
-        "market_time": "2026-12-10T05:57:18+00:00",
+        "day_change_pct": 1.3196964698119433,
+        "change_pct": 1.3196964698119433,
+        "market_time": "2026-12-10T06:30:00+00:00",
         "currency": "JPY",
         "exchange": "JPX",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": -0.8041170794467645,
-          "1M": -2.126309108219615,
-          "3M": -17.163577759871075,
-          "6M": -11.734401831711505,
-          "1Y": -27.349823321554766,
-          "3Y": 290.18217438718096,
-          "5Y": 1062.2385265745952
+          "1W": -1.2222579607590878,
+          "1M": -2.5388765471278996,
+          "3M": -17.512758528068762,
+          "6M": -12.106468231253576,
+          "1Y": -27.65606595995289,
+          "3Y": 288.5374375950171,
+          "5Y": 1057.3393369359862
         },
         "history": []
       },
@@ -1366,22 +1366,22 @@
         "symbol": "BZ=F",
         "group": "commodities",
         "unit": "USD",
-        "latest": 87.980003,
+        "latest": 87.809998,
         "previous_close": 89.699997,
-        "day_change_pct": -1.9174961622351,
-        "change_pct": -1.9174961622351,
-        "market_time": "2026-12-10T06:02:03+00:00",
+        "day_change_pct": -2.107022367013015,
+        "change_pct": -2.107022367013015,
+        "market_time": "2026-12-10T07:27:39+00:00",
         "currency": "USD",
         "exchange": "NYM",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": -5.336775224084899,
-          "1M": -3.836479480522015,
-          "3M": -18.256986479336245,
-          "6M": -2.6554481961312826,
-          "1Y": 41.42421542234713,
-          "3Y": 15.717485409936671,
-          "5Y": 17.072522499733257
+          "1W": -5.519694307732004,
+          "1M": -4.0222976067832095,
+          "3M": -18.4149396566461,
+          "6M": -2.8435484457916216,
+          "1Y": 41.150939417311335,
+          "3Y": 15.493882881676724,
+          "5Y": 16.84630161420353
         },
         "history": []
       },
@@ -1392,22 +1392,22 @@
         "symbol": "CL=F",
         "group": "commodities",
         "unit": "USD",
-        "latest": 82.120003,
+        "latest": 81.980003,
         "previous_close": 82.010002,
-        "day_change_pct": 0.1341312002406693,
-        "change_pct": 0.1341312002406693,
-        "market_time": "2026-12-10T06:02:25+00:00",
+        "day_change_pct": -0.03657968451214482,
+        "change_pct": -0.03657968451214482,
+        "market_time": "2026-12-10T07:27:57+00:00",
         "currency": "USD",
         "exchange": "NYM",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": -2.655284463545704,
-          "1M": -4.556018078149493,
-          "3M": -19.867290597171426,
-          "6M": -6.373271079389708,
-          "1Y": 40.47212522189745,
-          "3Y": 15.143021592821103,
-          "5Y": 14.580724559250013
+          "1W": -2.8212398906917957,
+          "1M": -4.718733092529847,
+          "3M": -20.003902615030178,
+          "6M": -6.532888000602988,
+          "1Y": 40.232645231485535,
+          "3Y": 14.946723219293334,
+          "5Y": 14.38538480215945
         },
         "history": []
       },
@@ -1418,22 +1418,22 @@
         "symbol": "NG=F",
         "group": "commodities",
         "unit": "USD",
-        "latest": 3.68,
+        "latest": 3.601,
         "previous_close": 3.648,
-        "day_change_pct": 0.8771929824561412,
-        "change_pct": 0.8771929824561412,
-        "market_time": "2026-12-10T06:02:20+00:00",
+        "day_change_pct": -1.2883771929824603,
+        "change_pct": -1.2883771929824603,
+        "market_time": "2026-12-10T07:27:51+00:00",
         "currency": "USD",
         "exchange": "NYM",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 0.573927302541688,
-          "1M": 11.65048543689322,
-          "3M": 29.851799576570226,
-          "6M": 19.209588597343696,
-          "1Y": -19.91294885745375,
-          "3Y": 51.37803373097491,
-          "5Y": -6.242038216560497
+          "1W": -1.5851325498770108,
+          "1M": 9.253640776699035,
+          "3M": 27.064220183486242,
+          "6M": 16.650469711694193,
+          "1Y": -21.6322089227421,
+          "3Y": 48.128342245989295,
+          "5Y": -8.25477707006369
         },
         "history": []
       },
@@ -1444,22 +1444,22 @@
         "symbol": "HG=F",
         "group": "commodities",
         "unit": "USD",
-        "latest": 5.631,
+        "latest": 5.623,
         "previous_close": 5.5785,
-        "day_change_pct": 0.941113202473787,
-        "change_pct": 0.941113202473787,
-        "market_time": "2026-12-10T06:02:23+00:00",
+        "day_change_pct": 0.7977054763825437,
+        "change_pct": 0.7977054763825437,
+        "market_time": "2026-12-10T07:27:34+00:00",
         "currency": "USD",
         "exchange": "CMX",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 0.23139907440370422,
-          "1M": -9.462175416030227,
-          "3M": -12.927168702644188,
-          "6M": -10.033551685572773,
-          "1Y": 6.738697753767409,
-          "3Y": 48.968253968253975,
-          "5Y": 31.473266402054634
+          "1W": 0.08899964400141958,
+          "1M": -9.590803119221803,
+          "3M": -13.05087366630585,
+          "6M": -10.161367630611917,
+          "1Y": 6.587053359871109,
+          "3Y": 48.756613756613774,
+          "5Y": 31.286481438244216
         },
         "history": []
       },
@@ -1470,22 +1470,22 @@
         "symbol": "ZW=F",
         "group": "commodities",
         "unit": "USD",
-        "latest": 571.75,
+        "latest": 571.5,
         "previous_close": 539.5,
-        "day_change_pct": 5.977757182576459,
-        "change_pct": 5.977757182576459,
-        "market_time": "2026-12-10T06:00:37+00:00",
+        "day_change_pct": 5.9314179796107505,
+        "change_pct": 5.9314179796107505,
+        "market_time": "2026-12-10T07:26:22+00:00",
         "currency": "USX",
         "exchange": "CBT",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 1.825467497773814,
-          "1M": -3.542808941374942,
-          "3M": -20.94711372277912,
-          "6M": -2.556455048998718,
-          "1Y": 7.623529411764696,
-          "3Y": -3.298097251585619,
-          "5Y": -26.886189258312022
+          "1W": 1.7809439002671512,
+          "1M": -3.584985238296079,
+          "3M": -20.98167991704113,
+          "6M": -2.5990626331486966,
+          "1Y": 7.576470588235296,
+          "3Y": -3.3403805496828753,
+          "5Y": -26.91815856777494
         },
         "history": []
       },
@@ -1496,22 +1496,22 @@
         "symbol": "ZC=F",
         "group": "commodities",
         "unit": "USD",
-        "latest": 455.75,
+        "latest": 454.75,
         "previous_close": 439.25,
-        "day_change_pct": 3.7564029595902104,
-        "change_pct": 3.7564029595902104,
-        "market_time": "2026-12-10T06:01:04+00:00",
+        "day_change_pct": 3.5287421741605005,
+        "change_pct": 3.5287421741605005,
+        "market_time": "2026-12-10T07:27:18+00:00",
         "currency": "USX",
         "exchange": "CBT",
         "source": "Yahoo Finance chart",
         "performance_pct": {
-          "1W": 1.2777777777777777,
-          "1M": 1.5033407572383028,
-          "3M": -11.332684824902728,
-          "6M": 10.686095931997563,
-          "1Y": 4.830362277170797,
-          "3Y": -1.0314875135722046,
-          "5Y": -22.557349192863207
+          "1W": 1.0555555555555651,
+          "1M": 1.2806236080178168,
+          "3M": -11.527237354085607,
+          "6M": 10.443230115361256,
+          "1Y": 4.60034502587694,
+          "3Y": -1.2486427795874055,
+          "5Y": -22.72727272727273
         },
         "history": []
       },
@@ -1700,94 +1700,94 @@
   },
   "macro": {
     "schema_version": "5.5",
-    "generated_at": "2026-12-10T06:12:33.930915+00:00",
+    "generated_at": "2026-12-10T07:38:06.217423+00:00",
     "payload_role": "startup-summary",
     "indicators": {
-      "reserves_usd": {
+      "exports_usd": {
         "meta": {
-          "label": "Total reserves incl. gold",
+          "label": "Exports of goods & services",
           "unit": "USD",
           "frequency": "annual / latest World Bank observation"
         },
         "countries": {
           "USA": {
             "country": "United States",
-            "series_id": "macro.usa.reserves_usd",
+            "series_id": "macro.usa.exports_usd",
             "latest": {
-              "date": "2025",
-              "value": 1385447111476.7
+              "date": "2024",
+              "value": 3215368000000.0
             },
             "history": []
           },
           "IND": {
             "country": "India",
-            "series_id": "macro.ind.reserves_usd",
+            "series_id": "macro.ind.exports_usd",
             "latest": {
               "date": "2025",
-              "value": 700073798240.701
+              "value": 880740846621.545
             },
             "history": []
           },
           "CHN": {
             "country": "China",
-            "series_id": "macro.chn.reserves_usd",
+            "series_id": "macro.chn.exports_usd",
             "latest": {
               "date": "2025",
-              "value": 3748744952817.94
+              "value": 4108470555117.51
             },
             "history": []
           },
           "JPN": {
             "country": "Japan",
-            "series_id": "macro.jpn.reserves_usd",
+            "series_id": "macro.jpn.exports_usd",
             "latest": {
-              "date": "2025",
-              "value": 1371402218767.57
+              "date": "2024",
+              "value": 920960002390.344
             },
             "history": []
           },
           "DEU": {
             "country": "Germany",
-            "series_id": "macro.deu.reserves_usd",
+            "series_id": "macro.deu.exports_usd",
             "latest": {
               "date": "2025",
-              "value": 572201958133.157
+              "value": 2042329262308.23
             },
             "history": []
           },
           "GBR": {
             "country": "United Kingdom",
-            "series_id": "macro.gbr.reserves_usd",
+            "series_id": "macro.gbr.exports_usd",
             "latest": {
               "date": "2025",
-              "value": 214355349052.166
+              "value": 1224670037744.72
             },
             "history": []
           },
           "FRA": {
             "country": "France",
-            "series_id": "macro.fra.reserves_usd",
+            "series_id": "macro.fra.exports_usd",
             "latest": {
               "date": "2025",
-              "value": 428208373515.726
+              "value": 1124107902931.06
             },
             "history": []
           },
           "BRA": {
             "country": "Brazil",
-            "series_id": "macro.bra.reserves_usd",
+            "series_id": "macro.bra.exports_usd",
             "latest": {
               "date": "2025",
-              "value": 358513128727.455
+              "value": 406298241937.141
             },
             "history": []
           },
           "RUS": {
             "country": "Russia",
-            "series_id": "macro.rus.reserves_usd",
+            "series_id": "macro.rus.exports_usd",
             "latest": {
-              "date": "2024",
-              "value": 608360767884.902
+              "date": "2025",
+              "value": 466237273304.333
             },
             "history": []
           }
@@ -1883,181 +1883,91 @@
           }
         }
       },
-      "inflation": {
+      "unemployment": {
         "meta": {
-          "label": "CPI inflation",
+          "label": "Unemployment",
           "unit": "%",
           "frequency": "annual / latest World Bank observation"
         },
         "countries": {
           "USA": {
             "country": "United States",
-            "series_id": "macro.usa.inflation",
+            "series_id": "macro.usa.unemployment",
             "latest": {
-              "date": "2024",
-              "value": 2.94952520485207
+              "date": "2025",
+              "value": 4.198
             },
             "history": []
           },
           "IND": {
             "country": "India",
-            "series_id": "macro.ind.inflation",
+            "series_id": "macro.ind.unemployment",
             "latest": {
               "date": "2025",
-              "value": 2.39884954182294
+              "value": 4.219
             },
             "history": []
           },
           "CHN": {
             "country": "China",
-            "series_id": "macro.chn.inflation",
+            "series_id": "macro.chn.unemployment",
             "latest": {
               "date": "2025",
-              "value": 0.0595646916565402
+              "value": 4.615
             },
             "history": []
           },
           "JPN": {
             "country": "Japan",
-            "series_id": "macro.jpn.inflation",
+            "series_id": "macro.jpn.unemployment",
             "latest": {
               "date": "2025",
-              "value": 3.17253034260247
+              "value": 2.451
             },
             "history": []
           },
           "DEU": {
             "country": "Germany",
-            "series_id": "macro.deu.inflation",
+            "series_id": "macro.deu.unemployment",
             "latest": {
               "date": "2025",
-              "value": 2.17178770949721
+              "value": 3.711
             },
             "history": []
           },
           "GBR": {
             "country": "United Kingdom",
-            "series_id": "macro.gbr.inflation",
+            "series_id": "macro.gbr.unemployment",
             "latest": {
               "date": "2025",
-              "value": 3.88306881625999
+              "value": 4.746
             },
             "history": []
           },
           "FRA": {
             "country": "France",
-            "series_id": "macro.fra.inflation",
+            "series_id": "macro.fra.unemployment",
             "latest": {
               "date": "2025",
-              "value": 0.943824761520197
+              "value": 7.542
             },
             "history": []
           },
           "BRA": {
             "country": "Brazil",
-            "series_id": "macro.bra.inflation",
+            "series_id": "macro.bra.unemployment",
             "latest": {
               "date": "2025",
-              "value": 5.01675279604836
+              "value": 5.97
             },
             "history": []
           },
           "RUS": {
             "country": "Russia",
-            "series_id": "macro.rus.inflation",
+            "series_id": "macro.rus.unemployment",
             "latest": {
               "date": "2025",
-              "value": 8.71986939402666
-            },
-            "history": []
-          }
-        }
-      },
-      "exports_usd": {
-        "meta": {
-          "label": "Exports of goods & services",
-          "unit": "USD",
-          "frequency": "annual / latest World Bank observation"
-        },
-        "countries": {
-          "USA": {
-            "country": "United States",
-            "series_id": "macro.usa.exports_usd",
-            "latest": {
-              "date": "2024",
-              "value": 3215368000000.0
-            },
-            "history": []
-          },
-          "IND": {
-            "country": "India",
-            "series_id": "macro.ind.exports_usd",
-            "latest": {
-              "date": "2025",
-              "value": 880740846621.545
-            },
-            "history": []
-          },
-          "CHN": {
-            "country": "China",
-            "series_id": "macro.chn.exports_usd",
-            "latest": {
-              "date": "2025",
-              "value": 4108470555117.51
-            },
-            "history": []
-          },
-          "JPN": {
-            "country": "Japan",
-            "series_id": "macro.jpn.exports_usd",
-            "latest": {
-              "date": "2024",
-              "value": 920960002390.344
-            },
-            "history": []
-          },
-          "DEU": {
-            "country": "Germany",
-            "series_id": "macro.deu.exports_usd",
-            "latest": {
-              "date": "2025",
-              "value": 2042329262308.23
-            },
-            "history": []
-          },
-          "GBR": {
-            "country": "United Kingdom",
-            "series_id": "macro.gbr.exports_usd",
-            "latest": {
-              "date": "2025",
-              "value": 1224670037744.72
-            },
-            "history": []
-          },
-          "FRA": {
-            "country": "France",
-            "series_id": "macro.fra.exports_usd",
-            "latest": {
-              "date": "2025",
-              "value": 1124107902931.06
-            },
-            "history": []
-          },
-          "BRA": {
-            "country": "Brazil",
-            "series_id": "macro.bra.exports_usd",
-            "latest": {
-              "date": "2025",
-              "value": 406298241937.141
-            },
-            "history": []
-          },
-          "RUS": {
-            "country": "Russia",
-            "series_id": "macro.rus.exports_usd",
-            "latest": {
-              "date": "2025",
-              "value": 466237273304.333
+              "value": 2.133
             },
             "history": []
           }
@@ -2153,96 +2063,6 @@
           }
         }
       },
-      "gdp_growth": {
-        "meta": {
-          "label": "Real GDP growth",
-          "unit": "%",
-          "frequency": "annual / latest World Bank observation"
-        },
-        "countries": {
-          "USA": {
-            "country": "United States",
-            "series_id": "macro.usa.gdp_growth",
-            "latest": {
-              "date": "2025",
-              "value": 2.16138195623856
-            },
-            "history": []
-          },
-          "IND": {
-            "country": "India",
-            "series_id": "macro.ind.gdp_growth",
-            "latest": {
-              "date": "2025",
-              "value": 7.56666179284244
-            },
-            "history": []
-          },
-          "CHN": {
-            "country": "China",
-            "series_id": "macro.chn.gdp_growth",
-            "latest": {
-              "date": "2025",
-              "value": 4.95994886240992
-            },
-            "history": []
-          },
-          "JPN": {
-            "country": "Japan",
-            "series_id": "macro.jpn.gdp_growth",
-            "latest": {
-              "date": "2025",
-              "value": 1.19311288444599
-            },
-            "history": []
-          },
-          "DEU": {
-            "country": "Germany",
-            "series_id": "macro.deu.gdp_growth",
-            "latest": {
-              "date": "2025",
-              "value": 0.239578342117881
-            },
-            "history": []
-          },
-          "GBR": {
-            "country": "United Kingdom",
-            "series_id": "macro.gbr.gdp_growth",
-            "latest": {
-              "date": "2025",
-              "value": 1.38844207858726
-            },
-            "history": []
-          },
-          "FRA": {
-            "country": "France",
-            "series_id": "macro.fra.gdp_growth",
-            "latest": {
-              "date": "2025",
-              "value": 0.840949955479587
-            },
-            "history": []
-          },
-          "BRA": {
-            "country": "Brazil",
-            "series_id": "macro.bra.gdp_growth",
-            "latest": {
-              "date": "2025",
-              "value": 2.2857464902475
-            },
-            "history": []
-          },
-          "RUS": {
-            "country": "Russia",
-            "series_id": "macro.rus.gdp_growth",
-            "latest": {
-              "date": "2025",
-              "value": 1.00117656925738
-            },
-            "history": []
-          }
-        }
-      },
       "energy_imports_pct": {
         "meta": {
           "label": "Net energy imports / energy use",
@@ -2333,91 +2153,271 @@
           }
         }
       },
-      "unemployment": {
+      "reserves_usd": {
         "meta": {
-          "label": "Unemployment",
+          "label": "Total reserves incl. gold",
+          "unit": "USD",
+          "frequency": "annual / latest World Bank observation"
+        },
+        "countries": {
+          "USA": {
+            "country": "United States",
+            "series_id": "macro.usa.reserves_usd",
+            "latest": {
+              "date": "2025",
+              "value": 1385447111476.7
+            },
+            "history": []
+          },
+          "IND": {
+            "country": "India",
+            "series_id": "macro.ind.reserves_usd",
+            "latest": {
+              "date": "2025",
+              "value": 700073798240.701
+            },
+            "history": []
+          },
+          "CHN": {
+            "country": "China",
+            "series_id": "macro.chn.reserves_usd",
+            "latest": {
+              "date": "2025",
+              "value": 3748744952817.94
+            },
+            "history": []
+          },
+          "JPN": {
+            "country": "Japan",
+            "series_id": "macro.jpn.reserves_usd",
+            "latest": {
+              "date": "2025",
+              "value": 1371402218767.57
+            },
+            "history": []
+          },
+          "DEU": {
+            "country": "Germany",
+            "series_id": "macro.deu.reserves_usd",
+            "latest": {
+              "date": "2025",
+              "value": 572201958133.157
+            },
+            "history": []
+          },
+          "GBR": {
+            "country": "United Kingdom",
+            "series_id": "macro.gbr.reserves_usd",
+            "latest": {
+              "date": "2025",
+              "value": 214355349052.166
+            },
+            "history": []
+          },
+          "FRA": {
+            "country": "France",
+            "series_id": "macro.fra.reserves_usd",
+            "latest": {
+              "date": "2025",
+              "value": 428208373515.726
+            },
+            "history": []
+          },
+          "BRA": {
+            "country": "Brazil",
+            "series_id": "macro.bra.reserves_usd",
+            "latest": {
+              "date": "2025",
+              "value": 358513128727.455
+            },
+            "history": []
+          },
+          "RUS": {
+            "country": "Russia",
+            "series_id": "macro.rus.reserves_usd",
+            "latest": {
+              "date": "2024",
+              "value": 608360767884.902
+            },
+            "history": []
+          }
+        }
+      },
+      "gdp_growth": {
+        "meta": {
+          "label": "Real GDP growth",
           "unit": "%",
           "frequency": "annual / latest World Bank observation"
         },
         "countries": {
           "USA": {
             "country": "United States",
-            "series_id": "macro.usa.unemployment",
+            "series_id": "macro.usa.gdp_growth",
             "latest": {
               "date": "2025",
-              "value": 4.198
+              "value": 2.16138195623856
             },
             "history": []
           },
           "IND": {
             "country": "India",
-            "series_id": "macro.ind.unemployment",
+            "series_id": "macro.ind.gdp_growth",
             "latest": {
               "date": "2025",
-              "value": 4.219
+              "value": 7.56666179284244
             },
             "history": []
           },
           "CHN": {
             "country": "China",
-            "series_id": "macro.chn.unemployment",
+            "series_id": "macro.chn.gdp_growth",
             "latest": {
               "date": "2025",
-              "value": 4.615
+              "value": 4.95994886240992
             },
             "history": []
           },
           "JPN": {
             "country": "Japan",
-            "series_id": "macro.jpn.unemployment",
+            "series_id": "macro.jpn.gdp_growth",
             "latest": {
               "date": "2025",
-              "value": 2.451
+              "value": 1.19311288444599
             },
             "history": []
           },
           "DEU": {
             "country": "Germany",
-            "series_id": "macro.deu.unemployment",
+            "series_id": "macro.deu.gdp_growth",
             "latest": {
               "date": "2025",
-              "value": 3.711
+              "value": 0.239578342117881
             },
             "history": []
           },
           "GBR": {
             "country": "United Kingdom",
-            "series_id": "macro.gbr.unemployment",
+            "series_id": "macro.gbr.gdp_growth",
             "latest": {
               "date": "2025",
-              "value": 4.746
+              "value": 1.38844207858726
             },
             "history": []
           },
           "FRA": {
             "country": "France",
-            "series_id": "macro.fra.unemployment",
+            "series_id": "macro.fra.gdp_growth",
             "latest": {
               "date": "2025",
-              "value": 7.542
+              "value": 0.840949955479587
             },
             "history": []
           },
           "BRA": {
             "country": "Brazil",
-            "series_id": "macro.bra.unemployment",
+            "series_id": "macro.bra.gdp_growth",
             "latest": {
               "date": "2025",
-              "value": 5.97
+              "value": 2.2857464902475
             },
             "history": []
           },
           "RUS": {
             "country": "Russia",
-            "series_id": "macro.rus.unemployment",
+            "series_id": "macro.rus.gdp_growth",
             "latest": {
               "date": "2025",
-              "value": 2.133
+              "value": 1.00117656925738
+            },
+            "history": []
+          }
+        }
+      },
+      "inflation": {
+        "meta": {
+          "label": "CPI inflation",
+          "unit": "%",
+          "frequency": "annual / latest World Bank observation"
+        },
+        "countries": {
+          "USA": {
+            "country": "United States",
+            "series_id": "macro.usa.inflation",
+            "latest": {
+              "date": "2024",
+              "value": 2.94952520485207
+            },
+            "history": []
+          },
+          "IND": {
+            "country": "India",
+            "series_id": "macro.ind.inflation",
+            "latest": {
+              "date": "2025",
+              "value": 2.39884954182294
+            },
+            "history": []
+          },
+          "CHN": {
+            "country": "China",
+            "series_id": "macro.chn.inflation",
+            "latest": {
+              "date": "2025",
+              "value": 0.0595646916565402
+            },
+            "history": []
+          },
+          "JPN": {
+            "country": "Japan",
+            "series_id": "macro.jpn.inflation",
+            "latest": {
+              "date": "2025",
+              "value": 3.17253034260247
+            },
+            "history": []
+          },
+          "DEU": {
+            "country": "Germany",
+            "series_id": "macro.deu.inflation",
+            "latest": {
+              "date": "2025",
+              "value": 2.17178770949721
+            },
+            "history": []
+          },
+          "GBR": {
+            "country": "United Kingdom",
+            "series_id": "macro.gbr.inflation",
+            "latest": {
+              "date": "2025",
+              "value": 3.88306881625999
+            },
+            "history": []
+          },
+          "FRA": {
+            "country": "France",
+            "series_id": "macro.fra.inflation",
+            "latest": {
+              "date": "2025",
+              "value": 0.943824761520197
+            },
+            "history": []
+          },
+          "BRA": {
+            "country": "Brazil",
+            "series_id": "macro.bra.inflation",
+            "latest": {
+              "date": "2025",
+              "value": 5.01675279604836
+            },
+            "history": []
+          },
+          "RUS": {
+            "country": "Russia",
+            "series_id": "macro.rus.inflation",
+            "latest": {
+              "date": "2025",
+              "value": 8.71986939402666
             },
             "history": []
           }
@@ -2478,10 +2478,10 @@
   },
   "news": {
     "schema_version": "5.5",
-    "generated_at": "2026-12-10T06:12:52.178542+00:00",
-    "published_at": "2026-12-10T11:42:59.069952+05:30",
-    "collected_at": "2026-12-10T06:12:52.178542+00:00",
-    "newest_article_at": "2026-12-10T05:50:16+00:00",
+    "generated_at": "2026-12-10T07:38:15.722702+00:00",
+    "published_at": "2026-12-10T13:08:22.673852+05:30",
+    "collected_at": "2026-12-10T07:38:15.722702+00:00",
+    "newest_article_at": "2026-12-10T06:59:57+00:00",
     "payload_role": "startup-summary",
     "items": [
       {
@@ -2509,22 +2509,6 @@
         "source": "Fortune India",
         "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTmFhVHRnOFloYXZONUxjaGh2Wmt2ZEJ3WGNpQlhTcWdZeWlaTUJheThBTTIxeE11RXZ2N1J1LVEyRW9Md0tLNndLNl9YVEh6ajFsczVqTlZsX0p2c1l2NWtnRG5COHhwa19ZYkJBZU9KcW9vZ1BnTU12bG5QUUVqNXZGWl9rRGREVm13blR0dFhlRmVSS1ctZzFRRkhqcU82SjU2NDl2VGVsVldjVmlDbUhEbEM0d3poUmNDVndGS2hkNmIwVDZ6NjRUZXZDdEnSAdwBQVVfeXFMTVhsT0s5U1ExRFZzd3kzaGxxcHNBSHFUZUhhQUs3bmJfVFdBbkVRV2JpV3ZRWlg1bF9EbDlYQi1sTGlNdFlCbHIzOGZ5SEtNbUxjQWJ3cUJ6TThic0FIcVNidkNMaFEzc1dhR0ZFakR4cFAyRGxDdC1LNlZsQ1lYbTFUQW5seE9NaTc1Q2pjYk9uVnJtWklsT0xSVGNjUGpfalMyRjVHUWhtdFc5YXRpeGM0SXVBYW5Ldk9tSEZTbVRYLVA2UE5NTERCNWxHc0RVTzFzeFRMdGRmZ3N2SQ?oc=5",
         "importance": 97,
-        "category": "monetary_policy",
-        "linked_series": [
-          "market.usd_inr.close",
-          "india.now.cpi_inflation",
-          "india.now.fx_reserves_usd_bn"
-        ]
-      },
-      {
-        "id": "d5ac41747158f9a9",
-        "headline": "US Fed rate hike: What it means for India's rupee, stock markets and RBI - News24Online",
-        "summary": "US Fed rate hike: What it means for India's rupee, stock markets and RBI    News24Online",
-        "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
-        "published_at": "2026-12-10T03:51:55+00:00",
-        "source": "News24Online",
-        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGY1MW02VThMcF9jZXJqcHFoTmFhU2FiSnlXNGhFZFZ0QWxUaEsyQ21xVWhZSmFnZzNDZzhrb2dVVTlnSHA5LW1Ud2N4NHBLTjg1SDZWMlVkdkV4LWVNR0pIN3Q0cVBuRnFxUE9YUmY0RlZoQzFBeEt0cnRWOHNQS29paVdiZ1VtTC03QjBRNUUtemZNWTZ6R0dfTHBVcHFQRUI5X3BKekhZVUNyWlcyTtIBtAFBVV95cUxPUFdRb0NoWHRteVJwUzJaSVNneFRwNVh0RFRmSHEzWjhPWW1tUjRLR2NraVotZUVqTDNoQVlRUjhWbnQ1X3NIQ1lfakFlQmx5bmZ1X0hUQmZERm1wbnFfZjF3MkhiMkdXbWpRZi1zUG9fZlRZd2tndi10WEc1OTNiSWFIb2dEd3Rjend6bC1qbEpVUmNES2I3anppeGNLcVpPM1lVTTVGYW9JU2tVVnVienlCeUk?oc=5",
-        "importance": 96,
         "category": "monetary_policy",
         "linked_series": [
           "market.usd_inr.close",
@@ -2566,19 +2550,36 @@
         ]
       },
       {
-        "id": "e575bdf2767d9e67",
-        "headline": "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming - Dayton Daily News",
-        "summary": "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming    Dayton Daily News",
+        "id": "d5ac41747158f9a9",
+        "headline": "US Fed rate hike: What it means for India's rupee, stock markets and RBI - News24Online",
+        "summary": "US Fed rate hike: What it means for India's rupee, stock markets and RBI    News24Online",
         "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
-        "published_at": "2026-12-09T21:12:58+00:00",
-        "source": "Dayton Daily News",
-        "source_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOdlExaFVpMllZYUF6NmpxZkI0UURVc2pXdVdtcW5NSnNqZkluVzJDSVBjcjVRZUlucmVYTjNNbTJWRWkwdFVqSlQyY01hMmJjTnNnVGlxWFhhVlRKRFhZVGNQcVJ1TU9iZjN0UURGWkhyOXV3UzFqRTNHek1CVjhnNUVOeUx5LWNNdzZfZFl2enFxcXJIN1Ywd0JPN2k2cXVjTklCanVNX092VmNtd0lBb0podzlrMlprWmtPcmxHNzdrUTYwaEJralJDVmhXX2Z5b1dPSk8xUXRPVXFwN1JMQXh1UEJCZUNjMUxxZlJqSGVlaHJBTHk5b1ZPTFIyU3ZCNnYzUWQ0LXpDUXNtNFpjNg?oc=5",
-        "importance": 92,
+        "published_at": "2026-12-10T03:51:55+00:00",
+        "source": "News24Online",
+        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGY1MW02VThMcF9jZXJqcHFoTmFhU2FiSnlXNGhFZFZ0QWxUaEsyQ21xVWhZSmFnZzNDZzhrb2dVVTlnSHA5LW1Ud2N4NHBLTjg1SDZWMlVkdkV4LWVNR0pIN3Q0cVBuRnFxUE9YUmY0RlZoQzFBeEt0cnRWOHNQS29paVdiZ1VtTC03QjBRNUUtemZNWTZ6R0dfTHBVcHFQRUI5X3BKekhZVUNyWlcyTtIBtAFBVV95cUxPUFdRb0NoWHRteVJwUzJaSVNneFRwNVh0RFRmSHEzWjhPWW1tUjRLR2NraVotZUVqTDNoQVlRUjhWbnQ1X3NIQ1lfakFlQmx5bmZ1X0hUQmZERm1wbnFfZjF3MkhiMkdXbWpRZi1zUG9fZlRZd2tndi10WEc1OTNiSWFIb2dEd3Rjend6bC1qbEpVUmNES2I3anppeGNLcVpPM1lVTTVGYW9JU2tVVnVienlCeUk?oc=5",
+        "importance": 95,
         "category": "monetary_policy",
         "linked_series": [
           "market.usd_inr.close",
           "india.now.cpi_inflation",
           "india.now.fx_reserves_usd_bn"
+        ]
+      },
+      {
+        "id": "7ef4c3504aebe5fa",
+        "headline": "Rupee gains against dollar in early trade on lower oil costs - India News Network",
+        "summary": "Rupee gains against dollar in early trade on lower oil costs    India News Network",
+        "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+        "published_at": "2026-12-09T07:43:39+00:00",
+        "source": "India News Network",
+        "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUnU0M1dQb1J0WUdXV25YSHNGZUpCSFJZS3V5NFA1Q1BNXzAweFlTRndneDh4OXNESnp5THZXWjNrYlgwekdKWGdtMzRYMHBaVVZUNkdGdld1S0RsNHNKWXk1bzZnN1dfNnVCbVVZVmwyeVFPY1dOdEpXaFNoSzQzRFEwaUhkdkdvb1ZONGxDQ2ZfdlU4RjdjS2pXVXVGcUp0?oc=5",
+        "importance": 92,
+        "category": "energy",
+        "linked_series": [
+          "india.now.cpi_inflation",
+          "india.now.crude_import_dependence",
+          "india.now.current_account_gdp",
+          "market.usd_inr.close"
         ]
       }
     ]
