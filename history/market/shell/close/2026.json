@@ -3094,6 +3094,18 @@
       "status": "observed",
       "revision_no": 0,
       "is_revision": false
+    },
+    {
+      "period": "2026-12-08",
+      "value": 3796.0,
+      "released_at": "2026-12-08",
+      "collected_at": "2026-12-10T11:42:59.069952+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/SHEL.L",
+      "status": "observed",
+      "revision_no": 1,
+      "is_revision": true
     }
   ]
 }
