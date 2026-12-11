@@ -3024,6 +3024,18 @@
       "is_revision": false
     },
     {
+      "period": "2026-12-09",
+      "value": 2030.900024,
+      "released_at": "2026-12-09",
+      "collected_at": "2026-12-11T15:16:06.661402+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/BHARTIARTL.NS",
+      "status": "observed",
+      "revision_no": 1,
+      "is_revision": true
+    },
+    {
       "period": "2026-12-10",
       "value": 2007.099976,
       "released_at": "2026-12-10",
@@ -3046,6 +3058,30 @@
       "status": "observed",
       "revision_no": 1,
       "is_revision": true
+    },
+    {
+      "period": "2026-12-10",
+      "value": 2000.0,
+      "released_at": "2026-12-10",
+      "collected_at": "2026-12-11T15:16:06.661402+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/BHARTIARTL.NS",
+      "status": "observed",
+      "revision_no": 2,
+      "is_revision": true
+    },
+    {
+      "period": "2026-12-11",
+      "value": 2022.0,
+      "released_at": "2026-12-11",
+      "collected_at": "2026-12-11T15:16:06.661402+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/BHARTIARTL.NS",
+      "status": "observed",
+      "revision_no": 0,
+      "is_revision": false
     }
   ]
 }
