@@ -1,15 +1,112 @@
 {
   "schema_version": "5.5",
-  "generated_at": "2026-12-13T08:32:13.840880+00:00",
-  "collected_at": "2026-12-13T08:32:13.840880+00:00",
-  "newest_article_at": "2026-12-13T08:05:25+00:00",
+  "generated_at": "2026-12-14T09:41:17.591222+00:00",
+  "collected_at": "2026-12-14T09:41:17.591222+00:00",
+  "newest_article_at": "2026-12-14T09:15:30+00:00",
   "collection_status": "fresh",
   "collection_method": "RSS aggregation with Google News primary + Bing News fallback; deterministic dedupe/ranking; why-it-matters is rule-based interpretation",
   "items": [
     {
-      "headline": "Canada clinches India trade deal with farm tariff concessions, investment pledges - Reuters",
-      "summary": "Canada clinches India trade deal with farm tariff concessions, investment pledges    Reuters",
-      "published_at": "2026-12-13T01:17:25+00:00",
+      "headline": "Traders see RBI nearing end of rate hikes despite inflation concerns - Business Standard",
+      "summary": "Traders see RBI nearing end of rate hikes despite inflation concerns    Business Standard",
+      "published_at": "2026-12-14T03:02:41+00:00",
+      "source": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb0Rfa0F2OFJlcWpZbTVwTi03UC1Fem91ZDB2LUlFNDRYUVR2Uzk5b0RNazdFRmJLNzhqbWU1b1NHaXVYOU5ydXA5UmF3YlFoVFpuQmVrNlpQalNFMy0xa1NuVEw5TXZEeDVDaXVVTUtMSXhKY0pKQWlRY1lrenB3NUdwdWV6bXBtb3hBZUtSQW51RTJ3QzdjTlRtVDVBSjUxOFgyYjlaUVJjVU9OLVhmR2pEZS1JUjZfZE5WTXYwb3QyZjNfWEhsNlZTSGItT3Vx0gHWAUFVX3lxTE5HWXlWWmtVdWo0UGs0eXhfX2ZxZW1NcEVMSHVZYXBkdXBXY1NFZEhGVlp0ZEpZX2QyX2w4RXdkS1VyWFp5X1d3MVpkTEhpUnFDSU8zNFU0ZzQweW1FUkM2cUNkYm13XzF1RENnWjFiRnRmbFltbWxjQWJXTFFJWFk2RDdJdkxfbDE2cHBCbUZTQWVoRFJjTGdPcXFxUklTT2FoU2NxRFR1YzNURzdsNkNhWjNnc2ktNi1qalo1UkFCdUgyM25Ea0dyQWh4bVlBQnJZRFc2U0E?oc=5",
+      "category": "monetary_policy",
+      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
+      "linked_series": [
+        "market.usd_inr.close",
+        "india.now.cpi_inflation",
+        "india.now.fx_reserves_usd_bn"
+      ],
+      "importance": 100,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "516e650fd64ef176"
+    },
+    {
+      "headline": "AI, crude oil, debt, and war: Eight risks for the global economy in 2027 - Business Standard",
+      "summary": "AI, crude oil, debt, and war: Eight risks for the global economy in 2027    Business Standard",
+      "published_at": "2026-12-14T03:33:23+00:00",
+      "source": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd0Z6cFB3THhvclhreU9RNXlPZUtPNjI2ZXZfU3lmWFBhNDc5RTROV3prREwtelBBV200ZHN3VTNMR0w5ZXZaUWYzSEJDMUNnR0lfRDUtYTk0a3JiaDNhYkphaVNvVXRGeVhOVnE5NmlERG51NUhmUkZ0d2ZGSFd0T0tsakFMNzVlNldmcWk2ODZwUWNQaTFxS3Q4Vl9RdEFzX2hZdmxOeXBaUkZpNF9KY2p4MzljSGdVcWNWMHRwOUZHZ3R5ODdlSlNFUlYxNEJyd2gw0gHTAUFVX3lxTE93RnpwUHdMeG9yWGt5T1E1eU9lS082MjZldl9TeWZYUGE0NzlFNE5XemtETC16UEFXbTRkc3dVM0xHTDlldlpRZjNIQkMxQ2dHSV9ENS1hOTRrcmJoM2FiSmFpU29VdEZ5WE5WcTk2aUREbnU1SGZSRnR3ZkZIV3RPS2xqQUw3NWU2V2ZxaTY4NnBRY1BpMXFLdDhWX1F0QXNfaFl2bE55cFpSRmk0X0pjangzOWNIZ1VxY1YwdHA5RkdndHk4N2VKU0VSVjE0QnJ3aDA?oc=5",
+      "category": "energy",
+      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+      "linked_series": [
+        "india.now.cpi_inflation",
+        "india.now.crude_import_dependence",
+        "india.now.current_account_gdp",
+        "market.usd_inr.close"
+      ],
+      "importance": 99,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "363d363f697899d5"
+    },
+    {
+      "headline": "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data - www.christophe-barraud.com",
+      "summary": "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data    www.christophe-barraud.com",
+      "published_at": "2026-12-13T22:36:47+00:00",
+      "source": "www.christophe-barraud.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTVF2cDktNEtKSEw1eWxHS3RWdGxNV1ZNWHNBQURNalFLV2dMUVJCTHRtSjc3bmZiRW9nN1pVck5yLUF3ZWs3TGFSMklhVzZVdlAwem1na2VtVUpUVUgyMWl6MjhmQUNWN1ZXbXdSeWNmNlgzdG9BeklOc1FsYkdwc2J2ZlRBNUJ1elJkSVgyQkVwNjRTQmFQVkQxcjljUHFwc3BpYUlqTnFrN3hWVFdkMzNOTWRuV0l1TTRrLXd0RXdyYUVhbU1MS1dFTVltTjgzYTZzMHN4WTlhWExzR0E1ekJ4blZ3UWJsUVZjUHpzR3pSYUZrYm8xYnMxNFhPa1k?oc=5",
+      "category": "monetary_policy",
+      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
+      "linked_series": [
+        "market.usd_inr.close",
+        "india.now.cpi_inflation",
+        "india.now.fx_reserves_usd_bn"
+      ],
+      "importance": 97,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "c658170db6506d0c"
+    },
+    {
+      "headline": "India FX derivatives volumes shrink after RBI's rupee-support move - bfsi.economictimes.indiatimes.com",
+      "summary": "India FX derivatives volumes shrink after RBI's rupee-support move    bfsi.economictimes.indiatimes.com",
+      "published_at": "2026-12-14T05:56:37+00:00",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbC1aSTludlNFa3FwYVZJUVcybEx0YVVFT0VmazduNHMzeGpWdldpNXBROVJ4YXMyRU96Zi14bFdxemxFRU51OFZSUko3N0hLdEhKeWpqVXZ2c2pWUHVhM0dYdi1pTDc0bGdiZ3hjd195a3hVN19JcFNfT3NHaFY2ejhBZ0Jza1JXRS1GTHRzTWhvWGJjYkNQMnFyaTdyM3JKeU9td2tQVGEyVHdERHlOSUlTYkVRREFFQ2xoSkNOOU56d2Za0gHKAUFVX3lxTE45SjM3M2tNSXlCZHJpZ2hkcllNTnM4bHBCaEFQSmlWVTB3YW81dHBZakdtZVBvOWZBYUZLNnFWWE5fLU1Ob3FZZ0UySWJqY0RZalN4cjVYODF5Y29VeXB3ZDJfN09WNDRKUWVrQ2thQ3BfdWYtVllMbi16eFBxY183RDA1N3I3emhkbHBCRG4ta0FIbHZlXy12emZMTi02TXRDNFNEMDA4dVlxdGdSY19rcVpmQ1YzaGQ5YWJVeVZtU3ppcW1ldnFKWWc?oc=5",
+      "category": "monetary_policy",
+      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
+      "linked_series": [
+        "market.usd_inr.close",
+        "india.now.cpi_inflation",
+        "india.now.fx_reserves_usd_bn"
+      ],
+      "importance": 95,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "9eda0c71dc5139e8"
+    },
+    {
+      "headline": "Stock market outlook: Inflation data, crude oil and FII flows to guide markets this week - The Times of India",
+      "summary": "Stock market outlook: Inflation data, crude oil and FII flows to guide markets this week    The Times of India",
+      "published_at": "2026-12-13T12:36:00+00:00",
+      "source": "The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNHRfSzF0dXpaX1loOFpUbDNiTkZTNFJ1R0VTOWNhOVAtQS16QzdXWXdvTEx1RGxRT0dDR3k4N0M5dHVPVlppMWN4SkNPeW9WRlF0UlpJU0M0NGhLc1VFSWpLbEVqcDdJVlhHb1dhZDRfR2NBc2lCRUVlczE5ZkxyYWtBaUFzbU1IeDF2cDBlWFkyZHFfQm5fb2hPQWw1T3pQcThVU1ZvSFFlVlNKdm1FVEVKY0VtWERmeXhlWnU2ZVR3cV9tVC1wQ2hYdTE3Yk1NX1pQNmU1Qkx0SXVsbldhcDUwNUpNdFdWM1YyMURXRjRtMEp5eC0weDVjTTFtMFhRLXfSAYcCQVVfeXFMUFA1VnEteUMyTGtKZHBnQnZWcVZkenFwZW5MdFVlbXE3QS1kOFlySktzTlNYQ21IWE1KQWVsVVdkVlBaX2hhSzNkMGxWOXZsamtGY3lpUE9XMVR3WFVSODNURkhNVTdXYld3aFJ2VHpNMldlY0JXQ1JIY1dKWkpkcEUxLWhDeFhQUHNVUE9RSVlDWDNhdUExc3BDTHJKdzQ3WEkwNVR6eFZTQTl5bFNXZlMzQlgyR0pWekV5RDFPcVVZd09jaW0wU0NITTF6V25qa19qa3Q1QXdhN2FqWTg0S1FaM3pGekk2UnNTMGdSTFlPQXVFQXVwY2VuWGdlRkh2WkU5WFJVSTA?oc=5",
+      "category": "energy",
+      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+      "linked_series": [
+        "india.now.cpi_inflation",
+        "india.now.crude_import_dependence",
+        "india.now.current_account_gdp",
+        "market.usd_inr.close"
+      ],
+      "importance": 95,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "798cf2a160cfca46"
+    },
+    {
+      "headline": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",
+      "summary": "Canada, India clinch trade deal with farm tariff concessions, investment pledges    Reuters",
+      "published_at": "2026-12-12T22:12:00+00:00",
       "source": "Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
       "category": "india",
@@ -19,11 +116,30 @@
         "market.usd_inr.close",
         "india.now.real_gdp_growth"
       ],
-      "importance": 100,
+      "importance": 95,
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "b047a3b85712c5d4"
+      "id": "60892a98e412934e"
+    },
+    {
+      "headline": "India bonds seen rangebound ahead of inflation data - BusinessLine",
+      "summary": "India bonds seen rangebound ahead of inflation data    BusinessLine",
+      "published_at": "2026-12-14T03:59:06+00:00",
+      "source": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMWhFUzAzY0w2d1U0dnE4dEgxcGJjVmpZMm4zRmFpT3dGUlNmZzFKRGE4ZUdNV2tCSHlXcGEwWFR1MXhqeGQtQ2hNX2szTWxQVXdDQkUybEYycDFIZ0tlT055RzhGSGZUUFhFVDFBVlVvRXlXV2E4OWh4Q09wU2NuOW1PSkZHRzNsNnNqUTZGRDBXYmRqLWNlTXFLbnlUU0EyZUV3M2FEVmtLRHFCQUNReVJfLTM1MnfSAb4BQVVfeXFMT3FfTVo0OGJwTlBhbDBkdTNwc3FtaGZLcWJfYjVxSWtteDEzUU1JZzR3U0dTaVd1cnZFRDhMX0d6bEIyZHpNWi1Kemk1ODJ4YjNiX0NuVVMyRXFmN3lyenJpRlA2Vmg3ck9uQzFDWmZQSXpGcjlHTkt2LXVtR2pHWGpNY2h5ODNkT1R4UGhOVTdrWWkxei1QbFhQRTZYNkp0QnRpYmJnc2JuQktsZHhiRTRwZUNwWjFkSWgwdVFqQQ?oc=5",
+      "category": "india",
+      "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
+      "linked_series": [
+        "market.nifty50.close",
+        "market.usd_inr.close",
+        "india.now.real_gdp_growth"
+      ],
+      "importance": 87,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "f4a38ac0f77d3b1f"
     },
     {
       "headline": "SBI expects RBI to hold rates through FY27 after 50-bps hike; sees rupee at 90-92 - Fortune India",
@@ -38,56 +154,18 @@
         "india.now.cpi_inflation",
         "india.now.fx_reserves_usd_bn"
       ],
-      "importance": 95,
+      "importance": 87,
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
       "id": "a560e4cf7a3731bb"
     },
     {
-      "headline": "7.5% Yield Edge: How RBI's Liquidity And Rate Moves Revived The Rupee Carry Trade - NDTV Profit",
-      "summary": "7.5% Yield Edge: How RBI's Liquidity And Rate Moves Revived The Rupee Carry Trade    NDTV Profit",
-      "published_at": "2026-12-11T12:27:46+00:00",
-      "source": "NDTV Profit",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUZ6cEYwcUpwcEN5T2tYcUdZRHgwU0JLVGdQZHY5ZnJWRktUS0dZUGN3TFc4RnFpQm9fZjRRaGR0NGtCdXBYVXpVcnV6azBGN3Zya3p5YmNxX2Y1eHc0UXBhdkZ5bDhwMTVaQzlnc0FGNEJSQW4wUktzcFh5a3pBOFRDMGY5ZVdjbVVIVWlHdEVQY0YxZVRweExqVGdMamZnWmhXQmU4Z3pFQnJsRE15OG9QTnM1RUFsY1VVYW8zc9IBxwFBVV95cUxQYWtmMmZmbno3aTdHdXg2emhPdzFmVk9CbHphNlBPSmZrcU0ydmZWSWVNemI2cHV1RDZTSnd1SkFCWFdwX1NNaVFlLTRlNnZkdnVaWnMwZVlPRnY3aGdFMmJ5eWJuZ0R6ZHBBODB1ekk2N0hMQXpmNHpGaWhzQjl2YjdhbURHTkt6OHRDOGlwZ0Q3OUtaUFlEc1VnSEJBeGpfT29sRW1aN1Q1TmlENnZHanNkM0JRUGdjX053ZFFLUEh5WFMwM0Nj?oc=5",
-      "category": "monetary_policy",
-      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
-      "linked_series": [
-        "market.usd_inr.close",
-        "india.now.cpi_inflation",
-        "india.now.fx_reserves_usd_bn"
-      ],
-      "importance": 91,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "9c3be59663ba77ae"
-    },
-    {
-      "headline": "RBI likely to hold rates, rupee may strengthen to 90-92: SBI Research - Business Standard",
-      "summary": "RBI likely to hold rates, rupee may strengthen to 90-92: SBI Research    Business Standard",
-      "published_at": "2026-12-12T09:09:19+00:00",
-      "source": "Business Standard",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFZ4WW5RU0Y5UHpqMVpUd2FQVXFQT09LMm1kNWVwcERpVmhXZm50WGZMQ1F3UkpOTDA5NzFKVnZGQnFTdVJ2cWhlVjVqRDNwU2ZuLU1UdWVDbUUzclFpOVljZWNoTFN4VWNONUVlVnR6TExNMEJhS3hzaVhHUGRTRGplZXBISncweGVybVVmRW1ndjk4SzlIcHRlZE5LQ0tORHgySGVZN1BWYVRDZG9yM2ZuX19KNHUzLU9fWXBQVklhZWtZVDk0YU5lQWdneFXSAdQBQVVfeXFMTzY1UnBkektMUll6RV9RaGZqM29paUpQUnJGRjRLYXZmNWtyNFF1Mk9iby1uZmc2Mk1xRnB3MUJuVG9sNU9fVlJXV25jSVI2VjhhTjlNRmR6N2wwc2pCVEI0UmhGUGg0YmVaQ2lxdjNBVkNhQWh3RHJKU1VZS2hBVGx2dkNMWEFCdndsZFI3elZYd3FFaWg0ZUV0clphUW53cVNQcTRGS2c5OUhhcVV6ekVhZDNvMG1IRnlUNWtkUEhNeUJ5MHpybmlYcWtvcnR3cjFIdnU?oc=5",
-      "category": "monetary_policy",
-      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
-      "linked_series": [
-        "market.usd_inr.close",
-        "india.now.cpi_inflation",
-        "india.now.fx_reserves_usd_bn"
-      ],
-      "importance": 90,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "e2a451dfdfa8b9ee"
-    },
-    {
-      "headline": "The India-Canada trade deal: gains on tariffs, agri concessions, and some unknowns - The Indian Express",
-      "summary": "The India-Canada trade deal: gains on tariffs, agri concessions, and some unknowns    The Indian Express",
-      "published_at": "2026-12-13T07:31:47+00:00",
-      "source": "The Indian Express",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT0xJQ3V4TUlWRTAwQXl4M0Z1M2lFWGpzbUJDbGhtcV9nVEJRQmhPU2x6ZFlMMXVuaVZBMm9mbEZBazlGWVZwVHJORzN5dEI1V25sMjdZTFpyZVpPRU5TeW5nVEpvc0NNUVVLcnhxRWI0VDhZSWd2NEE3dE5BS05xYlRGR2RCWXpBd3ZBdGN4bTFIZGhQaGRJUnlTeDNzQm41TnJUc1BsOGJidnlwZkp0OVBxaGFuQ2s1bWdIVk5GVWgtTnd2REHSAcwBQVVfeXFMT2NUR1ExbDlCTGpnYVF3T1IwZkhiOHl0eGhuRXlIdV9IYjNDMlVzNUxpLXVFTUdpRm9SZ2tzcl9kcjZxNlJHNnlyMndvdmQtaTBMYUFyQ0Y4UjFQZ1FBQ2FYWEF5Vk92UEliMVBuMmlNbWdIMXktanhhMExWZUlRM0RQVGIzWWNlZ29ia2dBdGFUckhhS2V4aUZTb3JCQ3pKcUpGdHdDcEpSOG5wSXdlVTM4eGR3V05SQ3diWG1jMWdBLXAxVURHdzJiU0F2?oc=5",
+      "headline": "Rupee rises 30 paise to 92.21 against US dollar in early trade - bfsi.economictimes.indiatimes.com",
+      "summary": "Rupee rises 30 paise to 92.21 against US dollar in early trade    bfsi.economictimes.indiatimes.com",
+      "published_at": "2026-12-14T05:42:03+00:00",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSU9SOGMxRkJrSVNtOHFQWTk5UmFnM2xNV25VVHZ3ZDg3SUFSR0EyLVBnM3R1WGYtNThWdlQtVUNyV1pXTU9IeFVGdzdzSHlsQjgxOElKR0xFOE8tM09mdzRzQWRtaldKRU1zbFYtX3RJTlVpcF9sUnNsV05GcUlCWDBlWFp5ZTQ5aEZJU1hRbnBtM3RQejNRV0NVeWFtdTlzWTdqYnBkbDB0TF92Q05DQzNYazUxaXh0ZkMxM21ZZ0HSAcYBQVVfeXFMTVdwbWFlaGV6czNxN0FKRHFfM1lpU1pHa2J6Tkhydm8xejIxSG42S3hiTEc4VDlIWEQydHp5UUQ3R3RGdVE1WVUyTldOOXByS0h1NTlWYnpIZWlJTkd6eGpmU2JLX2wzclpLSWZ4eTZUTjA4SFlFSzM2eV9Tc0RsVFZYYWNfZFA2Q3N3cUVwSnJzLTJENDFQZjhUbjNsLUlXN0tjRkNRaTJUX0FFTkMzNEtKa0RGNjVoak5CalRDOUVxRk9wYTlB?oc=5",
       "category": "india",
       "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
       "linked_series": [
@@ -99,14 +177,33 @@
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "d285ecb4d8ad87a5"
+      "id": "31a55dd578c3bb91"
     },
     {
-      "headline": "Canada-India Trade Deal: Tariff-Free Pulse Crops, $100B Investment Talks - News and Statistics - IndexBox",
-      "summary": "Canada-India Trade Deal: Tariff-Free Pulse Crops, $100B Investment Talks - News and Statistics    IndexBox",
-      "published_at": "2026-12-13T04:10:27+00:00",
-      "source": "IndexBox",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNERLV1dDQ2tCTEQ4QThxc1RCM2ZDYlpjRVc4REdjUFNqdE9jS1FCX05KZFNRaTBsUWVCY2pJdUhtRjNJRDY4Zm96NTRsOTlqUUhxaUxrUWpVeU5Oa3NUTDRhQ0xMelBvMVByQ0xVZU4tQm5keHZQMGZGRjcxaFAtVzRYNmRBUW93bXl5anBzYkpDUGFwWi1MSjhWN3BUT2pZNFJvNFJ1VjRCbnpteEFDSVJmdFBjLXFpM3liakxydEFTRkdVMnc?oc=5",
+      "headline": "Chinese yuan hits three-week low as US-China yield gap widens, trade tensions weigh - The Economic Times",
+      "summary": "Chinese yuan hits three-week low as US-China yield gap widens, trade tensions weigh    The Economic Times",
+      "published_at": "2026-12-14T07:13:53+00:00",
+      "source": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLXhOWU5DU0xyb21ON1FadEdHMWFsSnVzMXBJTkJaMjhjakxrTWhmVjFsWFRySUR2R1ZiLXZ5UHVfcFYya2JMOGRtRjFndE9GaHhsYnpUUTRJZXJaWHRLMHZEVGE1TzhTaDlkWXhOTGhzQUhXSVk4dElBNG5PMjhVd0dSYXZkY25jaHVqUnVvYmNQRHlTajdYVU0zTmpnbV9kR2RsUUdnbmFyZmNxYm4tQzFia1BaUTJOcllTNm1nSFFmd3N5OEJRTmFXZE1ha0wtclpqZmtod3h1cEJ6QUgwdlNxU3YtbWJOaHJRdV8yS2rSAfYBQVVfeXFMTUdEeFVLS05rLTBJUFBpeTBoSlBtZDMza2tnc0lrcnJUWjNaWno0czJoTnFreG9kenNnd0NHVTZXV0V3bTVoRHVkb0M1Z290SDF1M1F5cGw3LVRsSGtTVHh0ek5mZEJKWkpiMjNNZ0xGam56NzBMRl9yQ1RiWlQ3Z243TnpEcW1fQllEd0kyZnlvMXZmLWZGcGVXQ1R1WGxMNlppVnFWVEhucEtyMFMzQlVMVzkwWDQ2ZV95eVZMcDhKNHJZYk5nUnF2bDAtM0ZnY1FUODdVLVpvWmdsbG1lcHRNM1BzMndfX09oU3VHSlFSelV2NmJB?oc=5",
+      "category": "trade",
+      "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
+      "linked_series": [
+        "india.now.total_exports_usd_bn",
+        "india.now.total_imports_usd_bn",
+        "india.now.current_account_gdp"
+      ],
+      "importance": 85,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "7694b9a156f6075d"
+    },
+    {
+      "headline": "Trump faces another trade challenge? After India-Canada deal, now South Africa looks to China and Europe - Livemint",
+      "summary": "Trump faces another trade challenge? After India-Canada deal, now South Africa looks to China and Europe    Livemint",
+      "published_at": "2026-12-14T06:54:01+00:00",
+      "source": "Livemint",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbkhtNXdJNzhfYnhFb2M5TVVCbnZzenp3ZkxSbXBoZFg5ZlZWWGpCSm5XWkY0T3lLY19NUTB3Z2FtX2NIQ2FqUlpnT2JyTjdZR0lfRC1QZzV2bUZFdVdKZjNoQ1JFemFNMkZUdjRKWjhCVGJIaFJ0UnVCV19DeDhMRkdwN1hvdktHS1NoZUdNeDFfa1VpZ3dwaURULUhiM2NIbFBQM1hKeEZXcm5ra25SRlJUM2k5d3FjVjJCOFBRdGdWNnpOMVF2QWw4U1RsaVlibWx6M3l5TFdpd2lzOXpvY0w3RFhIMGoxZ2Z1ODFjZ1c1UdIB9wFBVV95cUxONFNxQ25qSWdpaDQxWHFQNWdnVXZhT0psam1XdnhpRnFNU1BGYWJpbHRqQXNsbHRFblJMSEJBZ2lPbklxVXlONTJxTk1falBvNDVHekRkaVVfUy1ZdDNnZWVyZVRPV2tCT3BVUnc3MG9qRjBQMER5SnE4eG5FZDRpNXNobkF0MXFha0R4LWhEYjNrRWlfRlNXb3JHLTBXYUlCSGdCQjdkVTBwbHlWSk94M3lQN1d3WFZQVjltQkdjaGNyYWdBSkpYSkJvOHM3WkVBdVZiQjhQT0x4RlJBVzVpQzJhNE5TemZkS1JRRGhSdHhwZldma0ln?oc=5",
       "category": "india",
       "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
       "linked_series": [
@@ -118,33 +215,52 @@
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "1b4a875249721c4b"
+      "id": "e4a0bdf60f884f80"
     },
     {
-      "headline": "India agrees to tariff-free Canadian pulse imports as Modi, Carney seal trade deal - Dailyhunt",
-      "summary": "India agrees to tariff-free Canadian pulse imports as Modi, Carney seal trade deal    Dailyhunt",
-      "published_at": "2026-12-13T02:45:27+00:00",
-      "source": "Dailyhunt",
-      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPc0tBRm10dGU5TE81WXNWY25aYjVseWVKdF9NQUZ5THJGVkdlY2ZnVS1iV2NYeTJ1RUd4Z2VKN19hb2lZbnNJODZrWGZfSG9CU1c2TkRsNl9xXzVkbHNveUt1a0hnY0xkQ1owejllbjZqOXdnVlhsbDhUVWF1MHh1a0Npd0dZRFphNTRLaFBoVGk5dlRaenQxTzVjd2NTWFd1RWxESVBvdnh6R255OVZETWxtc2FwcW9DcVptd3lRMGYtZzJ2bXFWUVJHVGZndng3MURXUmYyaWJLZkF2WGNjcjdXcVp6MGZ1MzZsWFVHYUxvLTVvMnBRaEZEbGFRUQ?oc=5",
-      "category": "india",
-      "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
+      "headline": "RBI vs US Fed: How independent is India's interest rate policy? - Moneycontrol.com",
+      "summary": "RBI vs US Fed: How independent is India's interest rate policy?    Moneycontrol.com",
+      "published_at": "2026-12-14T05:11:47+00:00",
+      "source": "Moneycontrol.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORWdnTmZiV19EVFY4ajZPN3VNWFFURWllOVM0VEp6dU9WdEdsZlVDM19uTVh5QnhTeXpWb1FOMUxDMTI1alFJdExpLW0xTlZLQmEwNk1HdXA2TEIwNjVVRGJ4UGsycE9nUU43TzJiS05udU9lYU9FUFlCaHhnODZQTEkyN3hBV2daaGFiU3A5N3lIQXRhNGFrcWlPTVVPYmhDdU5qbklHdmh5aUJkbV9YMDRNZlhZOGZwenhCclVfcVk4NkZtWXVYQlltZW1vOTlO0gHWAUFVX3lxTFAtUm1vYlZCX1lXc0NqdDBrWG0wclVabWZfRXBiS25jMzRpbDV1TUs0dGo4SXprSVVhTmFSanB3aUFSUEhZWHZfNjNiTFh5OTZwdEJHRGg5TlJVVXpfaTdVOXpoOElFTnczck42b2N5aTZOSDVNUUxxaVZzd2NuNE5Bc004YkRCa2VuMnVkYl9xYlF5WkVqNTJhUHR1cXJYRlVkU1hFQjFiMTBnM3ZRNVE3MVNBRFNabVI3Zlh0MTJNcjJNMDJKZ0ViX0EzQ2RZSlR4emJ6cWc?oc=5",
+      "category": "monetary_policy",
+      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
       "linked_series": [
-        "market.nifty50.close",
         "market.usd_inr.close",
-        "india.now.real_gdp_growth"
+        "india.now.cpi_inflation",
+        "india.now.fx_reserves_usd_bn"
       ],
       "importance": 85,
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "2913735ddbfa8739"
+      "id": "50c2b9e771924eca"
     },
     {
-      "headline": "India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more - The Economic Times",
-      "summary": "India-Canada trade agreement highlights: Tariff cuts, $100 billion investment plan and more    The Economic Times",
-      "published_at": "2026-12-13T01:21:24+00:00",
-      "source": "The Economic Times",
-      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOd1FqRnhPTzN2SjI4ZWk1eVpvZUE5SGxSYTAtRFB3VkRqckhhaW5KSEs2a1FleTgxSW1ZNzJQQlpsdkhUdkJ1RThwdzhYa1ZNQXpxOHFmakVESl9CNTFYNEQyNGFXZV9BOW5NZmlkOVptdDRTbFUzNTZ2ak5EVGlUREpBVHE3bHotN21GaUJobWhQQTNVcDRIQ0w5LTNtbkVjSlJReE9pU2tnS05BRW9hcXpocXhLc0xVMlMyYnU0WkF4bkZ5NUVSSnVhb1YtV3QxNXgzeFRsREhkT2JteGJ3TmM3QmFQS3hXUWExdjdTT0FBa0RHWmZoNlhKX2ZGUdIBgwJBVV95cUxNVVZEV2Fxei04M3lRS08zRWR6TTA2Q0ZLRHFkMHJpX1NrSVJtSFNLcWxnMWZDZ2k4dnlNemVOci1jUmJPbk9QOUs0MWlNYzBKSFBVRktPMTRpOFIySXFrN1c1YjB3ZGVlcW9pNW1Bclo2ZUoxLWd0TWhWdjU0eHJvd1V6bExtQnhKMWRraGZDVHdTN1dRMV9QTnpnZnREQ2dHam9IMUt6UkhjU2FSek5Ld1FteWN4Z25lS3RkOVl5bFpEeWxaaTROYl84YzVrdEJLV09YaW9SMDNDNFV1eDdmcUVmLW5jSU9hem5ZOVpHS2V3MWVOZTlRUlo1VGlSMHJsYXcw?oc=5",
+      "headline": "ECB Set to Raise Rates for Third Time to 2.75% as Inflation Persists - BigGo Finance",
+      "summary": "ECB Set to Raise Rates for Third Time to 2.75% as Inflation Persists    BigGo Finance",
+      "published_at": "2026-12-14T00:36:00+00:00",
+      "source": "BigGo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpckF6dUc1Z3hlUDdsZ3JxRlJjNlFiQjJ4NTlIXzEtc0pmYTh1czJSLW9nZTQtSGFsZTMzc0plRjR3QU1lYjNsRE9Gc2kyTXo5SlhLeVl2OGVNQmtzZ2Z2bHdDMkRfdDExZTJabzEtbkZ6MEdtRmc?oc=5",
+      "category": "monetary_policy",
+      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
+      "linked_series": [
+        "market.usd_inr.close",
+        "india.now.cpi_inflation",
+        "india.now.fx_reserves_usd_bn"
+      ],
+      "importance": 85,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "c90020247e9e22e1"
+    },
+    {
+      "headline": "India Set To Beat China In Growth Race: ADB GDP Forecast Puts Indian Economy Ahead Of China In 2027 - Livemint",
+      "summary": "India Set To Beat China In Growth Race: ADB GDP Forecast Puts Indian Economy Ahead Of China In 2027    Livemint",
+      "published_at": "2026-12-13T20:38:57+00:00",
+      "source": "Livemint",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONnlmQ052OXh6VTNEaGY2a2tqZFY3MFVPb2ZQYk5xbDhwcWlzaG1kSnVtVEpiTE01VExJQkhZelBibXpWc2l5dHNXbU93dlZ0NGNSNVF0N0xiajFpWWtBYTBteEpFXzRFY2k5bkpZYll3bWhEbFY1dHZSQVIyVDNrN1Z2dHJZNDQ0SnRjSXJOZnNwWVBFcThTN2NQMV9QVG51Tnlpejg2M3IzUllSemw2UGNJVGg1WjJuaW4zcHdSRTQxQV83OHg3UzlNTmFwcXdPZ1NLanl0SEN2LVd6cTA3aHdFTF95OGdBTVHSAeoBQVVfeXFMTjZ5ZkNOdjl4elUzRGhmNmtramRWNzBVT29mUGJOcWw4cHFpc2htZEp1bVRKYkxNNVRMSUJIWXpQYm16VnNpeXRzV21Pd3ZWdDRjUjVRdDdMYmoxaVlrQWEwbXhKRV80RWNpOW5KWWJZd21oRGxWNXR2UkFSMlQzazdWdnRyWTQ0NEp0Y0lyTmZzcFlQRXE4UzdjUDFfUFRudU55aXo4NjNyM1JZUnpsNlBjSVRoNVoybmluM3B3UkU0MUFfNzh4N1M5TU5hcHF3T2dTS2p5dEhDdi1XenEwN2h3RUxfeThnQU1R?oc=5",
       "category": "india",
       "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
       "linked_series": [
@@ -156,14 +272,211 @@
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "67b53a593a3b2da7"
+      "id": "78c87822f78cb795"
     },
     {
-      "headline": "India, Canada conclude trade pact talks; Ottawa to scrap tariffs on nearly all imports, eyes $100 billion - The Economic Times",
-      "summary": "India, Canada conclude trade pact talks; Ottawa to scrap tariffs on nearly all imports, eyes $100 billion    The Economic Times",
-      "published_at": "2026-12-13T01:07:44+00:00",
+      "headline": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production - Crude Oil Prices Today | OilPrice.com",
+      "summary": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production    Crude Oil Prices Today | OilPrice.com",
+      "published_at": "2026-12-14T09:15:00+00:00",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOGJnZEtYTnFMQlNFM2toMUFOclh4dGhnamtjXzdqUHhtUzg4cWtONWlWU05ZZmpUMmRlcks3UTdvaGwtOWlzVDIxTkJCSnFEUDZ6ZkF5alhNMExxVWdaNjlTN1JIYjhHaUdCd2QwSElpNjVwTS0zbzdKVF9tWGdwdERiS09PNXpXbzhEbzZUVVRHcTVSeVJQSURXcnd4REQteWhEcFdEOVN3N1dLWnBNTzB1VVRVZ3lpYVpPZtIBwgFBVV95cUxOVnVIQ3p0Z1oxNEVTbWwxQi1EX2xyNjVIcWloZXhZV3VPNTBEcHdyeTVFZkE1d2NuZ1Y2cnJsUUFZX3FoRnJTazgxdTJXMzVtT1NsckVmanozeDQ2X0NabkNPSmFUZHdsUC1oZDZoby1TaFF5YzVKM2pYei1wdmNyTUdHTGhfQXhkRTRNUktseHVaWHNCNUNmd0Z2OWRpY292VDRKRzhkOGVmTHlmRGR5ektXQXNxNE9OcGZKYWRSZGI0dw?oc=5",
+      "category": "energy",
+      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+      "linked_series": [
+        "india.now.cpi_inflation",
+        "india.now.crude_import_dependence",
+        "india.now.current_account_gdp",
+        "market.usd_inr.close"
+      ],
+      "importance": 82,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "587e0fb1cc7e0168"
+    },
+    {
+      "headline": "Türkiye's crude oil and petroleum product imports fall 3.7% in October - Anadolu Ajansı",
+      "summary": "Türkiye's crude oil and petroleum product imports fall 3.7% in October    Anadolu Ajansı",
+      "published_at": "2026-12-14T08:12:02+00:00",
+      "source": "Anadolu Ajansı",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPenlkYUFOaWhkVUw0a3JlYk5UZm4xQXhqNGM5b01WMkVjQTAtRi13bndSR0Q1OWdacFVfYWJDX3B1WXJfWlhlQXVjcS11ZDhpbmg4TlRGcnBSX2c2VXl6dFptQWVIMzI2SVNQaUE0enJxNU4zc1l6TXJGTkhEbkdCMjhZNEljemY0YVdzR2dHWG9yMTNGNk5UUHQ1ZGltUnAta0JBRFJiaGdDNExwb3c?oc=5",
+      "category": "energy",
+      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+      "linked_series": [
+        "india.now.cpi_inflation",
+        "india.now.crude_import_dependence",
+        "india.now.current_account_gdp",
+        "market.usd_inr.close"
+      ],
+      "importance": 82,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "3661e0563dc8bac7"
+    },
+    {
+      "headline": "Bank of England set to raise rates again to tackle Iran war inflation risks - Lexington Herald Leader",
+      "summary": "Bank of England set to raise rates again to tackle Iran war inflation risks    Lexington Herald Leader",
+      "published_at": "2026-12-14T07:03:02+00:00",
+      "source": "Lexington Herald Leader",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RVW1kZVZIWjA5ZUFGSEVKeHlaaTRvalZUUFp4ZVBySWl4ZmtsWGxscDl4S0hYajhLNk5hNi02MlI3SklwdHFrWm1QVDZIV2dPcmFZN3ZYV1gwWjUwN1otRTRhRzgxeXVqRUZhVnhFVTNCOS1nM0pyTnphVlN2dw?oc=5",
+      "category": "monetary_policy",
+      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
+      "linked_series": [
+        "market.usd_inr.close",
+        "india.now.cpi_inflation",
+        "india.now.fx_reserves_usd_bn"
+      ],
+      "importance": 82,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "80cbcdc16db3d418"
+    },
+    {
+      "headline": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns - Ratopati",
+      "summary": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns    Ratopati",
+      "published_at": "2026-12-13T14:02:31+00:00",
+      "source": "Ratopati",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPajdZcEJtbVlDZ1JJZWVLVlJKSERoYmVXSEJXc3ZRcnVZLVdZZm85RXBockRPX21uQjFfT0tuSU5GczBuYUFoSlN5Ni14aUlnMjZ5Qmh0UEt4WlZreXdaMmRZcTZQcUl2cWdZM0o0VngzUkhzekR6QXBLdmFJSGhjRzgtUTh3M3RyUW4zakRoQ3pBWHgyMUZUR0ZlU19sQQ?oc=5",
+      "category": "monetary_policy",
+      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
+      "linked_series": [
+        "market.usd_inr.close",
+        "india.now.cpi_inflation",
+        "india.now.fx_reserves_usd_bn"
+      ],
+      "importance": 82,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "6eb684efdb2b9d32"
+    },
+    {
+      "headline": "AI trade, inflation and central bank decisions: 5 global market themes to watch this week - The Economic Times",
+      "summary": "AI trade, inflation and central bank decisions: 5 global market themes to watch this week    The Economic Times",
+      "published_at": "2026-12-14T09:15:30+00:00",
       "source": "The Economic Times",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOb2ZDUXM4NWtqb0ZKRHJFWkZsTS0takdEWTN3WGxTTGdobGtNbUJNdTZLR3l4MmdOT2pzQ1lQWTloMGRQNmhfMkZUZl9xeGg5dWEtNUtfdkJxQV9RenRsajFmVnczajhNQklVVmVnVzRaYzQ3TDJZc1I3TmUtZGpNUndiRWNPWjFXQU9HeVctYnRGM0xBUmJ1T1lkVjN6eXlKNUpucnhjM0pCR2R4cWczeklBM00zRFg5eHlPNjRpdkN1WUZjR2pNbTVIMTVPQ2N5dy1RZ2R2by1wQWRVb29lanptWmlabHFrUlE3TFd1MnlrWl9kNFl5c3J2OUxvV1hHdmtfQ2daWGtzRmJnR0xmSm84dGh6TUpRNE5MRlZKUTRESXNQaXR6UlBkZ3BNcWdfOEJGTmFuYTnSAb4CQVVfeXFMUG9pWFVRck5MbjRySTJiek1YT01kZ1UwejJOaFJMbnpxeURGSU9YS213TDFTdW9OMF83ZkFPWFlrUm5HcUdfcUxwSTlGRE12Z0VxbGR1Q1BWNDlLMnNoRW9WekxlLTNpNU9Ja0xEa2l6U2U2Wk5YZUJGV05RaEFtNjJtcDZ3Z1I1bFpOWHlNLXJhdjdzTFoyS0VUcjVyclQ1Z3ExTy1GNnlLS3JNSldFenlJU0RBUVlfeVdJTE1GX2lqa3ZVcGlDOU9DMVotZFg2cEd2MnpRcHh1SUF3emJhdUhuYVVkTEdUbUVvckhYci1FZ250ZkJETC1iZVZwX0F4bDVrTkdWc2FzcnRhU01OVlpfVTMtUXloMWhHejRSMl9rdlV6OUU0dEQta2NvdXJKbHZlcE9EcGZrV1RGUUR3?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUTY0Y1pGWlQ2cWk3WWVCX3dkT0VnU2pTMlQwWThfNFZZXzZxTTRyUXVTWlV1bncySjVUOUlWVk9xSTZ1ajlBTnFWbmFBZlI4bjQzSU5zS0hadmdJLVhEc2s5d0pZX3JRREZwdVJQNzAySlZJTHlNX1NzblQzZWM5RVV6aVItMHY0Szd0dmZDdnpzYnFlcl9yNE9MeTBLRmZVNUF3RHZrZloyamFxUUNoYmhDU0VKQUI5aEdjeG1yOUNFSlBGU0Z5cmtKUW1kTTFieGhiTlVuaDU2SUxfaWNFNFRnUm4xS29kYk5rb0w2X09TNEJv?oc=5",
+      "category": "monetary_policy",
+      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
+      "linked_series": [
+        "market.usd_inr.close",
+        "india.now.cpi_inflation",
+        "india.now.fx_reserves_usd_bn"
+      ],
+      "importance": 81,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "f64db54522ba124a"
+    },
+    {
+      "headline": "US Blockade of Iran’s Oil Exports Puts China’s Energy Trade Under Pressure as Middle East Shipping Crisis Deepens - Business Upturn",
+      "summary": "US Blockade of Iran’s Oil Exports Puts China’s Energy Trade Under Pressure as Middle East Shipping Crisis Deepens    Business Upturn",
+      "published_at": "2026-12-13T08:05:25+00:00",
+      "source": "Business Upturn",
+      "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUHh4cjU0aDdwUE1qUlBqWEQ4UmFMSENBb0MtZFdyMXVPQ05kMUlaczFwMER4UERrekhoTmhJT01WbVkzUjhQU282TFZmX0QwYVpOcTVrenRqWWhnOHh5R1J5LWVHTUxqVWY3bzFrdkM4VWJoTUZxZmhiWk1uc3pJNmpFeDhKa3dSamhDOGcwQkpQZkRfTF93SnlCNnNNSE80V0xsSnhxUkdpUU5KT0pTWmZGOG51dGNBUTN0OWRMS1otem0yV1BqZUloS3VsMm5TZ0lCU0J3LVVLb0FFVEdVU29zNmtvTUl5UlZ3Z184dWJhRmxHV2VF?oc=5",
+      "category": "energy",
+      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+      "linked_series": [
+        "india.now.cpi_inflation",
+        "india.now.crude_import_dependence",
+        "india.now.current_account_gdp",
+        "market.usd_inr.close"
+      ],
+      "importance": 81,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "49ad7e0a2915df7f"
+    },
+    {
+      "headline": "Flashback 2026: How The Strait Of Hormuz Crisis Reshaped Global Oil Markets And Hit India - ABP Live English",
+      "summary": "Flashback 2026: How The Strait Of Hormuz Crisis Reshaped Global Oil Markets And Hit India    ABP Live English",
+      "published_at": "2026-12-14T08:44:40+00:00",
+      "source": "ABP Live English",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcWNZRFA2OUY0UU0tOUhvanhlTGtveGx6MWtTLWN1VUJ4enhjR2FmZ2QzZkIyQ1dmeG1lWThZS2RuSW1fNmJ5M3EtVXpGSjNlRHNJVnd0SEVNM1RmODU2dVdzbncxcTFPWnJ0MXJSWHJSMHN1Rm1mWUNLUHlPTjhqX0gybFNKM2Q1YUs4NGRkOFpRNU9lYnNPVmtwd2c0Zlhiel8tZGJCVHNXMDdFY0F6Z1FkS3hnR08wN2thSmxUeUVTd2FXRjljaXdB?oc=5",
+      "category": "energy",
+      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+      "linked_series": [
+        "india.now.cpi_inflation",
+        "india.now.crude_import_dependence",
+        "india.now.current_account_gdp",
+        "market.usd_inr.close"
+      ],
+      "importance": 80,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "c4a4449c55d63e18"
+    },
+    {
+      "headline": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz - Energy Connects",
+      "summary": "Oil Trades Near August Low as Glut Concerns Outweigh Hormuz    Energy Connects",
+      "published_at": "2026-12-14T05:31:15+00:00",
+      "source": "Energy Connects",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjJBTXJQZ0F1ZmJkWVNRX1BTTnNidldzUVliUlUzbUtINWYxd19sdTFTSjkzNDZEcjh5anNvdUhhMm03VmFRQWxEN3ZNQnA3enBpQUdWR3BQVldvZUF5MERMWHFsSGE0elM5OFdtT180S0xiRmxUbXQyUVQ4MzhKZUM3cjRQanRUVGhIVXpVaVd6cnRrZEtkeFVYM2xCanBCTzI0M2ZRN21yX01LeHFkQnBsazI?oc=5",
+      "category": "energy",
+      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+      "linked_series": [
+        "india.now.cpi_inflation",
+        "india.now.crude_import_dependence",
+        "india.now.current_account_gdp",
+        "market.usd_inr.close"
+      ],
+      "importance": 80,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "7ecfc0ac86ceb243"
+    },
+    {
+      "headline": "Oil Markets Deliver Mixed Performance as Brent, WTI Advance While Murban Crude Slides 4.11% - Sada Elbalad English",
+      "summary": "Oil Markets Deliver Mixed Performance as Brent, WTI Advance While Murban Crude Slides 4.11%    Sada Elbalad English",
+      "published_at": "2026-12-14T01:53:46+00:00",
+      "source": "Sada Elbalad English",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOWZtSUNOWk55bnAxU2dLVTN4bE1IMFl2STJuTHN2dWd4ci10MkkwYXhNZWxrSW9MZC1lZ0t3dFNsRVlkaXNfVFVFZmYtN1VsaTF0UHhnTHVqcXBSU0JRWjJRclFZeGNjS1dvYXA1bC1EbGdmZXBpLXMxZ041Uzd1eXAzTVBxMVRQT3QyUC13TEd5OVNMX3ZNdnR2RzhQaFRVQnNTN3dZR0M?oc=5",
+      "category": "energy",
+      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+      "linked_series": [
+        "india.now.cpi_inflation",
+        "india.now.crude_import_dependence",
+        "india.now.current_account_gdp",
+        "market.usd_inr.close"
+      ],
+      "importance": 80,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "20e2063b3a7ba929"
+    },
+    {
+      "headline": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
+      "summary": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank    EnergyNow.com",
+      "published_at": "2026-12-14T01:45:21+00:00",
+      "source": "EnergyNow.com",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
+      "category": "energy",
+      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+      "linked_series": [
+        "india.now.cpi_inflation",
+        "india.now.crude_import_dependence",
+        "india.now.current_account_gdp",
+        "market.usd_inr.close"
+      ],
+      "importance": 80,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "072f45c068ab7647"
+    },
+    {
+      "headline": "Canada and India Finalize Trade Deal to Cut 95 Percent of Tariffs - bsinews.id",
+      "summary": "Canada and India Finalize Trade Deal to Cut 95 Percent of Tariffs    bsinews.id",
+      "published_at": "2026-12-13T13:38:02+00:00",
+      "source": "bsinews.id",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CWnhlR21vRUE3dlFIaXdHQ0lfTXZIMkhNcFk5cW1OdWlUOUtERTJTUDVlcm91REh2bTNha0Y2N2pDTVVxRFdZNXlzYlhFMTlya2hkemtoSk1wa3JFTXNnRXZnZw?oc=5",
       "category": "india",
       "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
       "linked_series": [
@@ -171,11 +484,144 @@
         "market.usd_inr.close",
         "india.now.real_gdp_growth"
       ],
-      "importance": 84,
+      "importance": 80,
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "56a4a9a037789699"
+      "id": "9cd73fc2111e9ff0"
+    },
+    {
+      "headline": "India-Canada trade deal: Gains on tariffs, agri concessions, and some unknowns - The Indian Express",
+      "summary": "India-Canada trade deal: Gains on tariffs, agri concessions, and some unknowns    The Indian Express",
+      "published_at": "2026-12-13T07:31:47+00:00",
+      "source": "The Indian Express",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT0xJQ3V4TUlWRTAwQXl4M0Z1M2lFWGpzbUJDbGhtcV9nVEJRQmhPU2x6ZFlMMXVuaVZBMm9mbEZBazlGWVZwVHJORzN5dEI1V25sMjdZTFpyZVpPRU5TeW5nVEpvc0NNUVVLcnhxRWI0VDhZSWd2NEE3dE5BS05xYlRGR2RCWXpBd3ZBdGN4bTFIZGhQaGRJUnlTeDNzQm41TnJUc1BsOGJidnlwZkp0OVBxaGFuQ2s1bWdIVk5GVWgtTnd2REHSAcwBQVVfeXFMT2NUR1ExbDlCTGpnYVF3T1IwZkhiOHl0eGhuRXlIdV9IYjNDMlVzNUxpLXVFTUdpRm9SZ2tzcl9kcjZxNlJHNnlyMndvdmQtaTBMYUFyQ0Y4UjFQZ1FBQ2FYWEF5Vk92UEliMVBuMmlNbWdIMXktanhhMExWZUlRM0RQVGIzWWNlZ29ia2dBdGFUckhhS2V4aUZTb3JCQ3pKcUpGdHdDcEpSOG5wSXdlVTM4eGR3V05SQ3diWG1jMWdBLXAxVURHdzJiU0F2?oc=5",
+      "category": "india",
+      "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
+      "linked_series": [
+        "market.nifty50.close",
+        "market.usd_inr.close",
+        "india.now.real_gdp_growth"
+      ],
+      "importance": 78,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "10f7ccb431e6890e"
+    },
+    {
+      "headline": "US-China Trade Truce Faces Critical Deadline as G20 Summit Approaches - Global Trade Magazine",
+      "summary": "US-China Trade Truce Faces Critical Deadline as G20 Summit Approaches    Global Trade Magazine",
+      "published_at": "2026-12-14T09:02:13+00:00",
+      "source": "Global Trade Magazine",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORG5TNlZ1enk1Y0laMHdUTl9vRWJWYlBaeGJsbEFRWDdLZENLcjVnbVNJOWNPdDdkUDdHdUp1WGwzZVYwazUwMHdXMm1KbUhMLTJmdW1uUWxBUTk5UjFBbV9fTWVLeHdMcFJxLVJRaUQ3VS1QZHdMMFpGS0xBNEZkM29TdHZzZnd3ZVFkUktvQUtTVW8tYWhhZm5Oam1ZZGJubm9r?oc=5",
+      "category": "trade",
+      "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
+      "linked_series": [
+        "india.now.total_exports_usd_bn",
+        "india.now.total_imports_usd_bn",
+        "india.now.current_account_gdp"
+      ],
+      "importance": 77,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "025f1aad5a86407a"
+    },
+    {
+      "headline": "India's free trade agreements explained: From Canada and UK to EU, Australia and ongoing US talks - The Economic Times",
+      "summary": "India's free trade agreements explained: From Canada and UK to EU, Australia and ongoing US talks    The Economic Times",
+      "published_at": "2026-12-14T09:02:03+00:00",
+      "source": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbldaVGZzX3l0NHFONGtKd1Z0MEdKWTZzdm1iMVVKc3FHOFNINHM3LXJZMEZ6Y2ZPdENpbGVjRHAtX2Z4cFhxaUhIYTVMZVdjTHdRb1VFZmxLNzFyM0VnSl9OVkluaEtSNUEzSk1MNjhtbzVYOHRjMDVSbVhNcmRLdGdjU2tGSExNNkxWa1JmZlI5YmFEM0J4b3pFU0lCU1BocUJ4bTMxeElqSndMRFNXcnBtd1Fsb2xXczBIMGdzMVFRX1JlME9Cd2tueFdfQklfOXJIRmo4dDdBU3B6RUNBZEh5R3hOQkhxc3FYc1FHdm9oTGNoZDVmY0NWQ0tnYnI1UjBGaVlXd0FoejTSAZACQVVfeXFMUFpCbzl0MDBDQnprRjgyakNFYkdjSnJyclNQNldGYWtxZloxVUZzSU5KNEdzLU9OR3E2Z2FvRlgwT0RuWndFd1gtSGVPa0lsSldrMGhZTFgyVE13M1NCUFh5ejM5WFZfY2pRaTNZdklGQm56WWs3Yks1eUlObzN1cjNQRUxVSGVzZWhSUld1RE9SNk95OFAyQXR0MmpNOUpWcDVpb3V3TjNmbGp0cGtYR2EyZ052QkNVS2lmSUJfY1Z3NVRpQTBLbmpGbjg1QjVKemFxTUdKNHY4c1FtaEprenFKVFpIOXBUd1U1a0pxTF9FWjhrRk1QOXJEZDd5aGJnRktHbzB2OGtpbHN6WS1lWkU?oc=5",
+      "category": "india",
+      "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
+      "linked_series": [
+        "market.nifty50.close",
+        "market.usd_inr.close",
+        "india.now.real_gdp_growth"
+      ],
+      "importance": 77,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "8eafafa771cfc3c5"
+    },
+    {
+      "headline": "U.S. Trade Chief Criticizes Korean Chip Expansion in China, Stoking Supply Risks - Businesskorea",
+      "summary": "U.S. Trade Chief Criticizes Korean Chip Expansion in China, Stoking Supply Risks    Businesskorea",
+      "published_at": "2026-12-14T07:11:10+00:00",
+      "source": "Businesskorea",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUy1PdXdxWEN4MXo0RWRsa1k4N0pCQU43QllGekI4MmpVWXlVYkZFbnhkTUxmdDBmLWtQa2JNODdOWlZraElVSmgwaXFHZWF4Y2JTQi02RmRvVk5Ja3pxRnJXZ1JoSUx2amtlTFAxNWNsTHdO?oc=5",
+      "category": "trade",
+      "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
+      "linked_series": [
+        "india.now.total_exports_usd_bn",
+        "india.now.total_imports_usd_bn",
+        "india.now.current_account_gdp"
+      ],
+      "importance": 77,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "5a7d5c8d15bf1ebb"
+    },
+    {
+      "headline": "India’s CPI data awaited as Indian Rupee edges lower against US Dollar - www.tmgm.com",
+      "summary": "India’s CPI data awaited as Indian Rupee edges lower against US Dollar    www.tmgm.com",
+      "published_at": "2026-12-14T05:36:15+00:00",
+      "source": "www.tmgm.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1JucTFGUlZlM0xFTWUtU3RleUppS1B6Q0ZMTTBQZ1IzUmppbkhabEFMa0Zwd3RsV1Q3Qm14WjR3QURqUXRCVFdQSzVfSzFUNFVJYkgxY1JmZUtQSjV4MVFXMDZhZUVvakU1c2xZZEFYVnhZOHpNWEh3Q3dKaldQMElDV3owY0IyWFBNdlhfekpUbnNYa3EzMHVNZ256U0VnbHhlOEJmZXVFUUplSWstTUNrZHlVTG1kYkpKM0JhZ3dSdXhsZ05fRTZJMFlFU2JlVkpj?oc=5",
+      "category": "india",
+      "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
+      "linked_series": [
+        "market.nifty50.close",
+        "market.usd_inr.close",
+        "india.now.real_gdp_growth"
+      ],
+      "importance": 77,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "12316ca9ae8628b5"
+    },
+    {
+      "headline": "At Miami G20, Xi looks to steady US ties while parrying possible EU trade curbs - ThinkChina",
+      "summary": "At Miami G20, Xi looks to steady US ties while parrying possible EU trade curbs    ThinkChina",
+      "published_at": "2026-12-14T05:36:59+00:00",
+      "source": "ThinkChina",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHBGTTFzTTgwWkRmSE55Z2N3cEM2WHdXNVRxb285SEh4cnFDalVtM1p5UHZOT24zdUtpcW9XNEVoUDJIcnRfWHBMa0o4ZlZ5TWFnWE9Ubjd2ME03SnpISUxralk2MWRFSEY3VjVhRTNzYnpyYzdmU0lwWVFldEhsbmdjMGdaMkpGeHI4Y0dHeXlXbU1jUGhkN3hna05sSUJ0Y3pCMUthdk1BQQ?oc=5",
+      "category": "trade",
+      "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
+      "linked_series": [
+        "india.now.total_exports_usd_bn",
+        "india.now.total_imports_usd_bn",
+        "india.now.current_account_gdp"
+      ],
+      "importance": 76,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "dd3f5be0934af202"
+    },
+    {
+      "headline": "25 Years in the WTO: What Has China Brought to Global Trade? - Yahoo Finance",
+      "summary": "25 Years in the WTO: What Has China Brought to Global Trade?    Yahoo Finance",
+      "published_at": "2026-12-14T02:42:00+00:00",
+      "source": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZDlDYjhJeEtpZDMyb1hqV0ZYcmszQlc0RjBQQWsxcmlFTGZFeUE1UFJrcUxtd0xBbElPd1JHRzhQOVVGclJMQ1lqczF4Y3lJaUs5bHp1RTNuTXdTSTR6NS1kT0RNS3BYSGNtMFlRVGU1V2dNVWRTbEVwWEhydWZXTHljVUlBdHhrMm1KRWpHZExWQXJWS3c?oc=5",
+      "category": "trade",
+      "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
+      "linked_series": [
+        "india.now.total_exports_usd_bn",
+        "india.now.total_imports_usd_bn",
+        "india.now.current_account_gdp"
+      ],
+      "importance": 75,
+      "status": "reported",
+      "interpretation_status": "rule-based",
+      "feed_provider": "google",
+      "id": "53727634e304d7d1"
     },
     {
       "headline": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
@@ -190,76 +636,18 @@
         "india.now.total_imports_usd_bn",
         "india.now.current_account_gdp"
       ],
-      "importance": 83,
+      "importance": 75,
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
       "id": "5af4b5b29aae675c"
     },
     {
-      "headline": "RBI To Hold Repo Rate At 6% Through FY27, Rupee May Strengthen To 90-92: SBI Research - Times Now",
-      "summary": "RBI To Hold Repo Rate At 6% Through FY27, Rupee May Strengthen To 90-92: SBI Research    Times Now",
-      "published_at": "2026-12-12T11:06:00+00:00",
-      "source": "Times Now",
-      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNEtMbnFfY2tRZDdvcjlDX1dsRWtTTUFsZF80Y0NCTUZfcFp4UEJEY0pQN1JOY095aDd2Ynk0NzlENkZHY3RENS1PT0daeVppekFqSHYyS3NHTU1FUk5uVFpzTUt6b3N3UnBWRFV6Z1hSVEVpOC0yTW9IekppaGpjdy16MkNXM2FyN3pSaEVIcXQ4WUp0VmYzQmhQU05nc2o3M2JuVFBKY2JZYTZNNjJ5dGkxOTh2c194by15d2JtbndVZ2JNUDE5X05VblZtc0pybUQ3dnhTZDdZMUdLSk52ZzB4aGE1ZDVwbnfSAe8BQVVfeXFMTlpQR0FXNlBRRmt3R21IS1FwMFlhRENuOHpEMVctNGhtbExSajFhYm9NQXdEdi1rWTQ5Y0NCajVEbG5RNF9iV3Y2alNnMS02TS1DQXA3UnAxY0gyT2swTURyVl8xd2NpZm1UZFZURmdvaFV4MjY0VjctN2x6QXNhQlFKbHRnYjRsVzdBMDJKRzdsRGN5aVZQWGk2Z2Q2ZFFSbFZoZU1GckZiSGduM2ZxRE1Wd3RlbUk4NDdzRGVOZ0hKdzF6V1k5TXlTZ19DRWdNcGZ2R002NlMzay1NV0F0UE11LWRNbDVNdDVJTG90eGs?oc=5",
-      "category": "monetary_policy",
-      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
-      "linked_series": [
-        "market.usd_inr.close",
-        "india.now.cpi_inflation",
-        "india.now.fx_reserves_usd_bn"
-      ],
-      "importance": 81,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "0aee86eb4c8381d3"
-    },
-    {
-      "headline": "FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end repriev - The Economic Times",
-      "summary": "FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end repriev    The Economic Times",
-      "published_at": "2026-12-13T05:29:34+00:00",
-      "source": "The Economic Times",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbW1xbjVOeWFtem0tVEFFOWlJbHVlYXA3cndORVBibU4zUUVqTEQ0OWFoaFNOYkpSa29UQkc4bzlVTEVLc1VQS1JkdTRlRkFTeGtBQmlocm83amlUbG5EOGVCREIwU05YYzlERmFFU05QVE5sUENlT1lKS0hjbGV3SkZvY0VBWG5KeDNfVE44YlRtOVZlamJpdHlOdnlZRlN1RS00YnFEa0tidGUzdlBnMzhfZzkyVzcyRUNMTTlfVVVabWRpSHZzT2ZnSDJDbDFyMmFyNjRTYi1NdDRNNVg3RjFRUk4zcHlnckRGSDlUSEVGUXFramZDOHhwN0N6UlRFS1pXS05kMXRsenPSAZACQVVfeXFMTUM2RnpFQ2FSOWFEaFJxRE5ONUF0SXVXcUIwNDZOVHhpYkhmYjNYc3RWQWtyRjBfM1hISEZMdk81TVcwMzV2bk1sbUdRMjZjaV9WMXlCQl9YbXB4aXhkSmg5SUpVOUtwUVRIVVZYX0loYUk4X29VUVlhVG42cHgzb1JUNmo5S0VHVy1TNUdJdjFQYnNSc2MyYmRaSlRCdHh3S2MtUE9JZk45OHduWEg2ZzM5Mzk3STU2T2V6Si1FdXk0dURPS2tySDN4WkZsY1VqeDJHNV9Pd0E1ZmNIa0Z5RTZ1eGJjZUtvem4yQkpucWRnM0ZBdFdMbzVmS0lOblJRUFdYZVFoRVdaWjVkcG14Wm8?oc=5",
-      "category": "energy",
-      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
-      "linked_series": [
-        "india.now.cpi_inflation",
-        "india.now.crude_import_dependence",
-        "india.now.current_account_gdp",
-        "market.usd_inr.close"
-      ],
-      "importance": 79,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "5f191bb5bd757413"
-    },
-    {
-      "headline": "Rupee Set For A Stronger Comeback To ₹90-92, SBI Predicts RBI Rate Pause Through FY27 - Free Press Journal",
-      "summary": "Rupee Set For A Stronger Comeback To ₹90-92, SBI Predicts RBI Rate Pause Through FY27    Free Press Journal",
-      "published_at": "2026-12-12T04:07:19+00:00",
-      "source": "Free Press Journal",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcndtSHJ1ZlVmOVJ5eVlxMGtROFlyUTJqZzl6Ulc3aGF3MEJlamYyY2R2Y1VVbjdkRXVxR2tmVWFlc1lUaUVabFRjYmo5X21JTzU0ckt5QzRfSE1DZml5aFIwMzVzeEJVZm01blJoX3h2ZUlTdGNCbGNZbVZmZVF2aVY1ZVJNbGt5X2dRTEViSUN4MkZxTHZFSXFrc1NhZ3dMeGxvai13elI2Y1VzZXZxTnZ4ME9waTBGS3NrS3FsSTB2UdIBxwFBVV95cUxPUXU1c2lPX2YzcVFia0pxTEJuQVljVllVT0ZWMlJkWEQyLWlsVEdSa0dPb0pkWXF4akdPemd4V2lPWmlFMTZMQ3VXRWw3OUtJZF8wUGFFZ2V5LWxhQUtkQ29yUzVKQTI0RDdKaHRGTE50UVQ4ZmZkUlc1TGxrV0FjZV9UcllRN0pYeXFiM1E3QmhKaGJ0LTBMLXpYUUlkT2lpOEJPVnJwUVFLQ2Y1dVdGV0ZueDVVZkxxN2xUdjJSUG94bmF4aXNN?oc=5",
-      "category": "monetary_policy",
-      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
-      "linked_series": [
-        "market.usd_inr.close",
-        "india.now.cpi_inflation",
-        "india.now.fx_reserves_usd_bn"
-      ],
-      "importance": 79,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "5110b63d25cf009c"
-    },
-    {
-      "headline": "Anwar Rejects U.S. Pressure to Restrict Chip Exports to China, Says Beijing's Approach to Negotiation Is Fairer - BigGo Finance",
-      "summary": "Anwar Rejects U.S. Pressure to Restrict Chip Exports to China, Says Beijing's Approach to Negotiation Is Fairer    BigGo Finance",
-      "published_at": "2026-12-13T07:05:00+00:00",
-      "source": "BigGo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zN0xOR3ZzTlZZYUVpQm9yNGw0eDVfNi1GeTN4UDUxSkdzamg3bmp2Z3VmNG96S2hiNlFOVzM1YWdaX1NHeWgyck90cUF2RHpITVlPM0VsbFh3ZUdSSzgyZU9JY29TRVdxTmo3MjEyNUxTZDdJZEE?oc=5",
+      "headline": "U.S. Trade Chief Says Biden Let Korean Firms Build Chip Capacity in China - Seoul Economic Daily",
+      "summary": "U.S. Trade Chief Says Biden Let Korean Firms Build Chip Capacity in China    Seoul Economic Daily",
+      "published_at": "2026-12-13T22:32:12+00:00",
+      "source": "Seoul Economic Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYktlZURqYUJQR2tSOWY2SzZCQU1aamw2ZTFKS1hCMGs3VXFMQTJIdExvRWFVSDc2RXlIeUxPdVlRYlFnUXhVT3ZpOUhTd19YTENibVJqWU9DT3hSczFhQi0teUFkVVRQTHgtcmJ0VW84OXRTX3BIal9EUkxWR2J2czBMbUt4dG5fdkl1dGlOblppWnN2SnIxeA?oc=5",
       "category": "trade",
       "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
       "linked_series": [
@@ -267,208 +655,18 @@
         "india.now.total_imports_usd_bn",
         "india.now.current_account_gdp"
       ],
-      "importance": 78,
+      "importance": 74,
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "94c22fb06aa8179d"
+      "id": "986efcfc4d2a26f6"
     },
     {
-      "headline": "India, Israel Move Closer To Free Trade Agreement With Conclusion Of Third Round Of Negotiations In Jerusalem - Swarajya",
-      "summary": "India, Israel Move Closer To Free Trade Agreement With Conclusion Of Third Round Of Negotiations In Jerusalem    Swarajya",
-      "published_at": "2026-12-12T03:00:50+00:00",
-      "source": "Swarajya",
-      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORXJWQTdaNTd1eTZLbFkyeVoyeE9IelZKdDZ4cDI5aFRfOGZYbjc1SG9XV05IVV9vRlkyNVdkbHVSaXFkbFVOS1FMbzhzWTVWSXJGUm05VldXWlppNXBUb1Fmd0dsQVJZTFNBSk4xME50Vy1qX0ZSb1NuX1VpNk9KVmVqR2d6OXZYa094c3VJd00wMEhlU2tqRlpkdFZJZGtKUzFwRld2cVRheDF6TUt3UFVMXzNHalI2QTFMWEtXQnBleUVfalEzTU5fV3ZlMzZGWlY4QXlLUdIB5wFBVV95cUxNdmNVWHhoNkNwcDRBYWI0VUFFcFBjUU5XVkdDODBCSXo2Y1ZvcnBlYnlGUktQdjRFdmhpalpDQmFqWU5xejA2TllOOUhkVWhEelprcjE1c0NvYlJEdGZ4dkRhSVVkTXN6d2d0NV8zR1NRQ1JtYXBxdGQ5MHBqcUpCU1BJbHFfLWx1UHN3QnB3X0ZINlB3Y09wZWJQYTJ1YjlKeVpFZllHX2xjWnhzcEJQcm1kd1pWOUM0UFkxT0FqZXltWWpxYXRTei1GNlBYMnlsOGlqUTAwVjV1TEljUDZfYXc2OUZaQVk?oc=5",
-      "category": "india",
-      "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
-      "linked_series": [
-        "market.nifty50.close",
-        "market.usd_inr.close",
-        "india.now.real_gdp_growth"
-      ],
-      "importance": 78,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "772907875953f57d"
-    },
-    {
-      "headline": "India-Canada CEPA: Trade deal offers zero-duty access for over 90% of Indian agricultural exports - Business Upturn",
-      "summary": "India-Canada CEPA: Trade deal offers zero-duty access for over 90% of Indian agricultural exports    Business Upturn",
-      "published_at": "2026-12-13T08:05:25+00:00",
-      "source": "Business Upturn",
-      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVUtWdlhIaWh0R1RQUFZKQUJJYWFRbVprM3AzaE9FSTVkOWpwbFYtckVNazFKV1BOMl9LdVJHZFVlUGZUWXhIb2ZyMnNwZE9IODhPRVhUZ3VwSFotZTA0bmxWTlpxVkl0VFYtRWhwdVdzeTJZVFlRRGRhOUpueVRXcnMweWFSY0ZiSm9YdXAtVVBhdTlCWnAzQWdQSEVYMkphc2hXY0V5bDNKeUF2cjVfMWg0VWstMmFoRDJRbktOb21ySXBrclk1QVBR?oc=5",
-      "category": "india",
-      "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
-      "linked_series": [
-        "market.nifty50.close",
-        "market.usd_inr.close",
-        "india.now.real_gdp_growth"
-      ],
-      "importance": 77,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "3506c9e263497ab2"
-    },
-    {
-      "headline": "China sees exports jump and imports surge in November as trade surplus nears record - The Star",
-      "summary": "China sees exports jump and imports surge in November as trade surplus nears record    The Star",
-      "published_at": "2026-12-13T06:43:00+00:00",
-      "source": "The Star",
-      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa2VsWURneDlLcXo0QjV3UUtnUzZuQ3BELXpqZVI2ejBVTG8yZnV3eWhIRnhfV0RCaS0yWVVSd1NYZUFySV9iTlhnQTZDRHpyNkstMUN4Z3g0LXdxWGhhX3lPOW82eVhFeTMtVlNRZUE2VTRnZ3dKRlVQWGdhc3hqaHVlb05FdVRkNXZFcXl6Y1E4RW5SN3FpZlp1Y3VOV3ZoUE1zMmJpYTcxSTI1djZOcmxyWW04T2dxS3lwSkh1NjFjMXh1VEFodWR6aVl3SEF0MmpZSnRuWGMtMHJUSUVr?oc=5",
-      "category": "trade",
-      "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
-      "linked_series": [
-        "india.now.total_exports_usd_bn",
-        "india.now.total_imports_usd_bn",
-        "india.now.current_account_gdp"
-      ],
-      "importance": 77,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "994241e17fc04df9"
-    },
-    {
-      "headline": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI - The Economic Times",
-      "summary": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI    The Economic Times",
-      "published_at": "2026-12-13T06:01:00+00:00",
-      "source": "The Economic Times",
-      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc19idk9Hd0NqYzFQeC1BUGZ2dzF6R0JNeXNGa2E1R25VWFJObk8wWEVpWGJaTmUyR3dnLXlBZzFGa3B3V2REMElYUFlldm5rV1BRWFNXQnhsbVoyQmhaN2c3ZmJBUDA0bW9GNzRIU2pneFNlWHFKVHVBd3F1dldQX0pab2ZIVW53VmRKNDJMSUZwRE9leW9QUnB5V1RXUXhKNzVNYWJEdHhKTC1OdmtrNnpWSTktYWJ3WlBlczdBc1hiMGVyVDBNdnJIQTB2OGNIMVRyRktRWnAtcnRHcmhPRTlINW5uVW1WaGlJ0gHrAUFVX3lxTE9zX2J2T0d3Q2pjMVB4LUFQZnZ3MXpHQk15c0ZrYTVHblVYUk5uTzBYRWlYYlpOZTJHd2cteUFnMUZrcHdXZEQwSVhQWWV2bmtXUFFYU1dCeGxtWjJCaFo3ZzdmYkFQMDRtb0Y3NEhTamd4U2VYcUpUdUF3cXV2V1BfSlpvZkhVbndWZEo0MkxJRnBET2V5b1BScHlXVFdReEo3NU1hYkR0eEpMLU52a2s2elZJOS1hYndaUGVzN0FzWGIwZXJUME12ckhBMHY4Y0gxVHJGS1FacC1ydEdyaE9FOUg1bm5VbVZoaUk?oc=5",
-      "category": "india",
-      "why_it_matters": "This can affect Indian growth, inflation, the rupee, domestic financial conditions and listed companies.",
-      "linked_series": [
-        "market.nifty50.close",
-        "market.usd_inr.close",
-        "india.now.real_gdp_growth"
-      ],
-      "importance": 76,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "5b3a98b283735dff"
-    },
-    {
-      "headline": "Trump and Xi to Meet as US-China Trade Tensions Persist - Sri Lanka Guardian",
-      "summary": "Trump and Xi to Meet as US-China Trade Tensions Persist    Sri Lanka Guardian",
-      "published_at": "2026-12-13T03:52:17+00:00",
-      "source": "Sri Lanka Guardian",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWc0Z3d6SVlXYjZBNlNReGxOZWVLU2ZwUDBYNUtvaWxIYzRnYXp1Skd6bWVRZkJLVnRJZnFTRGZMRjkybFEwaGE1WGNlY3c4eHE3Q1pZbEZsZS1nOTJaTGs5TUd2c3R0dWYtN0E4RkpmR3IwNXItdXBqSFJrbW9SUTV2MW9SZw?oc=5",
-      "category": "trade",
-      "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
-      "linked_series": [
-        "india.now.total_exports_usd_bn",
-        "india.now.total_imports_usd_bn",
-        "india.now.current_account_gdp"
-      ],
-      "importance": 76,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "c8e722d91ce29c3c"
-    },
-    {
-      "headline": "RBI steps to boost rupee, economy disappoints markets: 10 developments - NDTV Profit",
-      "summary": "RBI steps to boost rupee, economy disappoints markets: 10 developments    NDTV Profit",
-      "published_at": "2026-12-11T19:47:29+00:00",
-      "source": "NDTV Profit",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmVRQUlHdDVITDB3RFRVTVIydFBvaV9IOUN3eW5ELUw5S2tydGJzcmFLTHNWdWhQUHROTGtvaGI3cTZ6VEJ6bGlZMXFZYUhOMmVnRndjc3hQQVlDWk5FRVZaU3ZkRUlFZFExYnE1LXFzMm9PSlBFcUZFMVlDT29iUlZmNDE5d1hCOVFZdDdfclBObFQ2YlZUSU1SLUtLdGZWSGoyYTRKREZVbnVUTTRHdVVPMUxuUEtwc0Y4TA?oc=5",
-      "category": "monetary_policy",
-      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
-      "linked_series": [
-        "market.usd_inr.close",
-        "india.now.cpi_inflation",
-        "india.now.fx_reserves_usd_bn"
-      ],
-      "importance": 76,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "a349ce86bfa2c7d3"
-    },
-    {
-      "headline": "ECB set to close tumultuous year with third rate hike - Gulf News",
-      "summary": "ECB set to close tumultuous year with third rate hike    Gulf News",
-      "published_at": "2026-12-13T04:46:51+00:00",
-      "source": "Gulf News",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdTY3MUlsbmk1eDQ5S1pqSXhMMWJWbl83YnVKODljbzZFUUpaVmRuMlJvZlcwcFk3UXlVUmp6ODIxZnRsQ0FxZldiLV9ZY2VwSVBDeHRicGNmMXZNZHlkRG9yQVk4cUJLb3dURHBsZFZqUC1mM3NnQzFoNDVTMzRZOXlwQ3pvdVlzblRCNFNxMng3ei1LQTlhRzNWR1ZrSHA3YzVSQmln0gG4AUFVX3lxTE0xOURkdV9OcktqbW9wQVZBTnNBUGNoanJGMDU0cnNIVkc0OW52WGVucFB3dkdLWW56YzZVNThPZlhWRllxSExoY3FYMmdqN1BVSHZzbW1YSHhsM21YLWR4REwtdEx1Ymp5aTlnYmh6TzZ4X3RfdlBqWnBTb2Zub29uOUlzVXRWUVFhVkZJRy0yOEFXemctQ0k3TVVqRmdodVNVazZxR0xPbHM0eUczdWxHTG9lTENOczY?oc=5",
-      "category": "monetary_policy",
-      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
-      "linked_series": [
-        "market.usd_inr.close",
-        "india.now.cpi_inflation",
-        "india.now.fx_reserves_usd_bn"
-      ],
-      "importance": 75,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "fc7b2cad7957d9c7"
-    },
-    {
-      "headline": "BUSINESS HEADLINES (Sunday, December 13, 2026) Subscribe to the paper: https://philstarsubscribe.com/ DOF, JICA sign P40 billion loan deals http://tiny.cc/il1f101 BSP orders banks to adopt global bond pricing rules http://tiny.cc/jl1f101 Philippine firms deepen ASEAN trade ties http://tiny.cc/kl1f101 PEZA plans to spend P3 billion to develop 5 ecozones http://tiny.cc/ml1f101 BSP, economists highlight AI in Baguio dialogue http://tiny.cc/nl1f101 Can AI make borrowing cheaper for Filipinos? http://tiny.cc/ol1f101 Sun Life dominates life insurance market http://tiny.cc/pl1f101 Pinoys’ love for Japanese culture, sweets fuels Tokyo Milk Cheese Factory’s Philippine success http://tiny.cc/ql1f101 ‘Capital market not doing enough for economy’ http://tiny.cc/rl1f101 ACEN allots additional P7 billion for Zambales solar venture http://tiny.cc/sl1f101 Pre-need industry nets P3.16 billion in 9 months http://tiny.cc/tl1f101 Del Monte reports strong H1 profit http://tiny.cc/ul1f101 - Facebook",
-      "summary": "BUSINESS HEADLINES (Sunday, December 13, 2026) Subscribe to the paper: https://philstarsubscribe.com/ DOF, JICA sign P40 billion loan deals http://tiny.cc/il1f101 BSP orders banks to adopt global bond pricing rules http://tiny.cc/jl1f101 Philippine firms deepen ASEAN trade ties http://tiny.cc/kl1f101 PEZA plans to spend P3 billion to develop 5 ecozones http:",
-      "published_at": "2026-12-13T00:55:29+00:00",
+      "headline": "DW News. . What if cars on European roads could be controlled remotely from China or the US? Brussels has unveiled new proposals to reduce Europe's dependence on foreign products and give it more trade leverage. #dwbusiness - Facebook",
+      "summary": "DW News. . What if cars on European roads could be controlled remotely from China or the US? Brussels has unveiled new proposals to reduce Europe's dependence on foreign products and give it more trade leverage. #dwbusiness    Facebook",
+      "published_at": "2026-12-13T21:15:56+00:00",
       "source": "Facebook",
-      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRkNtekRYUUxtOG5rS1pvT0l1aXBUWnZXSnN5MWNmakQ3c0xGU2E5RkxJbUNNNjRJYjZTbmpfQ2RiUU9IR19LeW9GVlhpcDB3dWdXM204dXdkVGZDbFBqajVGdUtPZmRBSVh4VXdZQTVROGdia0M2OHRsMDJwalpuNjBQQnBmTW9LalFmbjJCbl9oeEtQcFVpcjNOczgwb0tVLVBPU2p6eTNQMnBfOUtreHpUbHNjbTlLVEVDclBKMENXQnI1SEVOeTJ5OU94WnVEQmJyRnRQV0l1ZWg5?oc=5",
-      "category": "trade",
-      "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
-      "linked_series": [
-        "india.now.total_exports_usd_bn",
-        "india.now.total_imports_usd_bn",
-        "india.now.current_account_gdp"
-      ],
-      "importance": 75,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "a3a5d7a1210c5b0a"
-    },
-    {
-      "headline": "Software Loans Provide Edge for Bold Debt Traders - Bloomberg.com",
-      "summary": "Software Loans Provide Edge for Bold Debt Traders    Bloomberg.com",
-      "published_at": "2026-12-12T20:00:00+00:00",
-      "source": "Bloomberg.com",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd2NEVmpVVmtGS0tQSF9GbGRmdEg1cld1QmlOWGktMy1yZmxNX21LWTZiSHVULWZXZmN2UndtNVVVOTNOaWZZNlFRdGp0M1NzUjVmWXplSTFpTTEyN2VqMHZpSXJmZDl2TklFY3FaTXRLcWZEN1ROV21iMEZhVHFIdDlIUVlFTFhBNlRBVW9NOGU3ZWlrdnA5RFA3S1hKM3pPemJ5VVc3STJFN3lmMzZDLUt4RS0?oc=5",
-      "category": "trade",
-      "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
-      "linked_series": [
-        "india.now.total_exports_usd_bn",
-        "india.now.total_imports_usd_bn",
-        "india.now.current_account_gdp"
-      ],
-      "importance": 75,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "d89ab4a8a7419a17"
-    },
-    {
-      "headline": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 - Bloomberg.com",
-      "summary": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026    Bloomberg.com",
-      "published_at": "2026-12-12T21:00:00+00:00",
-      "source": "Bloomberg.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
-      "category": "monetary_policy",
-      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
-      "linked_series": [
-        "market.usd_inr.close",
-        "india.now.cpi_inflation",
-        "india.now.fx_reserves_usd_bn"
-      ],
-      "importance": 73,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "d0716dc47aac9cfa"
-    },
-    {
-      "headline": "25 Years After WTO Entry, China's Trade Volume Rises to World's Largest, Overall Tariff Level Falls to 7.3% - BigGo Finance",
-      "summary": "25 Years After WTO Entry, China's Trade Volume Rises to World's Largest, Overall Tariff Level Falls to 7.3%    BigGo Finance",
-      "published_at": "2026-12-11T14:55:00+00:00",
-      "source": "BigGo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JaUN6YjFJZ05BeVlTRnBnNUltSFhVRVBfUHI1NkpVYlphdThNWUVVREo5S2s4bjNIWmNaeXRIWlRHNEN4LW55clFjUHloSzBUekU5bDFmMklmZ0VmNzhib0RHWmFUdlVrRnFBS0E4VWFUQzFVQ2c?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLXAwRnd2eS1pbVRCUFVfNEpHYXRBemFqNVRaUzJYZ0FMWWVSNVFtdUxlOVhWaG9zOTFrV2FlWjVfM19SNXNTTVRTOHFsLVY0NVh1ckk5MVgxZ2NlY3BDSFppSHdESlhhVGFiSlJ5Wnc0ZXpaM2gydnNPZTdhU1lFTTBVMC13M3VfQXg0N1pxMTFiTVhLdTJiWDBZVmp6Um9iTDdNMjh3MXdMT2toVk9abzIwRGNmVWZuUlhiV1pWcExRSmtBYmJfcjFjbVk0NndReDZXNzdWSkgxZzlpX3dSUEw1WQ?oc=5",
       "category": "trade",
       "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
       "linked_series": [
@@ -480,33 +678,14 @@
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "2ed4b1e516c0b939"
+      "id": "da3060a24e5e1729"
     },
     {
-      "headline": "Could a stock market fall help the Fed beat inflation? Wall Street divided - The Financial Express",
-      "summary": "Could a stock market fall help the Fed beat inflation? Wall Street divided    The Financial Express",
-      "published_at": "2026-12-13T07:55:09+00:00",
-      "source": "The Financial Express",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSjNJQ2E4TlgwckhlMERjUTNQdGVqMVd2d1pjTjJObWVvQ1p5Sk0zWjNUcHZVbm1zMHRJQUJzcDN4eklqaDdOSTdPbjViVFFCQWtOSWxrczlyYUtvVGN1OWJFUzd6d2w1NTdabjFQWHJhUUNsT0d6di0tTUhVb01tRlFxRC1uMW5zWmt6VDdWaHlmYTJzSWFHdTZsY29mUWRLaVU2MWtzb0RidE1KRE0tWVluTjR6YlhCMzgyWmh5WkducWR6em02aDJMbkZVWk5uOWc00gHaAUFVX3lxTE1XdjZWZWtrZFFmRzZwaHoxNlRUb1MxNU1ZRXlSVGZseTNPTDQzTWk1QXY1MEQ2VHZ5aVRkd3l3R3dYOV9xMjJxaXZsYjFiQU5meGYySkNJeGJDa0tZaUtuYUpOQzJkLWpMdUxtWUdMaVFKNFJKY0JLVk5hNG0yOTRMV3Q2T2pRY1F2QUkxdE4wX1hDdlN3R1UtbXJzaVVlb0lYSy1iUnctd05FY3pvS3VUbGVYYkpEMERObUtUUUZCbFMyZnZIUUhueU9KU2tHc3BzQ1ctSWRUTXR3?oc=5",
-      "category": "monetary_policy",
-      "why_it_matters": "Policy-rate expectations move bond yields, currencies, credit conditions and equity valuations.",
-      "linked_series": [
-        "market.usd_inr.close",
-        "india.now.cpi_inflation",
-        "india.now.fx_reserves_usd_bn"
-      ],
-      "importance": 72,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "000f9557f89e9678"
-    },
-    {
-      "headline": "China Expands Trade Restrictions and Export Controls Against US, Brookings Report Finds - Wisevoter",
-      "summary": "China Expands Trade Restrictions and Export Controls Against US, Brookings Report Finds    Wisevoter",
-      "published_at": "2026-12-12T15:31:00+00:00",
-      "source": "Wisevoter",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVVFVFZzWl8xTW95UWRDcGFfN3lqYlhrQWs2SkVELUV3UnUzTnpUSzRQZkw2ZDk4aTk4SzdaX3E3VkR2NU9PanpBNmE1NzNmeWNJR0RSeXg5bkdqZE1DVWFuYnI5VnBYeTlkZEZ6R0l3Y2c3c1N4ekNRTkoyd09LTEtSWUFvNmtHWDAtUWFmZw?oc=5",
+      "headline": "U.S. trade chief faults Biden for allowing Korean chip expansion in China - Chosunbiz",
+      "summary": "U.S. trade chief faults Biden for allowing Korean chip expansion in China    Chosunbiz",
+      "published_at": "2026-12-13T18:19:00+00:00",
+      "source": "Chosunbiz",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONmdCQW40NDZFUUNPbXNTR2NnNGVYd1g0Vy1rRzd3RDdYbEM3c0x5Sll1cGw0WUJkZ1RWQV93WW5OaGRvdkZWamRZcXN1Ukd4UzlzRFdiSTNNU1ZoOUx5OXZzd0FSQlZ5RGx5RldjZ2xXS1VqcTNTMTcwLUd0cEdDS0dRTVlJU0VzaXZhUVVKNlFncXkxa3Q4Q3RmWW_SAZwBQVVfeXFMTjZnQkFuNDQ2RVFDT21zU0djZzRlWHdYNFcta0c3d0Q3WGxDN3NMeUpZdXBsNFlCZGdUVkFfd1luTmhkb3ZGVmpkWXFzdVJHeFM5c0RXYkkzTVNWaDlMeTl2c3dBUkJWeURseUZXY2dsV0tVanEzUzE3MC1HdHBHQ0tHUU1ZSVNFc2l2YVFVSjZRZ3F5MWt0OEN0Zllv?oc=5",
       "category": "trade",
       "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
       "linked_series": [
@@ -518,265 +697,86 @@
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "98695372475505d2"
+      "id": "54fc120406ec98ea"
     },
     {
-      "headline": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank - EnergyNow.com",
-      "summary": "RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank    EnergyNow.com",
-      "published_at": "2026-12-11T23:37:27+00:00",
-      "source": "EnergyNow.com",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5",
-      "category": "energy",
-      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+      "headline": "China stock exchanges issue new bond financing guidelines for property developers - The Economic Times",
+      "summary": "China stock exchanges issue new bond financing guidelines for property developers    The Economic Times",
+      "published_at": "2026-12-14T08:34:12+00:00",
+      "source": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNX01Zanl0UC0zcW0tMmtjZ1ZGWVZxODNpaGM4VFg5cW4wSWpOUjF5LUhqT09HUUtQRzlERWJ1WktYSlIwYkYtUnk5OXVtNmtuRUdsQmowMGp4UlFlYnNGdExhaEJMYUhQZmw4NWR6ZmFzeVNRLWd3ajdsVVJzSHhpMmxTUngtbGhsS2wtancyajhqLURmYzlRR0FRU1ZTeTBXX0I2RjBZdWlFMnNjY1owNVNiWUZKekdTNlIzSWFnYWtRWi0xTkItRmpuOGQ5cllKRXJ3MC1mZ0N1OUVqdzZhM1RyS1V6T0lTNU1nNEJxUdIB9AFBVV95cUxQUjJMeGpjdmZoS0RKLUJyTXRCNkpTMEMxQVg4b3VwSzlTY3RLMmZEYXFlcmZZY0NBMW1YbFpMVl9RdTBBSzYtR3g0R0Rtbjd2MVljVFRDbXIwTGl6cjNRZXdOSVByWkVXZnFVZjYwZE9JeW1KNWlpS3BTZnBDSjZSWGFHVUFnX3JpRldZR1RuNEJ2Nkpsd1BoOW96aXMwaWo5Tk94MUxQRlFEV1BVZEhTMVY1Yld5MllOWDNwdXZWdmRmbEpCd0tyWWRRbnY0UlFjRnNvV1ZqMG9pUk5xb3Naam5HS3pmQmxPNnBxM25fMlBSVVNo?oc=5",
+      "category": "china",
+      "why_it_matters": "China is a major source of global demand, manufacturing supply and commodity consumption.",
       "linked_series": [
-        "india.now.cpi_inflation",
-        "india.now.crude_import_dependence",
-        "india.now.current_account_gdp",
-        "market.usd_inr.close"
-      ],
-      "importance": 72,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "072f45c068ab7647"
-    },
-    {
-      "headline": "Plunging Energy Prices Tame Inflation - Seeking Alpha",
-      "summary": "Plunging Energy Prices Tame Inflation    Seeking Alpha",
-      "published_at": "2026-12-13T04:10:00+00:00",
-      "source": "Seeking Alpha",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTjNidkVQcExRTVBJSHJBcEdTMlZ4Tk1nN0UxSlhva2JmWXNZT2tOVFdkcExXSHJIenFsdnM4QUpvSWJtNDNFeDZhWnFEV1djTERMR3dRNzlOMXBlSVZ4U0tYUnJ4U2hzMGJLNEpaNEtJOG5MYnVQWG9mTjZDc0VLYmRJVnl2cnpacGpFbS10V3d4SkU3OG1mZ05kZjBtRG9HUHo5OHdn?oc=5",
-      "category": "energy",
-      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
-      "linked_series": [
-        "india.now.cpi_inflation",
-        "india.now.crude_import_dependence",
-        "india.now.current_account_gdp",
-        "market.usd_inr.close"
+        "market.usd_cny.close",
+        "market.hangseng.close"
       ],
       "importance": 71,
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "5e4fbdce0277e06d"
+      "id": "1c9968f2edc01cf5"
     },
     {
-      "headline": "Oil falls to lowest level since August amid US economy slowdown concerns - Business Standard",
-      "summary": "Oil falls to lowest level since August amid US economy slowdown concerns    Business Standard",
-      "published_at": "2026-12-12T01:52:40+00:00",
-      "source": "Business Standard",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVVJkT3o5X3JCZjJ3NC1rWTRGTjgwd1NsRzJCcTM4WnUxLUtrSVBkXy1OazJmSEphMVRUWmprRzlHY2ZPcnNqTDU2VUcxRjdYU3ZqMnBIbjVIWnQ4Q3d4QUFXanhrcFB3b1ZVTENWR2JaZ3RXXzFmR2NBYWJWUDJ4dnBNdFdHcjhDYU9ralJBRXJUWVJCYk0xWjQ3Ylc3aHR6S1QwQmtidHVJRFEzM1ZNdnJiSHlKOG9SOUNiamJLcFV5WmFsSWpJbXQ3ckNPNEplTnJ30gHYAUFVX3lxTE5wU09vQlVwQUtzSHAycDNiUTY0SWVvOXBubTBwbHI5bzhrU0o2V3lWUUQxMDZSRWRxelpiZVpLcHpRNzFsVUt1bVJwaF9VbkNncWJPR0ROYTdyRzdwUjFDR2JjM1drc1YzbDBRdG93N1VlLXF0RnVjdTFkZ0F2Nm9GZ3VXclJ4UDF1S1ZQSUluVjQ4Rmx3Z1VFTzZFSDBiZnYwdnk4cDlfQXBaSTZaaFlFVE5QQVlMRWJZM0x3N1dWWTN6ZUp5Y2FhdlBtYmhlS3d4X1hQemdoNQ?oc=5",
-      "category": "energy",
-      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
+      "headline": "Japanese bond yields rise ahead of BOJ policy meeting; 10-year yield jumps 5.5 bps - The Economic Times",
+      "summary": "Japanese bond yields rise ahead of BOJ policy meeting; 10-year yield jumps 5.5 bps    The Economic Times",
+      "published_at": "2026-12-14T04:59:55+00:00",
+      "source": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWmNvSnRCYVRtSjJJeGR0RnBOWWwyRXdTU0xQWHFhQ0hhYk9tVnNEb0JYV01DZGttZnQ2STVGS0NWLVdSaWd0TDFhSG5wWHFkaXJtZmtzTVlRTGtvd0R0cmR4UjlucFBKTTJCajJOTVFRLTFjZGg5X05UaEw5RGdRcmtRZ3hYZXpUTnltaFowMEVjbVZ4VnZ2TXE0ZFBhMjd0WE85aEl5YWpiSjY3cXEwWnV5UjhkSi1MX3RHVWFWRWppTFg0eUp0czNjZGNjcC1QUU5ZNVZQOWVJM203cEY0U3VCclVVQU82YnpMRTUtRdIB9AFBVV95cUxNRzkxR0Y0UUZnWFhfQmtDM0FkcTM3b3ZrdnBJYnRBeUwxUXJ2eGRBanFmMTVNNXg0Yjl5dE4zdTA1WUZHTVRncWVMLWcta2pmQ2pvQWg3OXh0WkJWWFR6U1I3UFp4alQwc2VDV1RrNkFzZ2Ffdzl3YkM0OTVwXzJqVGVYZUNiNGZXZzRocldibjhaOHFnNVU3dTJGUXRqTzBtLXh1VHVpMTJ1Njc5QnotcmMwRTZBVUQ5b0RXaGpNNHZrWEFXX2xJWkNzNEhOazVFVlYxdUF0bkJhdVp1MWxFSFdnMWFiNEViTkRIeU02Zi05cFh0?oc=5",
+      "category": "markets",
+      "why_it_matters": "The development can change growth, inflation, risk appetite or financial conditions; watch the linked market reaction rather than assuming causation.",
       "linked_series": [
-        "india.now.cpi_inflation",
-        "india.now.crude_import_dependence",
-        "india.now.current_account_gdp",
-        "market.usd_inr.close"
-      ],
-      "importance": 71,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "da0835ac26c52798"
-    },
-    {
-      "headline": "Robot traders turn bearish on oil as market influence grows - Crypto Briefing",
-      "summary": "Robot traders turn bearish on oil as market influence grows    Crypto Briefing",
-      "published_at": "2026-12-11T23:43:13+00:00",
-      "source": "Crypto Briefing",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZm80bzZTNWpNR0E2djRtd0ZnR2U1V2phbmpFUGNQNi13VEkxRUFDTlczUTZDTGFmLVBtdVJrZFk1TWRFRjgxYlR1UGZoaUVEY19jbVFRcnRXZ2szVl9LUFd2QlVMMU96LWE3NWlnZllfalBDUU8xbFNBOGJSY2VJejNHQjBfYVRCczcxYmh6OVo?oc=5",
-      "category": "energy",
-      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
-      "linked_series": [
-        "india.now.cpi_inflation",
-        "india.now.crude_import_dependence",
-        "india.now.current_account_gdp",
-        "market.usd_inr.close"
-      ],
-      "importance": 71,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "28031f7889c0af1a"
-    },
-    {
-      "headline": "IEA Warns of Fragile Oil Supply Recovery as Risk Premium Unwinds - Energy Intelligence",
-      "summary": "IEA Warns of Fragile Oil Supply Recovery as Risk Premium Unwinds    Energy Intelligence",
-      "published_at": "2026-12-11T22:40:38+00:00",
-      "source": "Energy Intelligence",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83SFJ3QnpiLVo1QUlMcnZ5bnhfaEpQYm9hU3dGTVRCY1o4Y0pCUElrWk4yOUZBSWs3am1OM1M1UmFFNEhydEYwbG9TRlJqRWYyczBYQ0phbTJTT0dyMVhkai12VWhFdXBaZ0VVOXNvV3F5QQ?oc=5",
-      "category": "energy",
-      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
-      "linked_series": [
-        "india.now.cpi_inflation",
-        "india.now.crude_import_dependence",
-        "india.now.current_account_gdp",
-        "market.usd_inr.close"
-      ],
-      "importance": 71,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "dce4491f822e0e60"
-    },
-    {
-      "headline": "COMMENTARY: Expect More Shocks to Crude Oil and Natural Gas Markets – Yogi Schulz - EnergyNow",
-      "summary": "COMMENTARY: Expect More Shocks to Crude Oil and Natural Gas Markets – Yogi Schulz    EnergyNow",
-      "published_at": "2026-12-11T22:29:23+00:00",
-      "source": "EnergyNow",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUdLVEpLcGZlWDI3eTFuWGFUWm9tdXUwZVo1bW9MUnE0TlRMM1NUdWVmTE5yUk14bkdNZlV5M2E3SmkzRUlqcUF0TXNpbVFDVnJua0JWQ2FQZm00djVvNFlYV3lfY1ppempzejVQVEdiaGljbGpNRmFObGlTakpLcGVDVEhQekJTWGhsV19nQjU2WW5sYUtQVkRTTS1SUlZZemNUaFFMaHhpQTZG?oc=5",
-      "category": "energy",
-      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
-      "linked_series": [
-        "india.now.cpi_inflation",
-        "india.now.crude_import_dependence",
-        "india.now.current_account_gdp",
-        "market.usd_inr.close"
-      ],
-      "importance": 71,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "be10b9e48e206600"
-    },
-    {
-      "headline": "China’s Top Trade Negotiator on Record Surplus: “We Want to Buy, but They Won’t Sell” - The China-Global South Project",
-      "summary": "China’s Top Trade Negotiator on Record Surplus: “We Want to Buy, but They Won’t Sell”    The China-Global South Project",
-      "published_at": "2026-12-12T08:43:50+00:00",
-      "source": "The China-Global South Project",
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPemxNcWNtMlI5U0tUTGhleDduR1RGNUdGdU5yenlEYXU4c2g1Sm56YVR6SGxNbmlHVFVQLUJ3UG9reHZiZ2NhN1lYbXllNk9wbU51RE5FcTU4VjFzYVh2T3dkVEY4N25WN0NnNS1fdFFwSElZMU5IX3VOREhhNFlncldZU0NmRmVUWDF5LTZfWGdZTlE?oc=5",
-      "category": "trade",
-      "why_it_matters": "Trade changes affect growth, currencies, supply chains and external balances.",
-      "linked_series": [
-        "india.now.total_exports_usd_bn",
-        "india.now.total_imports_usd_bn",
-        "india.now.current_account_gdp"
+        "market.sp500.close",
+        "market.gold.close"
       ],
       "importance": 70,
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "30183a3349fff79c"
+      "id": "b71a199eeea9e929"
     },
     {
-      "headline": "European Stocks Extend Losses; Germany's DAX Falls 289 Points as Rate-Hike Concerns, Oil Slump Weigh - BigGo Finance",
-      "summary": "European Stocks Extend Losses; Germany's DAX Falls 289 Points as Rate-Hike Concerns, Oil Slump Weigh    BigGo Finance",
-      "published_at": "2026-12-12T18:15:00+00:00",
-      "source": "BigGo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00eTJUN3dqWVR2Q0p5N3NiUFBYcmNDN1ZYaVM5bEl4N00xb2w0LTNkLWozYS1qRWlmV2haaHlXcjhLMDR3dUdnM3JWTGpITjk1Q1FiSldBSXdqZ0F3aC1tUDNKSFBFZHBlSWx2OTZFUHZjb0k4T3c?oc=5",
-      "category": "energy",
-      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
-      "linked_series": [
-        "india.now.cpi_inflation",
-        "india.now.crude_import_dependence",
-        "india.now.current_account_gdp",
-        "market.usd_inr.close"
-      ],
-      "importance": 68,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "56b5ea471ca5085f"
-    },
-    {
-      "headline": "IEA Tempers Forecast of 2027 Oil Glut as Supply Dips - Crude Oil Prices Today | OilPrice.com",
-      "summary": "IEA Tempers Forecast of 2027 Oil Glut as Supply Dips    Crude Oil Prices Today | OilPrice.com",
-      "published_at": "2026-12-11T13:30:00+00:00",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcUN5SzBibmh5bmZxaUQ3UmRkT0o2dGZpTWEyOHdDWkVra2xnQUVqVE1wMkxSOHNKRmxqYXBxOW5Hcnl3TzVWV09GMTFzTkcxMDc3ZTItTGVNVlA4YUdkT2FsUkxfdTNyeEtDNEFnQlo4YTRBdTlZYTJkeE9xWnNVaUtBVjl2MGxMZ1RQV21jUVNINU5nZVk1MmdlTFViZHhkbGF3NFZabWlDQWNK0gGyAUFVX3lxTFAxRE5GU1J4RmFneldjV2FITmV5V1VTc2FnbnQ5TXMyUG5maU9ONUNMV3ZKN3ptMDRaNWhJT3RpV3BhWmNfWGVTQXVnWEdLQzR3bWtiUWJNMHpQTkVRSXVFajVsY3IwV29LdlVlV2lwbk5qR1JBOEtOVlFxZGJpNTY4cUgwdzJyYnV4azhlZnJaWVBvcFpqM1hOUjk0SUxIT1Q4UEZJaDFqV0o0SlQySmg0Z3c?oc=5",
-      "category": "energy",
-      "why_it_matters": "Energy prices feed inflation, trade balances and currencies; India is especially sensitive to imported crude.",
-      "linked_series": [
-        "india.now.cpi_inflation",
-        "india.now.crude_import_dependence",
-        "india.now.current_account_gdp",
-        "market.usd_inr.close"
-      ],
-      "importance": 68,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "71480cf6355f830f"
-    },
-    {
-      "headline": "Polish 10-year bond yield falls to 6.03% as investors move out of stocks - CEO Magazyn",
-      "summary": "Polish 10-year bond yield falls to 6.03% as investors move out of stocks    CEO Magazyn",
-      "published_at": "2026-12-12T13:44:59+00:00",
-      "source": "CEO Magazyn",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWEtUYjF0emFXMFJZWjNUSFFZUFlYODRvRWVTZW5sZ1pBQ1NlaXRabWl5RVMzVUpSNnV1M1Myb2k5RU1oTkpCUEVWbGtfTWlCSXFRM1Vjd3dCMzJxNlNMUGo3TzRDUEhFYjJnQm1sRVdVZnVPM3FsMjdqcXhaY0FHM0pFZw?oc=5",
+      "headline": "November CPI inflation likely to rise to 6.34% from 6.09% in October - CNBC TV18",
+      "summary": "November CPI inflation likely to rise to 6.34% from 6.09% in October    CNBC TV18",
+      "published_at": "2026-12-14T03:55:30+00:00",
+      "source": "CNBC TV18",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT1I1ZEZRLWQ3Y3dhUWU2SnE3N0xTRVozXzdpM1NzQ19pbndQc1RsWEptSnJkUDk1c3BZQV8yZmlfSVJiaTl4d2NZM3dvdkZqM3pMX3FZWU1SVlY0cHNIZVFRaWJWVmxQWkZUaDI4RVRkN2R4am9OcDBwQXVuc2p2d3BwZUtFMkFOclE3WjdEdFRCWDNKWC1qUzhqOFRXeTVHR1VpSWtBRE55UndrRE5YZNIBtgFBVV95cUxPNTdTZHBpVE5HbUtGd0l5Z3h0WHRwMkNaLW1iN1JZWDBrdEpqLU5iaUkycHZyUmdyZHBkQVhiZkh3OXZxTk9YcDF6QW4tbF9zLUhYZ3pYelkzWElLOFFIMGVwR2xFZDhXbUtCSVlFbFpFTUE1N1d1WThRa3NsWnhpTU9ZMWdhMC1kQ3VRb0xMMHJFY1Vka19pTWVrdXB6aF9zMGh5ZjBLd19JNjZnLWdyV0JPTWE3Zw?oc=5",
       "category": "markets",
       "why_it_matters": "The development can change growth, inflation, risk appetite or financial conditions; watch the linked market reaction rather than assuming causation.",
       "linked_series": [
         "market.sp500.close",
         "market.gold.close"
       ],
-      "importance": 65,
+      "importance": 66,
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "33a4e73184003afc"
+      "id": "6f3670797a951026"
     },
     {
-      "headline": "EconomyInFocus | 25 years on, China still a vibrant engine to WTO - Xinhua",
-      "summary": "EconomyInFocus | 25 years on, China still a vibrant engine to WTO    Xinhua",
-      "published_at": "2026-12-13T07:55:15+00:00",
-      "source": "Xinhua",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zbmtlRWJhLTRPNVpSSDZlTWtvMkVrRHlfVnBfSG9uVVRZMWp1THN1S28yUl9lcjVwTy1YU2tuUFlhUXdLd3hNLVpEcGxCdTY0a0ZmM2tWQ2xUWUd1Mm5fVzhWNGhqdDN3bXdzSkdVRDdZSjgwRVNtOWVHTU0?oc=5",
-      "category": "china",
-      "why_it_matters": "China is a major source of global demand, manufacturing supply and commodity consumption.",
+      "headline": "Janus Henderson sees renewed opportunity in Australian bonds - InvestorDaily",
+      "summary": "Janus Henderson sees renewed opportunity in Australian bonds    InvestorDaily",
+      "published_at": "2026-12-14T07:01:39+00:00",
+      "source": "InvestorDaily",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVk4OTJ2U2liS3ByeXZVWEhRNTViZno4ZUJnNlZXTVVXdkFuR0xjaXc1YXZqVVRMTmY1TGl4MHJiNVhUdm9yUVNwSTREUVRFU3dSaUgtQk9tUFN1bjRDZnR2VlBTeXEtR2VyNE92MDhrZV9hNHhpd3RnVDlWZUZHbnI4Ni14aERaTV90MzJZN3dQb1dvSGIzclRn?oc=5",
+      "category": "technology",
+      "why_it_matters": "Large technology investment cycles can move equity leadership, capital spending, electricity demand and semiconductor supply chains.",
       "linked_series": [
-        "market.usd_cny.close",
-        "market.hangseng.close"
+        "market.nasdaq.close",
+        "market.sp500.close"
       ],
       "importance": 63,
       "status": "reported",
       "interpretation_status": "rule-based",
       "feed_provider": "google",
-      "id": "b1a0c286ae4d2911"
-    },
-    {
-      "headline": "LatAm bond market set for busy New Year - LatinFinance",
-      "summary": "LatAm bond market set for busy New Year    LatinFinance",
-      "published_at": "2026-12-12T20:16:42+00:00",
-      "source": "LatinFinance",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbGoyX0tzNDVlQTloQkJzNTFVVlJ0Nkd5aG1WZGRRRE1fRzNrWFFHR2JxSmplOG9oQl9yVk5wYTRhdHNBSUdseWJjSFlaZWdJNEw0eWRXVW5qZmJLdkRVSDU3dzF4dTFoWVpJcERkNWYzTlhhLW40UlEwZGZJVFcybkJZYTFvNmxRX1BWeUJRTWRzdw?oc=5",
-      "category": "markets",
-      "why_it_matters": "The development can change growth, inflation, risk appetite or financial conditions; watch the linked market reaction rather than assuming causation.",
-      "linked_series": [
-        "market.sp500.close",
-        "market.gold.close"
-      ],
-      "importance": 59,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "9ca9fd0c1aaab30b"
-    },
-    {
-      "headline": "Can the West Compete with China's Industrial Machine? - DW.com",
-      "summary": "Can the West Compete with China's Industrial Machine?    DW.com",
-      "published_at": "2026-12-12T19:13:17+00:00",
-      "source": "DW.com",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRGU2Mkh0a1FqLTNkSjJZRU1xY3BWcWg5NkZHSG5kcHhkUGlwaU9JdENLTmYzR1BmUXpHWWVBMlJfc0hxVk5fV2NCWHBLYkRURk93VHo4WEdUUnJ2Y1EyOXhIUWp5SE9rSkNBZjdIcnM2R1RfNkhoZFp4T24xWE1hMHQySUhHMUlydHg2RUo3ZXZtUQ?oc=5",
-      "category": "china",
-      "why_it_matters": "China is a major source of global demand, manufacturing supply and commodity consumption.",
-      "linked_series": [
-        "market.usd_cny.close",
-        "market.hangseng.close"
-      ],
-      "importance": 59,
-      "status": "reported",
-      "interpretation_status": "rule-based",
-      "feed_provider": "google",
-      "id": "1c6008da2efece00"
+      "id": "1399e398cb54cd0c"
     }
   ],
   "collection_errors": [],
   "provider_results": [
     {
       "provider": "google",
-      "candidates": 263,
+      "candidates": 246,
       "errors": 0
     }
   ],
@@ -785,5 +785,5 @@
     "news_count": 40,
     "mode": "reviewed_editorial_scripts"
   },
-  "published_at": "2026-12-13T14:02:24.070436+05:30"
+  "published_at": "2026-12-14T15:11:23.885328+05:30"
 }
