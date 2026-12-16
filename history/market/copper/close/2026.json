@@ -3514,6 +3514,54 @@
       "status": "observed",
       "revision_no": 0,
       "is_revision": false
+    },
+    {
+      "period": "2026-12-14",
+      "value": 5.235,
+      "released_at": "2026-12-14",
+      "collected_at": "2026-12-15T15:28:27.131128+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/HG=F",
+      "status": "observed",
+      "revision_no": 1,
+      "is_revision": true
+    },
+    {
+      "period": "2026-12-15",
+      "value": 5.3155,
+      "released_at": "2026-12-15",
+      "collected_at": "2026-12-15T15:28:27.131128+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/HG=F",
+      "status": "observed",
+      "revision_no": 0,
+      "is_revision": false
+    },
+    {
+      "period": "2026-12-15",
+      "value": 5.2435,
+      "released_at": "2026-12-15",
+      "collected_at": "2026-12-16T11:49:44.773491+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/HG=F",
+      "status": "observed",
+      "revision_no": 1,
+      "is_revision": true
+    },
+    {
+      "period": "2026-12-16",
+      "value": 5.336,
+      "released_at": "2026-12-16",
+      "collected_at": "2026-12-16T11:49:44.773491+05:30",
+      "source_id": "yahoo-finance-chart",
+      "source": "Yahoo Finance chart",
+      "source_url": "https://finance.yahoo.com/quote/HG=F",
+      "status": "observed",
+      "revision_no": 0,
+      "is_revision": false
     }
   ]
 }
