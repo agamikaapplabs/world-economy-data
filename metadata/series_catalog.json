@@ -1,6 +1,6 @@
 {
   "schema_version": "5.5",
-  "generated_at": "2026-12-16T11:49:44.773491+05:30",
+  "generated_at": "2026-12-17T13:05:13.945170+05:30",
   "series_count": 485,
   "series": {
     "india.auto.commercial_vehicles": {
@@ -566,7 +566,7 @@
         "history/macro/bra/current_account_gdp/2022.json": "61be23024fe7074d842ebd24d2d0c89dd63ce52f51e3bb3ba865919bf28a698a",
         "history/macro/bra/current_account_gdp/2023.json": "23de3c47edeb1675b343813f99a789af1a8f219426cfd0bf3db91aad7a9f4fcd",
         "history/macro/bra/current_account_gdp/2024.json": "312cdb7b76b2eeaf7dc51398a77b1c49db4cef929cbdc0c55cbf9a1c2d5bc2e5",
-        "history/macro/bra/current_account_gdp/2025.json": "c7ba7a1acbded094dd1bd8caead20fc2a8768281323392ec55aac459f6139cff"
+        "history/macro/bra/current_account_gdp/2025.json": "cd3f3bace923bf478531312ef38d6ad7cc48af79cd8535219bd906c382489816"
       }
     },
     "macro.bra.current_account_usd": {
@@ -820,7 +820,8 @@
         "history/macro/bra/fiscal_balance_gdp/2021.json",
         "history/macro/bra/fiscal_balance_gdp/2022.json",
         "history/macro/bra/fiscal_balance_gdp/2023.json",
-        "history/macro/bra/fiscal_balance_gdp/2024.json"
+        "history/macro/bra/fiscal_balance_gdp/2024.json",
+        "history/macro/bra/fiscal_balance_gdp/2025.json"
       ],
       "history_sha256": {
         "history/macro/bra/fiscal_balance_gdp/2017.json": "d847ea4d8a95d35ee88c33ebb3f0163e62c6efbd7ab7ae64defaaa24bd9f022e",
@@ -830,7 +831,8 @@
         "history/macro/bra/fiscal_balance_gdp/2021.json": "594d713bb104f527f45616393f259fc343c15e490b65aa1cf11016cd08291f48",
         "history/macro/bra/fiscal_balance_gdp/2022.json": "e83c4304cbf8c093ec9b7d1b0d781f0dcae162912f582d9b597bf16c6b5c0f78",
         "history/macro/bra/fiscal_balance_gdp/2023.json": "4257a7f93c4a4b238990987ee24dee9874582dc122f242c13737b8c56355678b",
-        "history/macro/bra/fiscal_balance_gdp/2024.json": "56fd04d5c67d5ec3f14591b83e35513ad5f33399f3f7a4bd1fb63a56ee5a1f6d"
+        "history/macro/bra/fiscal_balance_gdp/2024.json": "56fd04d5c67d5ec3f14591b83e35513ad5f33399f3f7a4bd1fb63a56ee5a1f6d",
+        "history/macro/bra/fiscal_balance_gdp/2025.json": "70be1b18274e1572e1a40e24323dfa83da50cbc610d129885580bfdea75c4f45"
       }
     },
     "macro.bra.food_exports_pct": {
@@ -1059,7 +1061,8 @@
         "history/macro/bra/gov_debt_gdp/2021.json",
         "history/macro/bra/gov_debt_gdp/2022.json",
         "history/macro/bra/gov_debt_gdp/2023.json",
-        "history/macro/bra/gov_debt_gdp/2024.json"
+        "history/macro/bra/gov_debt_gdp/2024.json",
+        "history/macro/bra/gov_debt_gdp/2025.json"
       ],
       "history_sha256": {
         "history/macro/bra/gov_debt_gdp/2018.json": "566047cb0fc3761e4b3876facf7335af9dbd42344719d9abfa2ddec76cd15cd6",
@@ -1068,7 +1071,8 @@
         "history/macro/bra/gov_debt_gdp/2021.json": "5c0c65dda7dc9cda062b94dfe30e8113e85576bce89a2f58d0ea757b6684424e",
         "history/macro/bra/gov_debt_gdp/2022.json": "d64fd349e2423204c685138a4f1536aead48587d878b4da72c2a971b8fa8af80",
         "history/macro/bra/gov_debt_gdp/2023.json": "3ba346cc92fb71303302edf62ebab1866f4cdc3656d61aca1bf1870482c3e922",
-        "history/macro/bra/gov_debt_gdp/2024.json": "51609ad7aa591197d05d600111f5718ebb65ad7a054f8f64a133d009c7897623"
+        "history/macro/bra/gov_debt_gdp/2024.json": "51609ad7aa591197d05d600111f5718ebb65ad7a054f8f64a133d009c7897623",
+        "history/macro/bra/gov_debt_gdp/2025.json": "bc1171ea526a994059135709c56ceaf559c5c349d1ffc227163a92b1bfa985a7"
       }
     },
     "macro.bra.import_cover": {
@@ -1386,9 +1390,9 @@
         "history/macro/che/current_account_gdp/2020.json": "725fdb04aefa44b80bd9b7bc1f3a4fe2b416dcf922c908fbe95141a9e33c9ff2",
         "history/macro/che/current_account_gdp/2021.json": "7d7ec3dda3dd1db82d66ba68b99959dbb1bf2050a8806e733532cd8c393b62d0",
         "history/macro/che/current_account_gdp/2022.json": "c19b6e7769d7d62b90cf5cf22d3a54a270633845c3c4cceb62300520b4e3757e",
-        "history/macro/che/current_account_gdp/2023.json": "391ec32491c3393c836f39869ffdeaed3bb85a182af58cf4e959a1b0eb3d6d71",
-        "history/macro/che/current_account_gdp/2024.json": "fa04341def576ec41ef17d4bde14756004b9297f6d76a23d8601dfd5c4245249",
-        "history/macro/che/current_account_gdp/2025.json": "125bdbee7433b05f6169be537d5612841faf25a39ae4df04774263a18a12ef73"
+        "history/macro/che/current_account_gdp/2023.json": "f7cf7c79fa0f68391ca6e5713497b506cd1cd9bbf3d21b79ace04bd581b01ce2",
+        "history/macro/che/current_account_gdp/2024.json": "e287c60c0584af75634e422ec1d1afc48160c7e59f1b1a0d954f8bd30c45e2a1",
+        "history/macro/che/current_account_gdp/2025.json": "57883c05b2b4cac557bf7dffb4e0b58a8bca474d81132029dd98467b6c30704c"
       }
     },
     "macro.che.current_account_usd": {
@@ -1626,7 +1630,8 @@
         "history/macro/che/fiscal_balance_gdp/2021.json",
         "history/macro/che/fiscal_balance_gdp/2022.json",
         "history/macro/che/fiscal_balance_gdp/2023.json",
-        "history/macro/che/fiscal_balance_gdp/2024.json"
+        "history/macro/che/fiscal_balance_gdp/2024.json",
+        "history/macro/che/fiscal_balance_gdp/2025.json"
       ],
       "history_sha256": {
         "history/macro/che/fiscal_balance_gdp/2017.json": "797db553f33dfc0f7b581106c914277d7e093eb8c9392d2d1d39cc56457cb61c",
@@ -1636,7 +1641,8 @@
         "history/macro/che/fiscal_balance_gdp/2021.json": "1d18c38ea8b5cae90cef59905e427f683af918ace11c35b7e0fd0a6cf5ab3cfd",
         "history/macro/che/fiscal_balance_gdp/2022.json": "bbc78a263e49b7a55a87ecf560a9882ea240c6baca09bc8dceda7502ba7c9a91",
         "history/macro/che/fiscal_balance_gdp/2023.json": "51715e8431db614dda42dc09c02ab1f41ca925f670de7f9473f04dbd29daa5da",
-        "history/macro/che/fiscal_balance_gdp/2024.json": "8d124af242f8d9b0db431abbd1df2d23320b4b7116b41a38ba599a39235dcacf"
+        "history/macro/che/fiscal_balance_gdp/2024.json": "8d124af242f8d9b0db431abbd1df2d23320b4b7116b41a38ba599a39235dcacf",
+        "history/macro/che/fiscal_balance_gdp/2025.json": "19782044cc0a3b24bba7bca08f1f5d3cd19abab19e56c3372e07c7e8ca7941e5"
       }
     },
     "macro.che.food_exports_pct": {
@@ -1865,7 +1871,8 @@
         "history/macro/che/gov_debt_gdp/2021.json",
         "history/macro/che/gov_debt_gdp/2022.json",
         "history/macro/che/gov_debt_gdp/2023.json",
-        "history/macro/che/gov_debt_gdp/2024.json"
+        "history/macro/che/gov_debt_gdp/2024.json",
+        "history/macro/che/gov_debt_gdp/2025.json"
       ],
       "history_sha256": {
         "history/macro/che/gov_debt_gdp/2018.json": "9e91bf0ce7d417b76648c2babd83945b6096ce9d693754ef56580e5ad7540c8c",
@@ -1874,7 +1881,8 @@
         "history/macro/che/gov_debt_gdp/2021.json": "d4c87bacf119fb05a9cb6c03810cef9275b04bca94ca977d5b19b10bf45a8bd8",
         "history/macro/che/gov_debt_gdp/2022.json": "42f1f7b5b1ffe81c99e6f8464e0ffa6b5c137f202a179e71710f2dcc360e78bb",
         "history/macro/che/gov_debt_gdp/2023.json": "0f20f7629158659293ff9c93bf645922376b5097044d681a995024edd9b805c3",
-        "history/macro/che/gov_debt_gdp/2024.json": "70277b58b3ca3a1692156413a4606a004571b169bbf822325cb4015e9102a4be"
+        "history/macro/che/gov_debt_gdp/2024.json": "70277b58b3ca3a1692156413a4606a004571b169bbf822325cb4015e9102a4be",
+        "history/macro/che/gov_debt_gdp/2025.json": "0fb1a0a7a05563f517bc370c52da5417d70f2ac804b651fdd542e63ce517360c"
       }
     },
     "macro.che.import_cover": {
@@ -3041,14 +3049,14 @@
         "history/macro/deu/current_account_gdp/2025.json"
       ],
       "history_sha256": {
-        "history/macro/deu/current_account_gdp/2018.json": "8426800898e75b91f19311b4aa17f2d75d6fd58417e43b69df2f880203d22d0a",
-        "history/macro/deu/current_account_gdp/2019.json": "8f08ab9150d04e57cebb03900149eae30b0aa4dd863fc8c20bf5da0e7758be17",
-        "history/macro/deu/current_account_gdp/2020.json": "08ba7bbe355d2485f7418b8dbd73fd559763c9fc74f824a7e2622ff2ae29f07e",
-        "history/macro/deu/current_account_gdp/2021.json": "c1b0a5c752534ff44afee3ed9ab624d94468abe706ab71bc7ce7c120729c2845",
-        "history/macro/deu/current_account_gdp/2022.json": "ce43a36caf2f9c5d4a5ec0ba07e780396482c6a6d4e9c8fd7463ee5fa46342a7",
-        "history/macro/deu/current_account_gdp/2023.json": "5be2fde2b941eec735aa3f9544292d91fab269460f2542191831ae4b6c79477e",
-        "history/macro/deu/current_account_gdp/2024.json": "82a0f8d198a21a0d90f8ba25685a8155bdfa4adbade8de6fa3709e7dcf78fbdf",
-        "history/macro/deu/current_account_gdp/2025.json": "ac4240c2635d81828000734f982fd61f9ed6c9a1f6477b0c765c3c22c09f729b"
+        "history/macro/deu/current_account_gdp/2018.json": "e2c9b935905b28419c5d96ccdfa62ea1741550a5c852559bdea4cadeed89475e",
+        "history/macro/deu/current_account_gdp/2019.json": "3a303d35312bb9df35c667c4637e02fc6ebf1ebe6281650420305da9c52c17a7",
+        "history/macro/deu/current_account_gdp/2020.json": "7d0d7a6df58e5455c0da6080d065b6b853806b6486383b1d5655eff24a09f94c",
+        "history/macro/deu/current_account_gdp/2021.json": "851dde15a9a54329f208ba06f026efce55d3b05c0620d139793152133ab9bb45",
+        "history/macro/deu/current_account_gdp/2022.json": "ca03b312a77c2a0873d56d0f59a2085d58eef310255bd7edbfa7bb537a84e85e",
+        "history/macro/deu/current_account_gdp/2023.json": "b05ad397cf0ca91a73be6b5f3197a14091c65f394c134d6861d707d8ff5fad63",
+        "history/macro/deu/current_account_gdp/2024.json": "6e5d4fa57c32a3e1ffc9fb1df6d2e7900a24270528ef7e5ae05ea0031eda711e",
+        "history/macro/deu/current_account_gdp/2025.json": "927baac6f83d72c1e0324e6517e11c239c81a588da36100c544ec67a98ec1659"
       }
     },
     "macro.deu.current_account_usd": {
@@ -3290,13 +3298,13 @@
       ],
       "history_sha256": {
         "history/macro/deu/fiscal_balance_gdp/2017.json": "4f4ffc3952ced988dbb98e44dc25419a4181cf981a0d6dd79a457f7c54764efd",
-        "history/macro/deu/fiscal_balance_gdp/2018.json": "b46766537d7d7821a70fbb732eaef5ae4fad5b8392c8f8af327425c4e4f1f383",
-        "history/macro/deu/fiscal_balance_gdp/2019.json": "30057b2bee58a2b9c114f41d3010701be5712e778507910eb7465c176170204f",
-        "history/macro/deu/fiscal_balance_gdp/2020.json": "a7352055c059be16bfe49345b29d391cb2ca236ff3236e387616744a9df49832",
-        "history/macro/deu/fiscal_balance_gdp/2021.json": "2c851a4a8d07adb7da0b6aadbfd5d05fa2d0d77d66dffc6e17c1571f5499753f",
-        "history/macro/deu/fiscal_balance_gdp/2022.json": "e86500429022fd1b304a76d6c5527dec8c445afc05997c4352e4618aaaa93107",
-        "history/macro/deu/fiscal_balance_gdp/2023.json": "a45bf13b4f2dbd3305ccfd3a3dddf8e6ce0af75a7f5196acb6a024dae9662277",
-        "history/macro/deu/fiscal_balance_gdp/2024.json": "018db5c869fbcb775402856ad4a8ff407e48de2c1d14bf3aa5ec058767e5f8c4"
+        "history/macro/deu/fiscal_balance_gdp/2018.json": "36b79d3de705f5e57c79d73e24ac21371d6e2302752d3ab55d834b67493459f6",
+        "history/macro/deu/fiscal_balance_gdp/2019.json": "d47873cde4517dfa84876a39a750155d06902f509043fb843e63aba37552e7a9",
+        "history/macro/deu/fiscal_balance_gdp/2020.json": "c7eb276008f2fb085cb339e90e0de7ec5697b0abf9b6d43cf684d4b3272e9fd1",
+        "history/macro/deu/fiscal_balance_gdp/2021.json": "aafa5c939e2c81291f2e4d25228c68154a8b843be223acb3a1229d2506642857",
+        "history/macro/deu/fiscal_balance_gdp/2022.json": "607d7455c9039955c308989c12c778ec3ebb220d03d1f56a45c0b30ab5884086",
+        "history/macro/deu/fiscal_balance_gdp/2023.json": "f16c08e5954add1ae708758c21b0bd8f0ea67597fd9e753224376dfa27bbde9a",
+        "history/macro/deu/fiscal_balance_gdp/2024.json": "d0feba151617d59c61ac1a52bef17af7e642c0c1dc8a4f454f5ce1c539e274cf"
       }
     },
     "macro.deu.food_exports_pct": {
@@ -3870,9 +3878,9 @@
         "history/macro/fra/current_account_gdp/2020.json": "d7c1f79df96dadfeefdc6c2153152b8d8bb864ff18991ca1c55b1811027579bd",
         "history/macro/fra/current_account_gdp/2021.json": "2df2e4e0c00b0ae8d1c5d901c3f45d7326c8fbd91ed1793830a0167f1e80ac73",
         "history/macro/fra/current_account_gdp/2022.json": "fb84eb1c5082bb9c35b3fc87b45a0ff943da03b78e353ab07137e72d560c98cc",
-        "history/macro/fra/current_account_gdp/2023.json": "2d18d7d9cfd09f918397a7c3d6a5d18c1691454d31780b0e191efa8baae41537",
-        "history/macro/fra/current_account_gdp/2024.json": "8234ed77dc00a4381b3fe5d818ef2feb575d6d932098976678bbe2b148538f7e",
-        "history/macro/fra/current_account_gdp/2025.json": "2677b99686347498e32cd655dad763644d09ff5d8096b2f8ffa7614cde8c6e3f"
+        "history/macro/fra/current_account_gdp/2023.json": "9480dc130aa5dc8d835e8467c13ec3559ffcbf7692102ee855aa57ce35109fb4",
+        "history/macro/fra/current_account_gdp/2024.json": "4d9346f63f9c57dc7060bdbbe11936875b392b409b13e3b49c4089e55fa16895",
+        "history/macro/fra/current_account_gdp/2025.json": "b448a3529ba524cbf103d7a63ff748803dae234e97f94f01df83b7632bd66ecb"
       }
     },
     "macro.fra.current_account_usd": {
@@ -4119,8 +4127,8 @@
         "history/macro/fra/fiscal_balance_gdp/2020.json": "9f16e19ce75f3f11857697719810080a6f48175f6e300aa57986c88a016e7a87",
         "history/macro/fra/fiscal_balance_gdp/2021.json": "83743aad168fdeade98a8c4f4c8dba3b3b5a35f288f44c0c598fe33f6cdddf55",
         "history/macro/fra/fiscal_balance_gdp/2022.json": "0d304f1d14e064fedebbfbcac24630b61be4db7803691d40cd895c77868d8db3",
-        "history/macro/fra/fiscal_balance_gdp/2023.json": "56a87f93f566f7c37b2c37b472db67e8cf7827f2e69c06a03eabe73b7ed8beb4",
-        "history/macro/fra/fiscal_balance_gdp/2024.json": "f36708c63199e9191b3cfd09f7b0c857cb52425c59108d36dc696955b9d64c43"
+        "history/macro/fra/fiscal_balance_gdp/2023.json": "38473161a9df0111dbe35b17c3180d1b4098ff7a1b48a2c76d2f40187f9fb4e0",
+        "history/macro/fra/fiscal_balance_gdp/2024.json": "7943b4886ff06220896ff34be19de98686019331e48f4c623059de8385a8abef"
       }
     },
     "macro.fra.food_exports_pct": {
@@ -4689,14 +4697,14 @@
         "history/macro/gbr/current_account_gdp/2025.json"
       ],
       "history_sha256": {
-        "history/macro/gbr/current_account_gdp/2018.json": "4b2342a5864ebaebdeff3de8c9a2e36928ce2bcf4ac1ea6813eaa806709a97e3",
-        "history/macro/gbr/current_account_gdp/2019.json": "04fa9dc18e8523b3ee93659c5ce36a998ff7f37dd7c55762670888caddb7a6e2",
-        "history/macro/gbr/current_account_gdp/2020.json": "989be656ab91ecb83f9798eb66d1aedef5646702eb52db9f2e2544ed987c07e0",
-        "history/macro/gbr/current_account_gdp/2021.json": "8828abcb2e429ff0288b59414220ab786b7fa2224fc9edb87efa8c0ae0b6accd",
-        "history/macro/gbr/current_account_gdp/2022.json": "8ba4c113f616565eff0ae6244541230afcff419e9811a8d07b5dce753215cea8",
-        "history/macro/gbr/current_account_gdp/2023.json": "0c390cfff75f61220dc32bc8b2b88780dd32b2369b2c0e2921507762601f4ed0",
-        "history/macro/gbr/current_account_gdp/2024.json": "115015de287ca9a1895d9c3aa560f4593f68b91812f264889f17af0e1d185d24",
-        "history/macro/gbr/current_account_gdp/2025.json": "e6b93f833d3e5ad5824583808d08422a8d6a2205f7e312c6443d954f1d206756"
+        "history/macro/gbr/current_account_gdp/2018.json": "4ee27d395c3c7d1455503f8e30ba7a81e45ffb1a14d84c9c57166be6fb048656",
+        "history/macro/gbr/current_account_gdp/2019.json": "643dd04e282495aefed0000dc4cf4c70b45f5d53394f92ee6f99b004e4f7573d",
+        "history/macro/gbr/current_account_gdp/2020.json": "69ac9e598d08f702ff17832d6e2ddf75dcd960a4b7890740f983fc043ef285ef",
+        "history/macro/gbr/current_account_gdp/2021.json": "e3117cf06d3a015c69cadd89f18e700b51739e95d90d015256798948e821b030",
+        "history/macro/gbr/current_account_gdp/2022.json": "a3e48f5512817dd0a16d6d629219134f8a3fc972bd56f1e9d85b0619b66d88cb",
+        "history/macro/gbr/current_account_gdp/2023.json": "85158ae1ad9c51e87e4d472672da4424ce2ba8f271f51241b1cfe2b7dd0b85de",
+        "history/macro/gbr/current_account_gdp/2024.json": "1facf7b842b62ad7ae520533d544e7c632aad617a050d5a7ed6f1bc713c4ed1b",
+        "history/macro/gbr/current_account_gdp/2025.json": "ab6deb24e50e4d28ef33ddd9f54523e338c875e7f6775b3f4d011de9b8044bc1"
       }
     },
     "macro.gbr.current_account_usd": {
@@ -4934,17 +4942,19 @@
         "history/macro/gbr/fiscal_balance_gdp/2021.json",
         "history/macro/gbr/fiscal_balance_gdp/2022.json",
         "history/macro/gbr/fiscal_balance_gdp/2023.json",
-        "history/macro/gbr/fiscal_balance_gdp/2024.json"
+        "history/macro/gbr/fiscal_balance_gdp/2024.json",
+        "history/macro/gbr/fiscal_balance_gdp/2025.json"
       ],
       "history_sha256": {
         "history/macro/gbr/fiscal_balance_gdp/2017.json": "e46a7479ee07d9f77a58e732dc557c8df06867aa43d351986ce49f41be870727",
-        "history/macro/gbr/fiscal_balance_gdp/2018.json": "6b6ff9d5c6607bc89fcbea09ac960009d28eb167fe57911aaf5bf397dfdab233",
-        "history/macro/gbr/fiscal_balance_gdp/2019.json": "345b9274ace1a8007c26f0ae4427e330a541960d1f836539d84fc96cfacefb7a",
-        "history/macro/gbr/fiscal_balance_gdp/2020.json": "10f52cee9ab0af10ca09ab4cb345648f0ea0cb5c3e4a91e64af25f98566bbf64",
-        "history/macro/gbr/fiscal_balance_gdp/2021.json": "73e06ecb89ca19515e58ae4c14356febbc830610716c249897ec51769eb99dca",
-        "history/macro/gbr/fiscal_balance_gdp/2022.json": "114048943ec28050d44b81759bfa9e49840f32c3bd58d940b997d42c12ff62d7",
-        "history/macro/gbr/fiscal_balance_gdp/2023.json": "648b7e4102c600b4f69a9e6752d155561814cd7f8e8b1d332ac2850e81625860",
-        "history/macro/gbr/fiscal_balance_gdp/2024.json": "7dd25077e1609ee5645496312d59f699eeba16f0ee050fcb201a0a4a48e4b6b7"
+        "history/macro/gbr/fiscal_balance_gdp/2018.json": "5559c24e767d0127a210ce5cb9db2cb0d8aeb72263baeb5cf0cec11c75a08173",
+        "history/macro/gbr/fiscal_balance_gdp/2019.json": "9ef0910d9b972cbbc8d4afe2dc62781e3f37a65128e9f55af0cf550a09f261b3",
+        "history/macro/gbr/fiscal_balance_gdp/2020.json": "3083e46a7111d9a1e2858507d1d5e7d871e1ffdd4bde5a981f1ae4ea6f73029d",
+        "history/macro/gbr/fiscal_balance_gdp/2021.json": "d127900a66d8caef3ddff6057de369c7db3d3e53366864578049648d8f3f5fa8",
+        "history/macro/gbr/fiscal_balance_gdp/2022.json": "2bc6266b39a58c29130eb1718a416734ccff5774349d65851649f13128f9a3a6",
+        "history/macro/gbr/fiscal_balance_gdp/2023.json": "370e3b1c9e6d17162734164528a4339a7a7eea12fde8c803a40c0d4573105270",
+        "history/macro/gbr/fiscal_balance_gdp/2024.json": "18af998d2859d764d92488e687ce5d8b5bd903ae78438bd72694857df586302b",
+        "history/macro/gbr/fiscal_balance_gdp/2025.json": "dbdc47a023345dda75e77a96d500f3ea206fa7db0abf3b08143cf3755060415d"
       }
     },
     "macro.gbr.food_exports_pct": {
@@ -5173,16 +5183,18 @@
         "history/macro/gbr/gov_debt_gdp/2021.json",
         "history/macro/gbr/gov_debt_gdp/2022.json",
         "history/macro/gbr/gov_debt_gdp/2023.json",
-        "history/macro/gbr/gov_debt_gdp/2024.json"
+        "history/macro/gbr/gov_debt_gdp/2024.json",
+        "history/macro/gbr/gov_debt_gdp/2025.json"
       ],
       "history_sha256": {
-        "history/macro/gbr/gov_debt_gdp/2018.json": "d41013131f4f7fc23815fd958b51eab19871a5c8afd9e65b5b0b614f54d56c9a",
-        "history/macro/gbr/gov_debt_gdp/2019.json": "69e65655884197c30abfb651def0f3bfcb141d1dc35443da07656cfc172f5401",
-        "history/macro/gbr/gov_debt_gdp/2020.json": "4eff48b08782d168073749220591d36be755e3d9cdfd8fba65193b127bf283fa",
-        "history/macro/gbr/gov_debt_gdp/2021.json": "8ecf37a8bc43439f6b68012fa7c88d087d323163b1b821da91f48766e34c054d",
-        "history/macro/gbr/gov_debt_gdp/2022.json": "4908081e5d531641775799d101ba45985ddde94f36cb9a62d5a4a6bf00600f0a",
-        "history/macro/gbr/gov_debt_gdp/2023.json": "c22966bd7d9f2a0de70eff83ac93740d456d16771087bb607b936538c1faac6b",
-        "history/macro/gbr/gov_debt_gdp/2024.json": "a5c5d89272625dc9642346a4a77dae5ba54569e450e07165b8b3824a20450791"
+        "history/macro/gbr/gov_debt_gdp/2018.json": "c2dbc8993f6fa4e9648f4b0ae4ff0d2b12dc8d4a48f0e0ce3e173af9519be013",
+        "history/macro/gbr/gov_debt_gdp/2019.json": "da5b4cdf9450e3cf1651b0b9a5268a14d182eca30a8f305cecae18f43da28076",
+        "history/macro/gbr/gov_debt_gdp/2020.json": "c8dbc3c5199494f66706f064feed7731fa5a063f70356ae66423e26d5306f1f7",
+        "history/macro/gbr/gov_debt_gdp/2021.json": "af5315af440cdd959413e745272125ecbd846e1d7b70c35da3473989d962fcb1",
+        "history/macro/gbr/gov_debt_gdp/2022.json": "84979177dd16f1f38031622b890c1e3fa7e20d7593e470f5c802bc8ae4e85d17",
+        "history/macro/gbr/gov_debt_gdp/2023.json": "bec6fe5b97b5c4fa42c8409f46a15b5e5929aee8f355c9895880c1b34f222ec0",
+        "history/macro/gbr/gov_debt_gdp/2024.json": "61dc6e90488a8f918620a137d70684cf02c5c20a05e27572f16e029a84b4c679",
+        "history/macro/gbr/gov_debt_gdp/2025.json": "14f590e62e4b4a2ccf2f6fdd916029251ccbec78e6cf649c75149c5f3a547836"
       }
     },
     "macro.gbr.import_cover": {
@@ -5507,10 +5519,10 @@
         "history/macro/ind/current_account_gdp/2019.json": "b9b0d2ab3ded1ecc994f0f9f8a2a83240b8c1c1f301317d4d584d248d4757e47",
         "history/macro/ind/current_account_gdp/2020.json": "d097ffc0a86d401c4671123392e20b4cacd536f362d94f7ae411569e8004b314",
         "history/macro/ind/current_account_gdp/2021.json": "60bd844249439f18e0d7b8c9e4f7d2b4675061a4ba2248a7ad38a3ec4255ff00",
-        "history/macro/ind/current_account_gdp/2022.json": "e25d7c59ff4148e370f75570e57cbad17dfb9f59702ab0d32eb6719ddadd1daa",
-        "history/macro/ind/current_account_gdp/2023.json": "8029720b11cd0fa335bed6fc767e3974f82c3284b58478e304ce700144e034f3",
-        "history/macro/ind/current_account_gdp/2024.json": "21a2525a2cadf9067400ea94472fb68858e29404725d3901d79d7826b31791f3",
-        "history/macro/ind/current_account_gdp/2025.json": "8d5f1ec4751b716359f6957113cf77075a64836f03f9a4cbd97725e59bc4aae9"
+        "history/macro/ind/current_account_gdp/2022.json": "221eee6cb9c39c2a26c31de9500171bbac4cf1fbe461f55f17e5c5bf3d06b3c4",
+        "history/macro/ind/current_account_gdp/2023.json": "9e5f5158e78a2122a55916b0f471fd9f91dda9a489e66ac751d20e940b96f869",
+        "history/macro/ind/current_account_gdp/2024.json": "482d1d50bd19b2bcab24ec31da4ca4a35e1e41bdbc63e00bccb6a4da2e8b0e84",
+        "history/macro/ind/current_account_gdp/2025.json": "5c8bbc9041a5435bcf652d4b2e024e50adfd395746299324a02b30d04a193593"
       }
     },
     "macro.ind.current_account_usd": {
@@ -5762,7 +5774,7 @@
       "history_sha256": {
         "history/macro/ind/fiscal_balance_gdp/2017.json": "48a7c03abbd57bde3f50266077828171b3ae9a925f1031d1833d99379b1add76",
         "history/macro/ind/fiscal_balance_gdp/2018.json": "3af30be69ed58e5747e5b3837eb4c777878911304219635ac9b5d8d497a88c34",
-        "history/macro/ind/fiscal_balance_gdp/2022.json": "9dc327dd535e2e02591c1a2b5b80275697cf73eb0c81fff6dac75e4b6dc84a46"
+        "history/macro/ind/fiscal_balance_gdp/2022.json": "30deb81d39715cfdc360d6337cdfab3cc43bcfbdfe0133fe1d6d22d55f28ec04"
       }
     },
     "macro.ind.food_exports_pct": {
@@ -7132,11 +7144,11 @@
         "history/macro/kor/current_account_gdp/2018.json": "80de6c086c7c26eb2c505391488775f8a97671027ef9986732f9f80b186176cb",
         "history/macro/kor/current_account_gdp/2019.json": "8f70dea22108f1f0d1834db903cc1eaf2b92198f9c2e779ce2fcba8320b02184",
         "history/macro/kor/current_account_gdp/2020.json": "8b9b45b4cd656154c6f11814ec673b64e5d3df8aa6155583b30534884c8ff4bf",
-        "history/macro/kor/current_account_gdp/2021.json": "8fe2e17a36131144f7c797ed99042bf8cb54cfbf57c08f589d4cafa170979d59",
-        "history/macro/kor/current_account_gdp/2022.json": "a941b350cfdb2e10a530fd485d4cbfa36365d3ae98dc695a79181c3f50493513",
-        "history/macro/kor/current_account_gdp/2023.json": "fe723af3dc3513f0396f9b930c4689a667bad19036de7e4b3816ed05a0bcd758",
-        "history/macro/kor/current_account_gdp/2024.json": "27f4b51503ca1360b6debd0b7337f06ee4570726dfacc82416bb291719cae354",
-        "history/macro/kor/current_account_gdp/2025.json": "d0a33c6e3dd8c4ca24edc832a0cab023bf8ae47f07891e38949fce1105e9438b"
+        "history/macro/kor/current_account_gdp/2021.json": "4c5688d903a69f30f7ee5a534dac565303dd3342558e05bb557d252522d4ff29",
+        "history/macro/kor/current_account_gdp/2022.json": "f8836a672ddf5ee89ec30e71af4f26cb8d0360edeede71638be7b9b1bf9e64a0",
+        "history/macro/kor/current_account_gdp/2023.json": "a751ff3246e69c8c76462a3f6d819c130d18ebbff76a5eaeee8b50f581dc8d03",
+        "history/macro/kor/current_account_gdp/2024.json": "780122969c4e97e57e5344b4a63fb3407d3c2b912ca6a362acefea51839464d9",
+        "history/macro/kor/current_account_gdp/2025.json": "7a869dc5e019dad03c7edbc59852dbd96eed232a847223fe521ef4dad4db2434"
       }
     },
     "macro.kor.current_account_usd": {
@@ -7381,10 +7393,10 @@
         "history/macro/kor/fiscal_balance_gdp/2018.json": "14d9c4f81202ab1c452360464c7856b353a6942cc73d60461c6f0e60355aff7f",
         "history/macro/kor/fiscal_balance_gdp/2019.json": "4c00f0b6b08ef36ff598694b98c1e90c936348f1513014beddb2e861ea33370f",
         "history/macro/kor/fiscal_balance_gdp/2020.json": "1f1f82c81ecce13ab55a1b6cc6ea46876ea8dc08c7355d7a4b22701758be5405",
-        "history/macro/kor/fiscal_balance_gdp/2021.json": "bc50d88af53b631de9b492c93df250c48cd7248b9b392d74546a53d76b807e1b",
-        "history/macro/kor/fiscal_balance_gdp/2022.json": "269cd0154a80f70e007d4b95eba7a240031a3fe939108207c74700ba5799b20e",
-        "history/macro/kor/fiscal_balance_gdp/2023.json": "d1e39aad8d8b1694475a274f8eb4821e2201f3b41babd8ba3b5455c234cc6208",
-        "history/macro/kor/fiscal_balance_gdp/2024.json": "3a584c9bee52debbf64412a8fe27d68370aa84c23e44b5221dd2b6f8bedfe89d"
+        "history/macro/kor/fiscal_balance_gdp/2021.json": "83a3bdc90b581cd43845748cb67aba063b8f52e6c77f93108dd4a0d60055d0bf",
+        "history/macro/kor/fiscal_balance_gdp/2022.json": "e7a257472cdef39353f66ca4555fcb68bb51bb16107c9ed26ec41eb8dece6a38",
+        "history/macro/kor/fiscal_balance_gdp/2023.json": "df3186325209fc09de4535db52e42b77503c47df06f6ee25333ea3050033aaab",
+        "history/macro/kor/fiscal_balance_gdp/2024.json": "70102df72d4eff0d45d1817554e2d5ad118fff8217c673e4c6bae2b6aa2a32c5"
       }
     },
     "macro.kor.food_exports_pct": {
@@ -7619,10 +7631,10 @@
         "history/macro/kor/gov_debt_gdp/2018.json": "c0ea2768a7c036264304d8eb23f0dbe5ffa5e07c878456077085636a2d1f2a6c",
         "history/macro/kor/gov_debt_gdp/2019.json": "2f661b3bc8218c224b5e6ad209c2f0adae742ecdeee327e5c3238ef590282eaf",
         "history/macro/kor/gov_debt_gdp/2020.json": "df6ae1639b7f444b6ea9e0b191d8c4da9cc1105d1479876bcd4658d19ed78118",
-        "history/macro/kor/gov_debt_gdp/2021.json": "5c2f71145cf9e3a5b0e95941191eeb1ba5e00e66c23e356cdea7dc89e5025ec9",
-        "history/macro/kor/gov_debt_gdp/2022.json": "98f588b116ad7768041efe8505dd89eaf163e3a94beebd5d2c7192149edfaa14",
-        "history/macro/kor/gov_debt_gdp/2023.json": "532dd2a8c6e14159feedbad3ad3dcd6cde8e748ea1815d88b066f1ad8f9aa189",
-        "history/macro/kor/gov_debt_gdp/2024.json": "e2620607e106b4b7992a1f55b10ccbb5d5c841f2d60de1c066da3b8d7dee1837"
+        "history/macro/kor/gov_debt_gdp/2021.json": "ddccb468767dc17570d091507492cc00e8b2ef6840cb5ce9fef05d02c66fdd90",
+        "history/macro/kor/gov_debt_gdp/2022.json": "98704a155c481f4cfa63df6ce95dac1637b4cb55418c7954eb50e3f4a5a9c481",
+        "history/macro/kor/gov_debt_gdp/2023.json": "65fe49522344663528871bfbe049bd57409315cc37f172e2986f970df4a5fd89",
+        "history/macro/kor/gov_debt_gdp/2024.json": "188f90b564b51be6ab606e8b25573e20e3937bff2d2b7101b97be0b05eff2481"
       }
     },
     "macro.kor.import_cover": {
@@ -7943,14 +7955,14 @@
         "history/macro/pol/current_account_gdp/2025.json"
       ],
       "history_sha256": {
-        "history/macro/pol/current_account_gdp/2018.json": "e44a5df130c9106888f3f8cb5b6d3eeb8e54b26eae326910d009cbf71d60a11f",
+        "history/macro/pol/current_account_gdp/2018.json": "2b31a0461973cb1ff99572dd9b15357bea4d42db48a1bab4751f674803842e77",
         "history/macro/pol/current_account_gdp/2019.json": "02b253e60981344ebee6334a30e885124fc004bcc0e7040bf61b42bc843b87e2",
         "history/macro/pol/current_account_gdp/2020.json": "bc9610b728e6329fbd54ebea8a45d71a6fad8fb9749febc0d949b394c4175b04",
         "history/macro/pol/current_account_gdp/2021.json": "f44b45cde17ef81fc0a0dbab40af4933aa3d55a43870e903e6fe1b46e5b18f5d",
-        "history/macro/pol/current_account_gdp/2022.json": "38bebb31371112ebb46efa6a3626fd02e76c46a2beee3389e423e45a7838ed3f",
+        "history/macro/pol/current_account_gdp/2022.json": "a06d08e46e2a09e30c28214b82476d01001c890c68cce2fc1d08fc0d4b1e843d",
         "history/macro/pol/current_account_gdp/2023.json": "5a6af42024746564add206a6c249411efbe7c3166cfe2dbc96460386b0985bb0",
-        "history/macro/pol/current_account_gdp/2024.json": "02346e6047a0c244107c5b213630744b4ed14ee5192ca05a7f613715e9f700f4",
-        "history/macro/pol/current_account_gdp/2025.json": "d8fb4939ded68d7b610ae0b1e09ddd6be830445d970e3296aae715d2a0bc0e05"
+        "history/macro/pol/current_account_gdp/2024.json": "9dde511f77220217f2200320e64c3fd3db13f7dd168298fb5929cdb0f136caed",
+        "history/macro/pol/current_account_gdp/2025.json": "00ab1a2cba850a94211f09a65782e4af1f4d2e79cf10c10384b2c9c6fc507dd6"
       }
     },
     "macro.pol.current_account_usd": {
@@ -8198,7 +8210,7 @@
         "history/macro/pol/fiscal_balance_gdp/2021.json": "518a710400de2c0c796ffbd90d2623e9694486baf1a2bf492b4d2caac0949107",
         "history/macro/pol/fiscal_balance_gdp/2022.json": "a7396d5aa259952d2863f44ae4c415fef6cd598decdfc354f04023385a09da23",
         "history/macro/pol/fiscal_balance_gdp/2023.json": "e3eb587a87d9091ae76ee8b7f18fcc3da8d75bc5eedc8733c8bdef72cc869f65",
-        "history/macro/pol/fiscal_balance_gdp/2024.json": "fa44fc384bf850acb9e533e34922b774d2c4596b79e27545d43c77fe2e67246c"
+        "history/macro/pol/fiscal_balance_gdp/2024.json": "6b1f2c0586d091271a2e52a5d3f60dd675c1a176bfeae3a2c911f3b81300a604"
       }
     },
     "macro.pol.food_exports_pct": {
@@ -9238,7 +9250,7 @@
         "history/macro/rus/gov_debt_gdp/2021.json": "cd3c47ef6a84d1f8b7ab6318a49326e9ca8685c9dc29400a8f401bc47e58c391",
         "history/macro/rus/gov_debt_gdp/2022.json": "9b124b06c89e8638c140169293c5b6ab0677160c239f75d023d245fa3bb50758",
         "history/macro/rus/gov_debt_gdp/2023.json": "80c55df282f21f27942e71c539a724422ef1a3397ed037895e622c5835b7dba4",
-        "history/macro/rus/gov_debt_gdp/2024.json": "95c4b5383dc9e3893bf0fe4b63b203e42b3a96a9e741abb419b1fcce7b9c922e"
+        "history/macro/rus/gov_debt_gdp/2024.json": "d9f362c51d029f405899cc39963a5a446c34fb896c2e3dae3e84c92b463716d6"
       }
     },
     "macro.rus.import_cover": {
@@ -9554,7 +9566,7 @@
         "history/macro/sau/current_account_gdp/2022.json": "05e8c83f71fc61bd7b1a8090be3077d808812791abfb46bac93da07085283080",
         "history/macro/sau/current_account_gdp/2023.json": "5722b3410de2b79a64d5c5e4333466bd4c6d0dfd5d2686ff952ac369282ef919",
         "history/macro/sau/current_account_gdp/2024.json": "45840f4e0c73faebfbf594c8c7d85fcf66f830022bc292878fd0ac74a10c6079",
-        "history/macro/sau/current_account_gdp/2025.json": "7510fd80b26a34132586e9a9fe1be189cf4a7d23324d996542da8661d4d2e948"
+        "history/macro/sau/current_account_gdp/2025.json": "670ae816440a8cb547219881ed5cf3fa7260fe6d54b5600e0a737f761d699db9"
       }
     },
     "macro.sau.current_account_usd": {
@@ -10375,8 +10387,8 @@
         "history/macro/tur/current_account_gdp/2021.json": "f1ff21aae52c7123038d7841917005d8f2644dbf5a32f4575448fe392add687e",
         "history/macro/tur/current_account_gdp/2022.json": "04106c869f8f4b6f2de7eb8f295fd0ba91c2d08e1f65556d552840af79405f65",
         "history/macro/tur/current_account_gdp/2023.json": "472a55505af712972b359c9ed93bd9a9dce305d465fc13d54c0bbb39f7e42837",
-        "history/macro/tur/current_account_gdp/2024.json": "5de9353db5d8465e13008464e8c6934d8d9e0dce0ab51b331e35fc2321582004",
-        "history/macro/tur/current_account_gdp/2025.json": "bd702994409e8eba189afe361681457c8fdc0346ad451950cdd9090f5bbc6eff"
+        "history/macro/tur/current_account_gdp/2024.json": "d224ce155cb2e4341c7f8e7432d07aa86fdc82f0d8bbb0060c1d7ae798930afb",
+        "history/macro/tur/current_account_gdp/2025.json": "517a50df9a010bce2a92aeac0ecd63307e06453bed43f2973a71892c1f244b29"
       }
     },
     "macro.tur.current_account_usd": {
@@ -10630,7 +10642,8 @@
         "history/macro/tur/fiscal_balance_gdp/2021.json",
         "history/macro/tur/fiscal_balance_gdp/2022.json",
         "history/macro/tur/fiscal_balance_gdp/2023.json",
-        "history/macro/tur/fiscal_balance_gdp/2024.json"
+        "history/macro/tur/fiscal_balance_gdp/2024.json",
+        "history/macro/tur/fiscal_balance_gdp/2025.json"
       ],
       "history_sha256": {
         "history/macro/tur/fiscal_balance_gdp/2017.json": "4e37d59282f301a9adf83397634367a99696ff4dcf4637ec109edf6f0fb4c27a",
@@ -10640,7 +10653,8 @@
         "history/macro/tur/fiscal_balance_gdp/2021.json": "9559878ef8215ba66a5409051774f57dcf7c7304dc41ff5e2e59e689ee38d096",
         "history/macro/tur/fiscal_balance_gdp/2022.json": "489d7b667e677a391cc9ecfc9d885e5814e80ffcf089bc32fed41c3e9b8f2a3e",
         "history/macro/tur/fiscal_balance_gdp/2023.json": "38db76a392902d6bcc9641641f7508fa5501e03b41bcf0afdb5b2a8455f049ab",
-        "history/macro/tur/fiscal_balance_gdp/2024.json": "09f83d56e2f64871007157c9b01a463a4870a76fee79ad0c35fe10694522c24d"
+        "history/macro/tur/fiscal_balance_gdp/2024.json": "beaa73aee739bca2f30ec0e0f8fb5fcb581716d96da1c062e652d7c5fdbbe1a1",
+        "history/macro/tur/fiscal_balance_gdp/2025.json": "25afe383986a14265f9b4d0dabbb13a30cdc2ce9c16c0141eb50fd749ce76cb2"
       }
     },
     "macro.tur.food_exports_pct": {
@@ -10869,7 +10883,8 @@
         "history/macro/tur/gov_debt_gdp/2021.json",
         "history/macro/tur/gov_debt_gdp/2022.json",
         "history/macro/tur/gov_debt_gdp/2023.json",
-        "history/macro/tur/gov_debt_gdp/2024.json"
+        "history/macro/tur/gov_debt_gdp/2024.json",
+        "history/macro/tur/gov_debt_gdp/2025.json"
       ],
       "history_sha256": {
         "history/macro/tur/gov_debt_gdp/2018.json": "340b3b7840363b6193c1fad4cc39130f80202b2bc69a026b3919bbd15cf5d19f",
@@ -10877,8 +10892,9 @@
         "history/macro/tur/gov_debt_gdp/2020.json": "92e5cb31276f9dd2e569682a985d9a6436447043215398d420157ce61302993e",
         "history/macro/tur/gov_debt_gdp/2021.json": "c8c2b454ac14c0d49d53f3f1e831729ea4c4bd0e1c11a58695cc6c6d26b28be7",
         "history/macro/tur/gov_debt_gdp/2022.json": "504cf78de8b74251779fa6d6a34ee9ddafca398dee441442450988ad50e8fa85",
-        "history/macro/tur/gov_debt_gdp/2023.json": "9b16f957f03752724fc09e480eef16bc4512197e10a376e9b5c63f52494d5f92",
-        "history/macro/tur/gov_debt_gdp/2024.json": "ac173e37e4968b0be91ff5f6b62900838432ae59815c2412c0d7d6c7f46d791b"
+        "history/macro/tur/gov_debt_gdp/2023.json": "86a3b25844b1899b81d843b639cbc9efaa61896ffe8ccfbaea3e2d48cc9dbbfa",
+        "history/macro/tur/gov_debt_gdp/2024.json": "0eb3394afb0971c1aad6886e21cf63ef99a9a700b89901a708f79af39c752267",
+        "history/macro/tur/gov_debt_gdp/2025.json": "ad8941f1962f68e80289736c767541197ea30614edd3a2766b1fe5c0e525bc33"
       }
     },
     "macro.tur.import_cover": {
@@ -11432,17 +11448,19 @@
         "history/macro/usa/fiscal_balance_gdp/2021.json",
         "history/macro/usa/fiscal_balance_gdp/2022.json",
         "history/macro/usa/fiscal_balance_gdp/2023.json",
-        "history/macro/usa/fiscal_balance_gdp/2024.json"
+        "history/macro/usa/fiscal_balance_gdp/2024.json",
+        "history/macro/usa/fiscal_balance_gdp/2025.json"
       ],
       "history_sha256": {
         "history/macro/usa/fiscal_balance_gdp/2017.json": "0256c2cdabe3af7ff22bc48caf81a70057719ea44fdf5a3055d8119fc1d99799",
         "history/macro/usa/fiscal_balance_gdp/2018.json": "1c54fae7e0d2270af49ab10f035b158b56c6e5c3c7c64597760da05f844886b4",
         "history/macro/usa/fiscal_balance_gdp/2019.json": "30522f58ab0cf9991dee7277a5efbef2dfa2f2cfba06f395378b1ff78172bd04",
         "history/macro/usa/fiscal_balance_gdp/2020.json": "7a6e3c90e9d310b3d4618b2c266fbaa3d1f194fbf22bc2ba032e5d37f2aa1f47",
-        "history/macro/usa/fiscal_balance_gdp/2021.json": "3fa525c08e878d1874e76297f24b84887009c1249523b4e05e0eba14970992d4",
-        "history/macro/usa/fiscal_balance_gdp/2022.json": "c8186536c080156d49f968de166f03e0f8fbda4ea46e352a9ad25a479018b7bb",
-        "history/macro/usa/fiscal_balance_gdp/2023.json": "fe063816b642ca56512b53d263f0454188ab0b36554bf15c3cd2383a5b7da3a0",
-        "history/macro/usa/fiscal_balance_gdp/2024.json": "2ef0608d4a6be453ee3138d814599e2006873ef3365c2b36b8f4a5f0e0d7cf88"
+        "history/macro/usa/fiscal_balance_gdp/2021.json": "533ade2f8dcfdec94611e6711e7bbef451606ab82471ed8c44b059ff93e95e65",
+        "history/macro/usa/fiscal_balance_gdp/2022.json": "f0d09166a19722bd3e8495d1726889b00cd425b6bc3bedcc59bde6f41c1dbd46",
+        "history/macro/usa/fiscal_balance_gdp/2023.json": "0dd47834e7f4fe2374c9a52f6fdf30c44953d703661ad671bf70fd51aaf99242",
+        "history/macro/usa/fiscal_balance_gdp/2024.json": "d595de0e662d8cb48ca320ab3ad852da38c418af61cc3ee2a26a260e80717c5a",
+        "history/macro/usa/fiscal_balance_gdp/2025.json": "e06616fd2133b8da27ab30ee098fad9f921cee137eb97d017e57fee2e1401850"
       }
     },
     "macro.usa.food_exports_pct": {
@@ -11671,7 +11689,8 @@
         "history/macro/usa/gov_debt_gdp/2021.json",
         "history/macro/usa/gov_debt_gdp/2022.json",
         "history/macro/usa/gov_debt_gdp/2023.json",
-        "history/macro/usa/gov_debt_gdp/2024.json"
+        "history/macro/usa/gov_debt_gdp/2024.json",
+        "history/macro/usa/gov_debt_gdp/2025.json"
       ],
       "history_sha256": {
         "history/macro/usa/gov_debt_gdp/2018.json": "7f7b5243096f49032afe2ca579e7b66db6de7e61c90b52319fb211a5b385f72c",
@@ -11680,7 +11699,8 @@
         "history/macro/usa/gov_debt_gdp/2021.json": "f4c2ce38daacd84ee334182963185b0485b98576292f2a76e18071065401d853",
         "history/macro/usa/gov_debt_gdp/2022.json": "715dc1e09bcc04988e0f0ee3ddb7b5c882957b173913ff4fe3d811f5db9c41ae",
         "history/macro/usa/gov_debt_gdp/2023.json": "a4abb53dc79b48e3008cc81c77ffe83f1ff7ab16fe714db778c5f991b63f893a",
-        "history/macro/usa/gov_debt_gdp/2024.json": "80840c888259c86975eb9d82fe24af614122f7e23fe6cb737a6789feee4e5430"
+        "history/macro/usa/gov_debt_gdp/2024.json": "ff7e771ed4567e36791f3ab361628724c86f5b0395a893bbc1f7d440d6ad2098",
+        "history/macro/usa/gov_debt_gdp/2025.json": "1362b6330629ba647492753e7ca8e6036d4f152feb9441a9d32511d7a90c4b7a"
       }
     },
     "macro.usa.import_cover": {
@@ -11937,7 +11957,7 @@
         "history/market/abb/close/2023.json": "c22b600482862a46de6eb25033c1461ac67f2f618388281678087b060bffc585",
         "history/market/abb/close/2024.json": "df477b62f3b8c5385098475618da659e69070cb35dbc33d7eaa8ef0aca78b3aa",
         "history/market/abb/close/2025.json": "3164e7f577d756872898d1251333b423c48dc2b87b1c4f59007109edcf6448d7",
-        "history/market/abb/close/2026.json": "6d75c5a15662bc0c567ffd6f520c9e8f5401a8c9d8fbf0233163462a05c508a5"
+        "history/market/abb/close/2026.json": "bdaef1f968a7474e9542fd496d7c2a88bdf508d130f0940b95e1f9b32a90feb4"
       }
     },
     "market.airbus.close": {
@@ -11962,7 +11982,7 @@
         "history/market/airbus/close/2023.json": "b27cb3afaa314adc9b1c57212e2acec795be664f331ed4a3b785324b129dd73b",
         "history/market/airbus/close/2024.json": "c658d729627e14c6686c114ad0de5d488b66bc469eef5d57d91ddc56d7e3f7bb",
         "history/market/airbus/close/2025.json": "73aec8a7fb0d9b251e145c6bc1c92164787f0e4122763e6727690c4475399696",
-        "history/market/airbus/close/2026.json": "0b27e27d3959578c99f4ef23ff36fa054fe902ca2b3cdc12e110ffe28ab1d09a"
+        "history/market/airbus/close/2026.json": "9585ac5c76eb543375ea96f668f4ac7d94cfac7be1fcabf5c4278e8d3c5fe030"
       }
     },
     "market.alphabet.close": {
@@ -11987,7 +12007,7 @@
         "history/market/alphabet/close/2023.json": "0713f345773b21b589fbf236e20af5bc6638f581f29c0b5391c768769d012b8b",
         "history/market/alphabet/close/2024.json": "5c238dc64650acc148e65489ea2f7dd5c19c4dc1e74f7a84610de3e5ac989d83",
         "history/market/alphabet/close/2025.json": "4345dd82b88de38ce425868e7a5ca5ee6cd30adbf9fe8cbb98901869ca6681fc",
-        "history/market/alphabet/close/2026.json": "e1ccb0fa3877a8bfb2ed3d4abc6810f626a47b11a7939a6baa6c64d1e1cfe067"
+        "history/market/alphabet/close/2026.json": "d1d018ba08f3aa9b92c13cbf61de4baaee09973cf789dfb1a319cff529b25172"
       }
     },
     "market.amazon.close": {
@@ -12012,7 +12032,7 @@
         "history/market/amazon/close/2023.json": "01df497ca67178546c4aa3014a7c001f9c2f600fc8ca462a2f29198465cf950f",
         "history/market/amazon/close/2024.json": "5fac3c7b856f2beb36e8ee7ddcc0e182f3c0ab13e9aee0dee0bf698ac8fa4050",
         "history/market/amazon/close/2025.json": "14448af2febd801253525eb195932bb386f8a8d60d1603fff5cd9358dd7ef3f2",
-        "history/market/amazon/close/2026.json": "861035e065f44748594d23801702bfae5bc4c53b371fa1daecce43ef3ea87689"
+        "history/market/amazon/close/2026.json": "e89cd20b0fc881701ffcd0ecdcd178c757f2b2c542ce218dfdd56b32e23d372b"
       }
     },
     "market.apple.close": {
@@ -12037,7 +12057,7 @@
         "history/market/apple/close/2023.json": "a88a883fb8ade6314ec286c09e5e36319b90efd35e6c8ed2449101e35c4ff316",
         "history/market/apple/close/2024.json": "00a6d7ca789e1245d5b2c25e5404208f6324898d53d97d888e8ab21f186e3658",
         "history/market/apple/close/2025.json": "a2a072637b3d406861b7985bb83945c6c25e3afe32207bee0033ef8e24e5d9f4",
-        "history/market/apple/close/2026.json": "5c9c6b7c24cd7dcd5dbca8b215575fc61c27003d28eb2b63a1b0bb1b7c20b349"
+        "history/market/apple/close/2026.json": "01a52ff6ede804747968de5c269c6fe6938370671ed163d9428c299d83cbf553"
       }
     },
     "market.asml.close": {
@@ -12062,7 +12082,7 @@
         "history/market/asml/close/2023.json": "e47c6a0c6058ebfb577ce4509d1f3e1537e35bd3fc58c73d2bea881fba89f88c",
         "history/market/asml/close/2024.json": "2c8a489295fc556e5cbf69fb21868cbec4560d67dccaf48030e4a4277da6f740",
         "history/market/asml/close/2025.json": "1d9d9a8e535dee9405367fdf86a6558454f496687880098219981f9ad19d8188",
-        "history/market/asml/close/2026.json": "64fd016bfa06f9b98ec30dbe7e5e62204f33a31772d6fd418b96b72e3ca79e3e"
+        "history/market/asml/close/2026.json": "370fd13cd42155e1a85b07b71fc9570ecf21ac602398e90d2ecf3dd4d3ccd961"
       }
     },
     "market.bae.close": {
@@ -12087,7 +12107,7 @@
         "history/market/bae/close/2023.json": "e06d04c127c9549684a92f3dcb08caee4e7ca12f1fd36eb61544824e5fe236f3",
         "history/market/bae/close/2024.json": "d3f9a19ef0998c7cafa0dc4dcc0248fe04abb213266b7517cf257f47c7fbb09d",
         "history/market/bae/close/2025.json": "c8e690d2fc7b4719a9fccb5d6ff1da58cd5b09188ca67d7dd6dacd5514ba0428",
-        "history/market/bae/close/2026.json": "8d4e9dbde14754c720ef52805190c9637e976fea8fb3cb0456c94c9e5803819a"
+        "history/market/bae/close/2026.json": "71a1ef24b22982eb7099f7b649f7f315b40faade7ced52a7c5c4b180b494de64"
       }
     },
     "market.bharti.close": {
@@ -12112,7 +12132,7 @@
         "history/market/bharti/close/2023.json": "6c503525feb11008a3361475bece11ed50c6b6ffe630d57e2bb4ea1decdc113b",
         "history/market/bharti/close/2024.json": "6e3e702e83a70c331a3b5d09882c2658c43c0147bf05b5bbfe011b929ac7eca0",
         "history/market/bharti/close/2025.json": "df537a71602cbf5216d44a34e214db8c5dbcbb58b752e40e62c7270c7340ca54",
-        "history/market/bharti/close/2026.json": "19280b5a327eb2c9b200742a0aec5b97a27c8ca91637cae1bae4eefc1d1688cf"
+        "history/market/bharti/close/2026.json": "d19ff9ddd6958c41817d8051ca2075f387738b6d7a17ce07c19c1261e24f8fba"
       }
     },
     "market.brent.close": {
@@ -12137,7 +12157,7 @@
         "history/market/brent/close/2023.json": "c60113e8fb5aaea877dcbcd02f41821e710eb134e85411574ff94741f2adfe1e",
         "history/market/brent/close/2024.json": "4552f2f947c1f0efd715dc346eed1ec4087c4bd8b61985b80d307a9a8a9b89ca",
         "history/market/brent/close/2025.json": "318df6aa4a79fa90094bfa1fc95183367a8c82039dac6fe192e5c641e976f539",
-        "history/market/brent/close/2026.json": "6c583a7eabb7da6334fa754f225f024630f54d84f0d2c119f12b3be3de7a467b"
+        "history/market/brent/close/2026.json": "fcedba14eebab644323d403516567a0e9940cf7eb0cb199e6466a228a6c68e96"
       }
     },
     "market.broadcom.close": {
@@ -12162,7 +12182,7 @@
         "history/market/broadcom/close/2023.json": "9127fd99e1ed39a0175bf940e004b35d19434ba768332b7646365f4c7bb2a8ea",
         "history/market/broadcom/close/2024.json": "47ea8da4eba42a79f308bec36d671c4613911eb4a3e994b27d94e92f077abbe4",
         "history/market/broadcom/close/2025.json": "2e90ed96df6840428c4a32533a26b3ef3921a5a58d55637dfe6479a55ede572c",
-        "history/market/broadcom/close/2026.json": "ff5244996d2e694fd59b7e44e7dd81f46b323218184fb0eb170b45790fd161c1"
+        "history/market/broadcom/close/2026.json": "4a9c9a26be0dc2b0156e94dd78fe0b1fe5b5c7a9446926f2287f91c1fad019e6"
       }
     },
     "market.caterpillar.close": {
@@ -12187,7 +12207,7 @@
         "history/market/caterpillar/close/2023.json": "15da6c822ac1fd2c5cb112effdee4717c19e184cd7348100f04b7a3984ffb24e",
         "history/market/caterpillar/close/2024.json": "4116422c203e292ae039350daf0bca67516df2371cdcb1ea60de3726a2eb47a8",
         "history/market/caterpillar/close/2025.json": "7aff69e0e0770575736bcb661cf39f1aef5d873065d4b408c21d4e274485a1f6",
-        "history/market/caterpillar/close/2026.json": "78ef133ce72d1bdc0374f3a3bf9b27bbe9d98f3d3ed21ed6332ef1840f39820f"
+        "history/market/caterpillar/close/2026.json": "1542dca9e54eb95998cdaa339a9ff72dbdbbb965712dbf36908bf52a039655b6"
       }
     },
     "market.copper.close": {
@@ -12212,7 +12232,7 @@
         "history/market/copper/close/2023.json": "3fdcd108779ae13990ded31880fa4648169db89be3293129c98a145c2420bd83",
         "history/market/copper/close/2024.json": "f3d80bc8ed702edb8f51735ae5807145fbd7d29c6a9d9eabeafd622b937b5974",
         "history/market/copper/close/2025.json": "69e8099156e5a9a7d3aeb46bdc57b27cce7be56faf87d1064935e1744507917e",
-        "history/market/copper/close/2026.json": "f7a4f54a9ccee4e5794d9282c261b274cbca7edc8b8eb3effd9597d252e4f100"
+        "history/market/copper/close/2026.json": "92d4432970a1b6c621c6c88a53ae940534feab4e610b4060d83817396a8c7cdc"
       }
     },
     "market.corn.close": {
@@ -12237,7 +12257,7 @@
         "history/market/corn/close/2023.json": "1095a88a99ccc66e6203eecebe0ad0a972fe168e686bbe293c750c306e6fd2fc",
         "history/market/corn/close/2024.json": "bf7cc3653acfb50da942264c01238d709711d32b57dccca1f9eddc519e3a1d6a",
         "history/market/corn/close/2025.json": "6fc19e8a59a5c83b560400d907ba045395fbac4029af8476c47dc28c12275822",
-        "history/market/corn/close/2026.json": "f9b31ea00cbf9217adda0f1e9a60f964b7ad8f57d1d188dfbce03ea4c265fda8"
+        "history/market/corn/close/2026.json": "57a8f1906b728ffd0dd8a5b7ab44082516370ee905aa1cfc2ab1690aa763a4af"
       }
     },
     "market.deere.close": {
@@ -12262,7 +12282,7 @@
         "history/market/deere/close/2023.json": "8c6e5ec0cb1ff7e3b7a35b8b53187ca892f796503b4f55c70d17907c38714087",
         "history/market/deere/close/2024.json": "d767e35dc8009de1b2b1fd7f295da35e4fc034910c6b6984605c95cae8934ba3",
         "history/market/deere/close/2025.json": "d5a1318ef306982adc3e03ab31aa6611a7864a2887c6f300ea12c0b4ecfa4491",
-        "history/market/deere/close/2026.json": "6fd69e2d9cdd7c0e651b5390f04a73a48381da40334ca200ae3ad3987bf759bf"
+        "history/market/deere/close/2026.json": "fcad4a22a683ca2d6b2db8c2a14680720da1fdf5abec93375ea281bcd54a8246"
       }
     },
     "market.ftse100.close": {
@@ -12279,7 +12299,7 @@
       ],
       "history_sha256": {
         "history/market/ftse100/close/2025.json": "e1d5b773fbc9914105cbf8b11724c015c6ededa45cf4ffec0fac973738f1eb82",
-        "history/market/ftse100/close/2026.json": "8a5c0f76294c89da0283b2daae932d18f0205e358c2fe8a2aa452afd5133b0c6"
+        "history/market/ftse100/close/2026.json": "b129b22b15bdf7bf829464c4981a97fdfae030a693120e82b483111e02bc8ff9"
       }
     },
     "market.generaldynamics.close": {
@@ -12304,7 +12324,7 @@
         "history/market/generaldynamics/close/2023.json": "23ea29674580dc972b8525993491278bd3a0d9acfa3faf0305de176db406543e",
         "history/market/generaldynamics/close/2024.json": "6e1863ebfbb03778bd14a2b4927795abe55f728110744c5815d696025af69d19",
         "history/market/generaldynamics/close/2025.json": "5b3c8685e23e69bdfa9755d21e162f106d77509c560453619f75a2277500ee00",
-        "history/market/generaldynamics/close/2026.json": "efc5e2c0bbe29cef9a25af942519d1eaa4239f2f7c8af874d340176031fadc95"
+        "history/market/generaldynamics/close/2026.json": "43b24ccad58cc354ed2f1dba3ed853ae1d3b1c777e772a519f6d88eca8f72e68"
       }
     },
     "market.gevernova.close": {
@@ -12323,7 +12343,7 @@
       "history_sha256": {
         "history/market/gevernova/close/2024.json": "bcabbc37c0c6bc545c380ee7884bfa5e478777874c52e1fa3e6a8cf7c48157e1",
         "history/market/gevernova/close/2025.json": "3d04e910744cf89ae64a1ee829dcdc2e9e8835a61a5feb000fdc57141b278c2b",
-        "history/market/gevernova/close/2026.json": "1573f02f086466a76139048b1c47546af585ba72b49df9b45e1696c4a13f648e"
+        "history/market/gevernova/close/2026.json": "d65e6852f8916c3b39b1ed04850425112a7dfb7395a810f314ac3d5da8fd5800"
       }
     },
     "market.gold.close": {
@@ -12340,7 +12360,7 @@
       ],
       "history_sha256": {
         "history/market/gold/close/2025.json": "85558497cf60c6d6925160f01c402f667c23969f54ab4874c8e1ed4c3d59a1fb",
-        "history/market/gold/close/2026.json": "d770334100c504bc5355c2baef2b97559fbff719eb3748fbad3a5377425cfe0e"
+        "history/market/gold/close/2026.json": "4d1c2a744478e4a13907f7a1ed37cb555b62e54e236e675a94d220ccfc33da74"
       }
     },
     "market.hangseng.close": {
@@ -12357,7 +12377,7 @@
       ],
       "history_sha256": {
         "history/market/hangseng/close/2025.json": "887ac9917a4ea8fab51cc304aee5dd5a1b8a5e88c303b1d75efabe586af96992",
-        "history/market/hangseng/close/2026.json": "209b69542ed63310d548056e034313b030e6fcfeebfb3340f44412a0cb00f28d"
+        "history/market/hangseng/close/2026.json": "02f5673ea2326d65439c9ece55b9de0316ed8eb6b0fbbdd246b7035f41079897"
       }
     },
     "market.hdfcbank.close": {
@@ -12382,7 +12402,7 @@
         "history/market/hdfcbank/close/2023.json": "f771909ad896c3e18880682e859567e5f05d671aa7563ffad8be048e4fb47ac6",
         "history/market/hdfcbank/close/2024.json": "a890de971a33e2739a2b3aadad0c04729e4b2d45d99bfb797a371dbbabae2aea",
         "history/market/hdfcbank/close/2025.json": "7fa189eaa3c797c820de44d008e83002e23849498d83d862dfcbaa08191f04e8",
-        "history/market/hdfcbank/close/2026.json": "c22ba3d5c2984bd8f646e6d4d7c275a6d2561eda0bc48eb7db18550ea64df644"
+        "history/market/hdfcbank/close/2026.json": "516a61275291334f0518351b1f68eeb927ce6b16f8939817da329923559ea61a"
       }
     },
     "market.honeywell.close": {
@@ -12407,7 +12427,7 @@
         "history/market/honeywell/close/2023.json": "3b7eddbee46525659102f59368a473a7395542a2fa4fe307e3305d707f94de99",
         "history/market/honeywell/close/2024.json": "3081d9586bc9766718b47d32d6a634e1eb04bbfc06f3ce9c6b313fe8247dee00",
         "history/market/honeywell/close/2025.json": "66eb911c125d7b440567425360d57d6337375dd3de98fd004a95c6a2c000f390",
-        "history/market/honeywell/close/2026.json": "91c9781daa4161dbc0474aaa38a1b6bfa40ce19052c522dcef81e9ed28e4808d"
+        "history/market/honeywell/close/2026.json": "2d6c34c32d41c84f69bc0854c0ed0b693f1505fb842e04111ca18f74a46210df"
       }
     },
     "market.icicibank.close": {
@@ -12432,7 +12452,7 @@
         "history/market/icicibank/close/2023.json": "fdb49f561b86625af123afd17d65f066a330117e6eb7bdf701314755a73731b6",
         "history/market/icicibank/close/2024.json": "3fe91bc9682f0cee2bbf66261f20cd614045f101adb79168e1b28675bd3a7301",
         "history/market/icicibank/close/2025.json": "3130571737a130ef793a9cd0e77cb16430d23f0c50ba42ae9eb5df5ee6ec031f",
-        "history/market/icicibank/close/2026.json": "04b32f2587df43f61242751a34646b9d94718425bbd989a2b6b228875bc764a5"
+        "history/market/icicibank/close/2026.json": "4cd8265cf221f66d3984c4074a6d4346cc5d4192bf66cfecc117a9cc7f66abfc"
       }
     },
     "market.infosys.close": {
@@ -12457,7 +12477,7 @@
         "history/market/infosys/close/2023.json": "433103e05ef591c182e597202c791e60336ecea4d6bddb26b8e36fc5a2979e32",
         "history/market/infosys/close/2024.json": "a34eabd5dfb678dfa1b5c07a204ae463f56bb492384b8b11151cac3b7a772631",
         "history/market/infosys/close/2025.json": "3451ed1d619ccac4b9ddd8e3af5b2b92bdf7b3d8d99a615cacbc551f8210394e",
-        "history/market/infosys/close/2026.json": "f5161274aa26c1a40f22778f2ceb91c7ff1f8745c385229baeb0005752bd8c40"
+        "history/market/infosys/close/2026.json": "8e2662888038bf2078af7393e9c0b46ab4d319fe1237e5dc30ac07858e4af039"
       }
     },
     "market.leonardo.close": {
@@ -12482,7 +12502,7 @@
         "history/market/leonardo/close/2023.json": "8926c38a260d418fd463e0396651a4152d030c560654972c5f4ee1b5bf43799a",
         "history/market/leonardo/close/2024.json": "d7b8018a7f7bf14462c5d63892520b5623ff4ac818157b6d1f3ccf9b9b178f84",
         "history/market/leonardo/close/2025.json": "35ed33dcd21ebc2daa0778d6f5d09762c9fe83d0c8c8323fed7d1fb69dd3be6d",
-        "history/market/leonardo/close/2026.json": "08df9f09b737fd8da6f5f9f4ff9f9f0314b92e4029ae50a0eb6d8aac2b72986b"
+        "history/market/leonardo/close/2026.json": "789ef054b783c69e4c437d0723a1c746bd963f3454bfc04ff84fe130b0356c2c"
       }
     },
     "market.lockheed.close": {
@@ -12507,7 +12527,7 @@
         "history/market/lockheed/close/2023.json": "7ceabcfb30ce793ec9a5e9847cb4eaefe2bf5342047c67b1dc11bda3e7c2f7fa",
         "history/market/lockheed/close/2024.json": "dd4d91846ae756f7e4c7e6d5c0421f1ee8d55ebef8f1e8dfc7fed001ff2b2199",
         "history/market/lockheed/close/2025.json": "65766b708104bee4780bf1238f6df2d975fcaa3ff5d29e0d86af399cc73b0284",
-        "history/market/lockheed/close/2026.json": "da34da459a1f565e1dd6a882a8d8a57bb49bf1f16529304837fefb25f7e24143"
+        "history/market/lockheed/close/2026.json": "fde5598e8f5a59789fa696f5173f778a08eb1d470d6b1643e3127d390cc6b9d4"
       }
     },
     "market.lt.close": {
@@ -12532,7 +12552,7 @@
         "history/market/lt/close/2023.json": "a46f671a9c005986045be22543a80a886281f7abf4ebba639f7afb34accef8a2",
         "history/market/lt/close/2024.json": "2c9844f428a982de222dfe164174441db0d190e029126101cb146c777d9b2b32",
         "history/market/lt/close/2025.json": "2497fd7141dfca54df0e01dc62c9369995e8c806a315b97f5e6675a51a9199a7",
-        "history/market/lt/close/2026.json": "415179e7100dc1949b0825e04461073b5938f856a1050b216b841243956bf7b1"
+        "history/market/lt/close/2026.json": "2ea23b9c9e09b35359c0bbac239e51e91cb720bb726d8516d874e23bbe7de6d7"
       }
     },
     "market.lt_heavy.close": {
@@ -12557,7 +12577,7 @@
         "history/market/lt_heavy/close/2023.json": "d3b008dc1ef32526f67664866eeddd0f7c0df4fa1e32581c2d3d2dfc027a91a3",
         "history/market/lt_heavy/close/2024.json": "d8c37c5cba47db48525be2ef68b96993715bd6c84bb6bca75d9d271dff4f8ee4",
         "history/market/lt_heavy/close/2025.json": "cbc91aac77cbb1317cce88dbdb110784f046dda18b5f8aefe0b8ba5dad0ec6ad",
-        "history/market/lt_heavy/close/2026.json": "deff55474c76c00dab027c413c86bc4f3f74dbdf572d7c236c50dcf741e2f727"
+        "history/market/lt_heavy/close/2026.json": "93f4a155ea03a0e7451c6bbaa08f9e44533b38cdd77a8cacee2fa257130dddf1"
       }
     },
     "market.lvmh.close": {
@@ -12582,7 +12602,7 @@
         "history/market/lvmh/close/2023.json": "fb03cfb94e249992b0c72e3b7a06c38958b0715efc07881e30adb46c7233bb72",
         "history/market/lvmh/close/2024.json": "e694d0e8d33f01f6b6f4bac3393f666053e1883c4948f444996878595eb6a45a",
         "history/market/lvmh/close/2025.json": "eeadf315c2c82b8f57682bd3bf2cdd75ae20fe116d9c1a6c40b615ab7fdc32b1",
-        "history/market/lvmh/close/2026.json": "b3c4ae6af985388932406298f41afa10e1f33b12450214ae5def74b4dd2aefaa"
+        "history/market/lvmh/close/2026.json": "98517f0e9be55d381463bad4f7113d729003727583a7e0abf8495b4598578dd1"
       }
     },
     "market.meta.close": {
@@ -12607,7 +12627,7 @@
         "history/market/meta/close/2023.json": "1048e651a1f90cdef68c27483b5158f7487c2de4fba20230ffd052022042bdcd",
         "history/market/meta/close/2024.json": "204ee5bc2d9cdbc116bd17ba84229fd2268c300b5222347b452f8ece19fb13dd",
         "history/market/meta/close/2025.json": "c65e4d1338863ad44a3b4a96d4956c1b3200c741070d76b52c4ff117ee0f9468",
-        "history/market/meta/close/2026.json": "cf22bbc3e91f76404c28c3599fcadadfdf9f9af745466eba33387c0d8863f976"
+        "history/market/meta/close/2026.json": "3c87c87a9b7e4403880f21c451c978be3f37828f0090c4a1821e3237bdcba01b"
       }
     },
     "market.mhi.close": {
@@ -12632,7 +12652,7 @@
         "history/market/mhi/close/2023.json": "cb1dac092ce3f8ebc5dd1f65c7f827d370b2d85c82849f4fd045210952aa7e63",
         "history/market/mhi/close/2024.json": "8c318b71095a824188a5d9fa927c9fb17d01a6484f8d1a76834a0f00aa1fe65b",
         "history/market/mhi/close/2025.json": "74b4d705163512fef675a93e4e51230f2582b6fad03b09c733430b847fae1839",
-        "history/market/mhi/close/2026.json": "203de1b0e3d6a78ffbba635aed2dd33430f6490b67190e93321ec4267b483b3a"
+        "history/market/mhi/close/2026.json": "2f59124c3d88b091ac157881814028111ca8669279b210a4d1a1d1d99f21f05b"
       }
     },
     "market.microsoft.close": {
@@ -12657,7 +12677,7 @@
         "history/market/microsoft/close/2023.json": "0418484e968a08281d7dc7edd4f4d98c51b920c81a96dd0d425bdd437935b132",
         "history/market/microsoft/close/2024.json": "480c9162fc7ee45c0633a55cb9a12fc18f559da9faf39cb13ff9560f5ff1c334",
         "history/market/microsoft/close/2025.json": "33e9a9cf087cb6703169937a17bc4e65b1fccc596180f35213154902e02c1e92",
-        "history/market/microsoft/close/2026.json": "4a7bd9b2fa4168f7b18fc76f7a98a1fcb8d378c44461b5a3294516b25fbbd2c2"
+        "history/market/microsoft/close/2026.json": "df684d43ce8a00da2da6a32d93aa12f6888ddcf552d2314bbaa9ea4ba119aaa6"
       }
     },
     "market.nasdaq.close": {
@@ -12674,7 +12694,7 @@
       ],
       "history_sha256": {
         "history/market/nasdaq/close/2025.json": "92c496de4c90263ac1fbe23092cf2ce6aa92d8c13df9781e0e6cf4d3e8259c20",
-        "history/market/nasdaq/close/2026.json": "3302b8c6ed2ffafdbea15e6afaa5b5c2f8d7d4b916cf7c15d1abca7e02ee1c9c"
+        "history/market/nasdaq/close/2026.json": "12924a83811241624fbe811b749c81a8b5b651f8ce6b2bc6db96b297b09e48cf"
       }
     },
     "market.natgas.close": {
@@ -12699,7 +12719,7 @@
         "history/market/natgas/close/2023.json": "3d79747164f17eb75ba6b8d526c7b6638424a875c8895fefaab4052cc06cb141",
         "history/market/natgas/close/2024.json": "6b8699a79c058a363d2b7663f1049f8859c840ac9fc40b2145faa0673622f9e6",
         "history/market/natgas/close/2025.json": "05b5ccba3a9fc8a27757e8a2cb3ec6a7180093949d26ce0efb98aa6cdadebdd1",
-        "history/market/natgas/close/2026.json": "a622156ee5a0461410676052a32aa1c4fc716160b66f6e5099a155f92c7a1583"
+        "history/market/natgas/close/2026.json": "931e7aa1415c03ac3807961013032dfe6812125eff9dc46ae2ee138160dbc764"
       }
     },
     "market.nifty50.close": {
@@ -12716,7 +12736,7 @@
       ],
       "history_sha256": {
         "history/market/nifty50/close/2025.json": "6cc5139ee360b85d87d75a14700ad4ed6c791c1fd51abf0330723c7e0cb73ff9",
-        "history/market/nifty50/close/2026.json": "beafba8d11e99bd443369c3919ac3070045c562d6a1229ccf85379f6ee2b69f6"
+        "history/market/nifty50/close/2026.json": "5266f62a1c0d55adc60270b03279dc9f5fadf75e8dc2fbb977d7a2ec7d983597"
       }
     },
     "market.nikkei.close": {
@@ -12733,7 +12753,7 @@
       ],
       "history_sha256": {
         "history/market/nikkei/close/2025.json": "723376e0e17c90cfc5addcfaace9db356cc7bd6eeb2e468a4e235c62e46cb88f",
-        "history/market/nikkei/close/2026.json": "d7a80198fcdab725e04e68a5e856cb554c9b92231f424502bef52af0cb9fb654"
+        "history/market/nikkei/close/2026.json": "e0fe7e5e1ce6edc802b54d1b7ea7d3e3a09767281b254572315edb3131e1e5ad"
       }
     },
     "market.northrop.close": {
@@ -12758,7 +12778,7 @@
         "history/market/northrop/close/2023.json": "33202eed4f49f77b3a2d92d12c6ae5c408849cfeef629df8a4068abcd71d084b",
         "history/market/northrop/close/2024.json": "4d9af5db8a407bfb205512a51d9d1b7d3b15acce4561412f0d78686dab97557f",
         "history/market/northrop/close/2025.json": "fb3d167de668860239feec66839a0432d2bc7ea9a354a3df0d22e20caf96435c",
-        "history/market/northrop/close/2026.json": "e9e8cefdd29dbf7fba33e0000abad7c889ba28eee7ec67f27658585103c4bbe9"
+        "history/market/northrop/close/2026.json": "cd280c89b9c5295bc933e0e7839066550e96b807f8f866f15d4d3181ec009e52"
       }
     },
     "market.novo.close": {
@@ -12783,7 +12803,7 @@
         "history/market/novo/close/2023.json": "6220de169c9fcdacece1063332c5978f7873fcabd54525aeca6aace57a3ea9b0",
         "history/market/novo/close/2024.json": "41cd15eefa815ff85cbf0156543e28ef895b0a71c78ac21263fb22d74de1dd4e",
         "history/market/novo/close/2025.json": "b422133697fd04bfcd261302932b4e3629ba1fa913256f6536ff76e36fa3fefa",
-        "history/market/novo/close/2026.json": "942e4584167cedf133620523f984ab22b73bb9c91c789cf26e3e75b3cbd1dcae"
+        "history/market/novo/close/2026.json": "e8a3a96cfa6884fb82cc43ad6aff15cd32be79ece1efe02568784fa7ae00d828"
       }
     },
     "market.nvidia.close": {
@@ -12808,7 +12828,7 @@
         "history/market/nvidia/close/2023.json": "41fc59984717ee5fc24a9becef38e339fda22bae62fb469bae50e73354891942",
         "history/market/nvidia/close/2024.json": "da81e707f4bfb5a1b8ff6e26902e8e050363f05ddf12a87c2b01f624dc9e3c8b",
         "history/market/nvidia/close/2025.json": "5d681184b425f3d41d3b54e36f79dbddf435dee990e718231384ebca70c9d61f",
-        "history/market/nvidia/close/2026.json": "7abda8679d186f04e47929699aa692bc58ac12a9516cae93a35b129b2d722448"
+        "history/market/nvidia/close/2026.json": "81e2fd8a3a79bbfc5add9867e284e0a96acd6bf519330ceb399690de1d9a31dc"
       }
     },
     "market.reliance.close": {
@@ -12833,7 +12853,7 @@
         "history/market/reliance/close/2023.json": "4ecd118effcd0d1233e143a306411d7cd70c0f2df4cc9b6bfa55c6eccd230e0a",
         "history/market/reliance/close/2024.json": "57ebe8bccdd20b6a9d0de9e8eb0b9f20557759f0374c114d90ebf9e6863a692b",
         "history/market/reliance/close/2025.json": "8773dc704397e9f7c205189f22e20cf016b43aff7d7f8997c41fe0618709009d",
-        "history/market/reliance/close/2026.json": "b11b54562455685ab387301b88b78b7d119018d19c73e30e71801f52a20125ef"
+        "history/market/reliance/close/2026.json": "e570476db46e9b25c253c64364371cc63674cad4b7bfa6d970e529c13d9cd1d9"
       }
     },
     "market.rheinmetall.close": {
@@ -12858,7 +12878,7 @@
         "history/market/rheinmetall/close/2023.json": "31775709d24659d9615999e489dd0b5fb7941a599b540ef4c1553efa380284e3",
         "history/market/rheinmetall/close/2024.json": "869731978f72f837995e47baa9f06918e18fbf0071f5eb4924b2f97e9aeac34a",
         "history/market/rheinmetall/close/2025.json": "c2c76ef64f2062e8e33314d6ccde841eb5f956ff3ed460e7fc746041b5ec0597",
-        "history/market/rheinmetall/close/2026.json": "720835adef59b794ed7e15ba33f445e99f87a03dfb8ce24956fdbbb33b2f2f39"
+        "history/market/rheinmetall/close/2026.json": "41d377d174e4b2532711944e94161e1c3dc2ca00e8358a5f544bee9f724bb726"
       }
     },
     "market.rtx.close": {
@@ -12883,7 +12903,7 @@
         "history/market/rtx/close/2023.json": "4dda40ecab289b2e96cd121fb99643bf0c0c78933f35b1564b4b83c799af2d42",
         "history/market/rtx/close/2024.json": "bb7fb43d5109017e24eb32b19ca8ced904a5ba1018345259769d37acc1b9c08d",
         "history/market/rtx/close/2025.json": "58bc640a09f40241e68355c42b50a25f02c470916cbee8655e5caea8a5c41ac7",
-        "history/market/rtx/close/2026.json": "fa2cbd268cf5480210d4bd7df2fdbae95bb4a8430b433536386b2e2bce81d9e0"
+        "history/market/rtx/close/2026.json": "426997cdcd944e6b8e05a7fd25273f3a8b44db6cd7fecf6cc7832314507175af"
       }
     },
     "market.sap.close": {
@@ -12908,7 +12928,7 @@
         "history/market/sap/close/2023.json": "1473803aa4ec95c812efdbe51399cb280e391948a170e02b2c4f770fdb4e291d",
         "history/market/sap/close/2024.json": "87a4c8a3d69c1e391d93cf1abdaa4cdb8804bdaa5befc11ec22f5c486e75509c",
         "history/market/sap/close/2025.json": "355c2c399612db8bdb9c206b9aee584777dc31bef2861b3445cdfc15d3ae71a4",
-        "history/market/sap/close/2026.json": "af9db98c447b7ceeafc876ce0aa084afbb878b2ce963953dabd1498a49b27657"
+        "history/market/sap/close/2026.json": "0d8a249ea3a67bb912ed044dcc84f2bf192c3a26c0de041e23d97a55397fb0a0"
       }
     },
     "market.sbi.close": {
@@ -12933,7 +12953,7 @@
         "history/market/sbi/close/2023.json": "e2ae5f34f1d86052fa68fb8e46b1c5175b0b1026b5259429a7b012bc81a1a465",
         "history/market/sbi/close/2024.json": "51b900641e8968ccd80371a453e5b99fd8c54e74cdff1ae7c3141951315a8959",
         "history/market/sbi/close/2025.json": "ed885a760a1da85c51b770192d27262d00d576608b4b9cb33a5b0fd2755e5c75",
-        "history/market/sbi/close/2026.json": "63bea3542e4b708b2e70eb9a7a3b75ff8c6b859fa5df03b17aee421930861c43"
+        "history/market/sbi/close/2026.json": "15d80e9c980afdd9b33a7fbfb0b1818d50444a6517ceeb9d280e37049b1d056f"
       }
     },
     "market.schneider.close": {
@@ -12958,7 +12978,7 @@
         "history/market/schneider/close/2023.json": "f96ead729b732ae43fb1c5bb6531666c430a2046f5d28a1b30df530f540c73f3",
         "history/market/schneider/close/2024.json": "d818e0eb81c9edc3d9b3bf0bdcd723eb5d67bb3d6cc4de61700fb0d798b3fbe6",
         "history/market/schneider/close/2025.json": "fef46f960c827137d7c3127df4e759fa417ca83b8795703787e2294322e30b9c",
-        "history/market/schneider/close/2026.json": "4e8a8aeafa10d2e92cedb868f7655bbc6e4d447cc68228ae0d12f8474ed1f6cc"
+        "history/market/schneider/close/2026.json": "b8f0fb053450e757626636e323d3d1fa61a3bf938c8b0bb18d83cd3b6e7cf60c"
       }
     },
     "market.shell.close": {
@@ -12983,7 +13003,7 @@
         "history/market/shell/close/2023.json": "5f1eb41a7da600e1160c08ff9a5205ba729629529bd3d3b034b7275043175004",
         "history/market/shell/close/2024.json": "882fa5a5b0d3967abc63c34786d191dfe5571aa885a217b1d70fb91042bbaf03",
         "history/market/shell/close/2025.json": "ad5250436fd396ba884c2b8791be8eab62da4dd548cccfb395d460bde657b9ae",
-        "history/market/shell/close/2026.json": "ba5803651d1b99e18c979f92063d22973de798f99be8bc49551f73a4b10a19ab"
+        "history/market/shell/close/2026.json": "ee5afdcb56f8e452f0db978995e980c631458b59a6eed2bfcc661c6ec699858c"
       }
     },
     "market.siemens_eu.close": {
@@ -13008,7 +13028,7 @@
         "history/market/siemens_eu/close/2023.json": "3c4c6e03e8da739fe71142adc4bc41490fe4cc22724d35eadde94e05d731b9ee",
         "history/market/siemens_eu/close/2024.json": "37f4e4f97bf75504b862d34c1d80e8dde3ebcca2b8650187f4ee878febc20ad4",
         "history/market/siemens_eu/close/2025.json": "fcc9c1121df911d4dd34347e3f86da338adac1b241c56f505c56fab444893ef6",
-        "history/market/siemens_eu/close/2026.json": "2cc64d02e5f4d871c996378895a5443dc1595a358136381f730f2b563395432e"
+        "history/market/siemens_eu/close/2026.json": "add25e0f75a98c6d0907e752accca4ef2c8d5bee76ae2524d0420a8778fee62b"
       }
     },
     "market.siemens_heavy.close": {
@@ -13033,7 +13053,7 @@
         "history/market/siemens_heavy/close/2023.json": "32026dd0dc4207a907c2a088de5ea454cde3cd613fc06e2db575437ee7b75889",
         "history/market/siemens_heavy/close/2024.json": "3be0a0490440047dbf5690c3206d38a7954b704d34442cb77e0fb2b931b051de",
         "history/market/siemens_heavy/close/2025.json": "09ac999e49f08acdc22b81ffd1ff7c2a92f6a26d6e9a38a08aefaeb59f0fcc0d",
-        "history/market/siemens_heavy/close/2026.json": "a99cc10c6b99927bd4536a634abd746d6f617fa5b78b22d3e3b5e7a8fc80078b"
+        "history/market/siemens_heavy/close/2026.json": "64ed4ab0f696c78f12d7cc469b7e3af5a6abed453687ab6021d64ba8f8c1ebd7"
       }
     },
     "market.silver.close": {
@@ -13050,7 +13070,7 @@
       ],
       "history_sha256": {
         "history/market/silver/close/2025.json": "e75f0ea179290977730322228b529589b8e195e1f622b951303f9c5d68fe5982",
-        "history/market/silver/close/2026.json": "81bdf97afc70baabe6f351b4234edc060627eeaacf09ff26fc52a7a1a4b04a9d"
+        "history/market/silver/close/2026.json": "dcadaedf95210c788a7edc1e5f1cac2599ab3705bb42e307e036cf671ded8aa8"
       }
     },
     "market.sp500.close": {
@@ -13067,7 +13087,7 @@
       ],
       "history_sha256": {
         "history/market/sp500/close/2025.json": "6745a6e09bdf7f719481a9a22f117816f4f6cae3d11a8ef85f17ed1b9661521d",
-        "history/market/sp500/close/2026.json": "6e65674259367339c28468f661b8545ecc91fc2683dd441942255369dd68f357"
+        "history/market/sp500/close/2026.json": "76dd061330219c7514f55bd5d0a12897535b06b1f35f84dbbd7243d01638acb4"
       }
     },
     "market.tcs.close": {
@@ -13092,7 +13112,7 @@
         "history/market/tcs/close/2023.json": "ea6c6af74b13bb55cc04797c5dcb590fc3ac4d7d1cb6bb74e9f397ded4588348",
         "history/market/tcs/close/2024.json": "34fa024dc693621a8722129fa7464f63a7c976518bdf31ca370d45519ef0d852",
         "history/market/tcs/close/2025.json": "c6f8ceb8737eb6b35c04afac0816becd6804d80809edc3e7b726342afeeb2cd0",
-        "history/market/tcs/close/2026.json": "42d60622ef54a3d29cff0ccbddb1743e052b07f6dc9a6418ece70303aa6600d3"
+        "history/market/tcs/close/2026.json": "bed89622c63510ef4f4149854bf4ac73884b8e7d27ab271b922c15551e84f253"
       }
     },
     "market.tesla.close": {
@@ -13117,7 +13137,7 @@
         "history/market/tesla/close/2023.json": "9337175092f90a8c2266b8395ff0b9858d6ba83257ae00e2455922b52eabf128",
         "history/market/tesla/close/2024.json": "b6cb5e1691e3b45b01c7dd413667215482eccbaea9fc6e89c2347a76d2cb7b5d",
         "history/market/tesla/close/2025.json": "4ea4d932d5b0d00fdfc3ce9648b5406cb1dc0e769e435efe77b8997803d3ee9d",
-        "history/market/tesla/close/2026.json": "3337cac1a160a288879fb0cb17c7aedf864c2d53730f5a4459ce673e82c4e7ba"
+        "history/market/tesla/close/2026.json": "49d6e2dc6a47f4282f6be6a9780a893ffde5e3ae8449e132344724b00e8a960c"
       }
     },
     "market.thales.close": {
@@ -13142,7 +13162,7 @@
         "history/market/thales/close/2023.json": "d0c038594d62d45b6ec440dba8447526d0505bf1da2119043f0476a04d0254bb",
         "history/market/thales/close/2024.json": "ca800e47c504d2c5fa0d1d62dfbf92c95eb5149047f964489b323dfa620dc445",
         "history/market/thales/close/2025.json": "c2810a5124abd628f8e1e885ce4fa9c8d783116b617763dc67d57020574ab0bb",
-        "history/market/thales/close/2026.json": "7a9a080114ffdb0435ca1392eaba1f7e8f7f2b935a260d2943c21040dd3f29e7"
+        "history/market/thales/close/2026.json": "bc7e509eb70fb101aafc7947d205c025476223219e295f5e290cbd74013220ed"
       }
     },
     "market.us10y.close": {
@@ -13167,7 +13187,7 @@
         "history/market/us10y/close/2023.json": "2362b5abaa2a1c17b80c839bc1055545aa6fcbf99e56043af5a71254fdc15835",
         "history/market/us10y/close/2024.json": "bee4065c9eda82119a4d66ffe443b2f1ded7aa013080729e84dee0897df69c7a",
         "history/market/us10y/close/2025.json": "89291ce7f56b09338bbcacb5f38f87ac63be61e8c4eadc0e26767af0eab2fc21",
-        "history/market/us10y/close/2026.json": "ec61a040e0a53b25b40a847ec1786bd05f472a2487c71b14200766dbc8f84596"
+        "history/market/us10y/close/2026.json": "3a518e893008d0e4970be1cdb4dfddb2536b8c802ccf01a7fe6f8433076f5a9e"
       }
     },
     "market.us30y.close": {
@@ -13192,7 +13212,7 @@
         "history/market/us30y/close/2023.json": "cd0c4eb9947355a4d78a3621bc69d8a5a14236e8b27aafd8d3b13b29353701b7",
         "history/market/us30y/close/2024.json": "3822385a0b92ad811861bea6c322e275ff3fbb787b46683baa3a40a7ada884e9",
         "history/market/us30y/close/2025.json": "40c08066545649bf493260261e4f5a80c8933c53d0dfae125a6844c2fa33277a",
-        "history/market/us30y/close/2026.json": "20d05bd81dae2feb85d399184bba3a514080a853f0c4a627baa532615bc08dd2"
+        "history/market/us30y/close/2026.json": "4930e439188692cd98bd5dfd004c6fcdc3171ad79eb17302b3ab091641e989f2"
       }
     },
     "market.us3m.close": {
@@ -13217,7 +13237,7 @@
         "history/market/us3m/close/2023.json": "480ae17ebd088ed48ac18e4a852b3f40ace922fb6edb24a7cd5b5fa7651e8fbb",
         "history/market/us3m/close/2024.json": "905eccb3c1f89bd778facff95e45e95f303d3ac83876582636c4292e5d604419",
         "history/market/us3m/close/2025.json": "5c0ad9937f1507e2b862644f36965f26a94312082b416e68c52c98a529c389d8",
-        "history/market/us3m/close/2026.json": "d6f956914235dc0798bfb56e404f24822fde93bfc05a20d8920ee62f7260a709"
+        "history/market/us3m/close/2026.json": "5eb6dce4ef6130fb3ca70b7cbc08ccf5a91fba134bbc8c1565c8d0e42816fb3a"
       }
     },
     "market.us5y.close": {
@@ -13242,7 +13262,7 @@
         "history/market/us5y/close/2023.json": "a169ca1ece00efcd9046eb3b5052246a8bc3853f0a1e32409907192e191c424e",
         "history/market/us5y/close/2024.json": "4ae4b412dd4282c4f3c2152a5e1eae0b02cbca8946cb284cbb7cfd0f40a2d888",
         "history/market/us5y/close/2025.json": "bc568095100ae829f9047f03b377dcdcf91dca7078967bb2529ff1580dbfc489",
-        "history/market/us5y/close/2026.json": "5ae4637ef79ac874ad8f5dcbb9e6bce9aab52da9ccd4fb58efc7bba4dbdc1aaa"
+        "history/market/us5y/close/2026.json": "36133f134b2ad4768ae392595ee109d548a8d3adf49f3a95a17030b9bcdd552f"
       }
     },
     "market.usd_chf.close": {
@@ -13267,7 +13287,7 @@
         "history/market/usd_chf/close/2023.json": "b4878089fb10c56da3e143bf04563ff44bc79f8ec3ac33029af87bdb34e92dec",
         "history/market/usd_chf/close/2024.json": "2df8f0fae8c7ebe6776b631bf2e89a2efe8d4b9faea7871d245758a9a9e0325b",
         "history/market/usd_chf/close/2025.json": "76ce868e16154f80e2a5ae8bc2859e5cc3df1e10b56793c0df17299559974daa",
-        "history/market/usd_chf/close/2026.json": "23caebb005bf5e94ce36fefa7b83df0a0da7910320cd03da95da1de00f6c209d"
+        "history/market/usd_chf/close/2026.json": "72cdbfeebed4f69521cd9be2e7865378ced9bcdf2eb323fffc2bfc3ca26ce7e0"
       }
     },
     "market.usd_cny.close": {
@@ -13301,7 +13321,7 @@
       ],
       "history_sha256": {
         "history/market/usd_eur/close/2025.json": "904179283b7f78521e63d680acd42603f2265ffb01892c5eed3bd3c73e363633",
-        "history/market/usd_eur/close/2026.json": "4adac07cee538c5c2e6f38986680e58cf0f96c5768365d94553a6a5280b450d7"
+        "history/market/usd_eur/close/2026.json": "5e5039e7a4244db855961cb1027061b3383de02638de3e9a4082a2b4982a5da7"
       }
     },
     "market.usd_gbp.close": {
@@ -13318,7 +13338,7 @@
       ],
       "history_sha256": {
         "history/market/usd_gbp/close/2025.json": "b1ff7b41118b143ea6eb68ab65a08a199a0d7811c2331dffc32dda2c11215e59",
-        "history/market/usd_gbp/close/2026.json": "fb43a687591206f44eef14ad1c16b96e9ee9ef7a6a6680c5edd606c59a0101b2"
+        "history/market/usd_gbp/close/2026.json": "3a08efedbf704a088190f52a07609e543b09ecd12d2e5808182bb84c82a3024c"
       }
     },
     "market.usd_inr.close": {
@@ -13335,7 +13355,7 @@
       ],
       "history_sha256": {
         "history/market/usd_inr/close/2025.json": "49ab584bc96c2f9969909f48d2d6a75c62e017c68310c4a2e48a5d11f391f72c",
-        "history/market/usd_inr/close/2026.json": "5aebea7e6e6735f4cad96e10e196bde46da0305cde215c835906626fc8afa6bd"
+        "history/market/usd_inr/close/2026.json": "ec3df4537b7fba0b5ffca97faf26fa05a8f1603a941a8172ca6a7a27bfcccbc1"
       }
     },
     "market.usd_jpy.close": {
@@ -13352,7 +13372,7 @@
       ],
       "history_sha256": {
         "history/market/usd_jpy/close/2025.json": "5f14cfa65b7d781fe00475a60244a05b16fbe55f7e513a00b14a29e3b1bf8a72",
-        "history/market/usd_jpy/close/2026.json": "d95329208d1cf168b96ac91cf1bd272c6bf809d05ed37e34007dca65c1bea608"
+        "history/market/usd_jpy/close/2026.json": "e0565ffe3090464daab0a49de6fb64354979e74eac5a3bd9d60a47f49b6e660d"
       }
     },
     "market.vix.close": {
@@ -13377,7 +13397,7 @@
         "history/market/vix/close/2023.json": "7034ed10fdbb1ec8f6478e3321bd883d445b5bdf22fbeaee500036a69c8f4e5a",
         "history/market/vix/close/2024.json": "313ef6eae0957fac482c85f392ce38c2b735d56d7f59f62794c23f3c669d534c",
         "history/market/vix/close/2025.json": "7c131a74c22bd53782da9fc50e4a94d8c78383637e12a12676391a97d4362e62",
-        "history/market/vix/close/2026.json": "4638b836a21355bb4737ed5fa2b4f9c95ef8b918391cb6cc98247357cff3d52f"
+        "history/market/vix/close/2026.json": "dd3bb05ef9462364fc585e9bfd539be2691aa43813ec86160b6bf5802e12478b"
       }
     },
     "market.wheat.close": {
@@ -13402,7 +13422,7 @@
         "history/market/wheat/close/2023.json": "0456844907e74235b03fcfe0e6af38de3f1427f510b6735c37fd8bbd3d99d985",
         "history/market/wheat/close/2024.json": "4aec9e1d71f4cefe75dc59a90c0f09ca73efb46903af2cfeb4ca3f999753fcbf",
         "history/market/wheat/close/2025.json": "835b9e1d1ff1a4ad264be009ed799e5e6404948fd525e8405404a4bd452f264b",
-        "history/market/wheat/close/2026.json": "ffe512f93290a594aedc104ee00f3e2a0f330c1621a476703725c9c844ae1078"
+        "history/market/wheat/close/2026.json": "4b66812c976a9250a858597dea9bba3339bfa0e7d32356410c5b15ffb3b449e3"
       }
     },
     "market.wti.close": {
@@ -13427,7 +13447,7 @@
         "history/market/wti/close/2023.json": "b1b517dc61eadb57049a0d9c7e89b85779fa38b7c24ede85657b9e89e2b4fee4",
         "history/market/wti/close/2024.json": "39ed67443f0cece21afbe65ea5154f3bd4751512d502640c7f82c7684d520a13",
         "history/market/wti/close/2025.json": "b2b39792eab4e77949b4e0aa7305183e60a2ccf20f3791f0ca6f7a95fd58dac3",
-        "history/market/wti/close/2026.json": "b02a476f7da802d08c6232fa5464a314e0f36530e154fd89acbaa5b2204de780"
+        "history/market/wti/close/2026.json": "08048c68afe836128dcf2b07b0eed82e948db00e2786fd7bd69d61413d4d6495"
       }
     }
   }
