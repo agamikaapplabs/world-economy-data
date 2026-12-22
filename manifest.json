@@ -1,52 +1,52 @@
 {
   "schema_version": "5.5",
   "architecture": "canonical-history + materialized-current + daily-report",
-  "published_at": "2026-12-21T12:19:09.952283+05:30",
+  "published_at": "2026-12-22T10:41:51.144111+05:30",
   "datasets": {
     "startup": {
       "path": "current/startup.json",
-      "sha256": "a0ad2c33e1adf4ec1468987e0e062e9399462efd3ac8e6b40d80eba457609b24",
+      "sha256": "13cf464025f2c65f2201125358383a82786f72201575bfceb213363036311c17",
       "role": "startup"
     },
     "markets": {
       "path": "current/markets.json",
-      "sha256": "1183e55448992b9c7abe2ba9774cbaa1c2ff0a66e89254b75351fd3dbcc50f71"
+      "sha256": "64bb6b3eceb4d7dd60120ebef754581415290395af1f7d8ac5dfec03b80f4cb6"
     },
     "markets_summary": {
       "path": "current/markets_summary.json",
-      "sha256": "b065f5a1b47453f28ae3ecbdace885c80484c4dba3888ba5ffd733d9d72a0066",
+      "sha256": "212e16040d936c62bc0f4e1d4b7c49ff69a4f28aaa5fb4678f269a91d7a6b903",
       "role": "startup"
     },
     "macro": {
       "path": "current/macro.json",
-      "sha256": "2010751fa6d5c779a59cf755fa3d4c13133587e0b76c922ff48091e3710b9abf"
+      "sha256": "36950ec32173a510a8c9d445e4bf4841af05a9b84ca4f93bfd9d3427c837e7bd"
     },
     "macro_summary": {
       "path": "current/macro_summary.json",
-      "sha256": "21209ada080256cce969d5792dcb657e7cdc00dc741b55a2dfbcbba281c6d504",
+      "sha256": "653b86ae5d0ad1158977c3729fc7118425e3465dfcde95ae518a643e7d4ca9e7",
       "role": "startup"
     },
     "resources": {
       "path": "current/resources.json",
-      "sha256": "daa9dafb5369274357d05ed5243144a02bf208090f4f9a560e9432a476a5513f"
+      "sha256": "51c97b950a5eb9f91bd37d8a6eb6dfb23c287778ba4fc21c88c26379baa79ea5"
     },
     "india_activity": {
       "path": "current/india_activity.json",
-      "sha256": "f1ebe025f3ded1a2eab34cf1c26114f8de3aae8d745622d945d06c2c38b48c1b"
+      "sha256": "44c286ac52e401bfffc5bffacf883c06d70ed55b8ea550fa0b0d39844018ccec"
     },
     "news": {
       "path": "current/news.json",
-      "sha256": "7eeb475a46a58a6f14e65ac2732625cf5ce46577ea60ecd2c1517d639d33b57f"
+      "sha256": "94758ab8a52b3d8f56bcc1c388db0a28ab626765eb952aa52056608657dc03c7"
     },
     "india_structural": {
       "path": "current/india_structural.json",
-      "sha256": "51e58d8a3e7dc02bdbbd3184ee16b3a687be388fb4edf5a109a7ca547c9a2c84"
+      "sha256": "85d0ab0fffbf86a140d78debc081d3a8fe76c5401032994912472638391be662"
     }
   },
   "metadata": {
     "series_catalog": {
       "path": "metadata/series_catalog.json",
-      "sha256": "eef9238820fc52a1ab95bbbaab82d16fdf61e68bb01d9836873b451d448d4aad"
+      "sha256": "e4284a62daeece1b9ba7bfedc33461ad8eda075e62f5d2a57af6712a98a95637"
     },
     "sources": {
       "path": "metadata/sources.json",
@@ -54,8 +54,8 @@
     }
   },
   "latest_report": {
-    "path": "reports/2026/12/21.json",
-    "sha256": "e51cf1491e43ff18dde72cab579763fc73cc81e0c91f03706fee9e56c7cbb6fd"
+    "path": "reports/2026/12/22.json",
+    "sha256": "9abe2136af7635285d4af4ab303fa5e6dfe8a180588f44eb36009262b4ea60c6"
   },
   "series_count": 485,
   "client_contract": {
